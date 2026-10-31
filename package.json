@@ -1,0 +1,16 @@
+{
+  "name": "tianchi_zhihu_hackathon",
+  "version": "1.0.0",
+  "main": "excelparser.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "pdfreader": "^3.0.8",
+    "xlsx": "^0.18.5"
+  }
+}
