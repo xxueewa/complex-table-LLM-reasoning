@@ -1,0 +1,12 @@
+[
+  {"id": "Q609", "answer": {"header": ["Catchment", "Year", "Rainfall (mm)", "Total flow reduction (%)", "Low flow reduction (%)", "Estimated from Fig. 4", "Total flow reduction (%)", "Low flow reduction (%)"]}},
+  {"id": "Q610", "answer": 21},
+  {"id": "Q611", "answer": 78},
+  {"id": "Q612", "answer": 100},
+  {"id": "Q613", "answer": "1388 (+6)"},
+  {"id": "Q614", "answer": 69},
+  {"id": "Q615", "answer": [32, 35]},
+  {"id": "Q616", "answer": 9},
+  {"id": "Q617", "answer": "Redhill"},
+  {"id": "Q618", "answer": 59.5}
+]

@@ -1,0 +1,12 @@
+[
+  {"id": 669, "answer": {"header": ["Method", "GPU", "MDE/s", "FPS", "Error"]}},
+  {"id": 670, "answer": "GeForce GTX 680"},
+  {"id": 671, "answer": 5.55},
+  {"id": 672, "answer": 46},
+  {"id": 673, "answer": 194.8},
+  {"id": 674, "answer": "Quadro FX 5800"},
+  {"id": 675, "answer": 9.82},
+  {"id": 676, "answer": 157.8},
+  {"id": 677, "answer": "Our Method"},
+  {"id": 678, "answer": 5.35}
+]
