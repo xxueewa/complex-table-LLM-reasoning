@@ -13,7 +13,7 @@ Row 1: "人工费", "机械费", "管理费"
 ```json
 {
   "row_count": 2,
-  "col_count": 11,
+  "col_count": 12,
   "cells": [
     {"text": "序号", "row": 0, "col": 0, "rowspan": 2, "colspan": 1},
     {"text": "项目编码", "row": 0, "col": 1, "rowspan": 2, "colspan": 1},

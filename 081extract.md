@@ -20,7 +20,7 @@ Row 1: "CLASS", "STRENGTH", "SPORTS" (colspan=2)
     {"text": "CLASSES", "row": 0, "col": 2, "rowspan": 1, "colspan": 3},
     {"text": "CLASS", "row": 1, "col": 2, "rowspan": 1, "colspan": 1},
     {"text": "STRENGTH", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
-    {"text": "SPORTS", "row": 1, "col": 4, "rowspan": 1, "colspan": 2}
+    {"text": "SPORTS", "row": 1, "col": 4, "rowspan": 1, "colspan": 1}
   ]
 }
 ```

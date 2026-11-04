@@ -162,12 +162,15 @@
 **Answer:**
 ```json
 {
-  "row_count": 1,
-  "col_count": 3,
+  "row_count": 2,
+  "col_count": 5,
   "cells": [
     {"text": "SCHOOL", "row": 0, "col": 0, "rowspan": 2, "colspan": 1},
     {"text": "BOARD", "row": 0, "col": 1, "rowspan": 2, "colspan": 1},
-    {"text": "CLASSES", "row": 0, "col": 2, "rowspan": 1, "colspan": 3}
+    {"text": "CLASSES", "row": 0, "col": 2, "rowspan": 1, "colspan": 3},
+    {"text": "CLASS", "row": 1, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "STRENGTH", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "SPORTS", "row": 1, "col": 4, "rowspan": 1, "colspan": 1}
   ]
 }
 ```
@@ -181,7 +184,7 @@
 ```json
 {
   "row_count": 2,
-  "col_count": 11,
+  "col_count": 12,
   "cells": [
     {"text": "序号", "row": 0, "col": 0, "rowspan": 2, "colspan": 1},
     {"text": "项目编码", "row": 0, "col": 1, "rowspan": 2, "colspan": 1},
@@ -211,15 +214,14 @@
   "row_count": 2,
   "col_count": 7,
   "cells": [
-    {"text": "The Error Rate on Different Forms", "row": 0, "col": 0, "rowspan": 2, "colspan": 7},
-    {"text": "Form name", "row": 1, "col": 0, "rowspan": 2, "colspan": 1},
-    {"text": "A", "row": 1, "col": 1, "rowspan": 2, "colspan": 1},
-    {"text": "B", "row": 1, "col": 2, "rowspan": 2, "colspan": 1},
-    {"text": "Total fields (X = A × B)", "row": 1, "col": 3, "rowspan": 2, "colspan": 1},
-    {"text": "Fields with errors (Y)", "row": 1, "col": 4, "rowspan": 2, "colspan": 1},
-    {"text": "Error rate* (Y/X) × 100 (%)", "row": 1, "col": 5, "rowspan": 1, "colspan": 2},
-    {"text": "X/Y", "row": 2, "col": 5, "rowspan": 1, "colspan": 1},
-    {"text": "%age", "row": 2, "col": 6, "rowspan": 1, "colspan": 1}
+    {"text": "Form name", "row": 0, "col": 0, "rowspan": 2, "colspan": 1},
+    {"text": "A", "row": 0, "col": 1, "rowspan": 2, "colspan": 1},
+    {"text": "B", "row": 0, "col": 2, "rowspan": 2, "colspan": 1},
+    {"text": "Total fields (X = A × B)", "row": 0, "col": 3, "rowspan": 2, "colspan": 1},
+    {"text": "Fields with errors (Y)", "row": 0, "col": 4, "rowspan": 2, "colspan": 1},
+    {"text": "Error rate* (Y/X) × 100 (%)", "row": 0, "col": 5, "rowspan": 1, "colspan": 2},
+    {"text": "X/Y", "row": 1, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "%age", "row": 1, "col": 6, "rowspan": 1, "colspan": 1}
   ]
 }
 ```
@@ -286,7 +288,7 @@
 ```json
 {
   "row_count": 3,
-  "col_count": 11,
+  "col_count": 13,
   "cells": [
     {"text": "Common", "row": 0, "col": 0, "rowspan": 3, "colspan": 1},
     {"text": "Common Stock", "row": 0, "col": 1, "rowspan": 1, "colspan": 4},
