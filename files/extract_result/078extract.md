@@ -1,0 +1,131 @@
+# 078 - AMAZON.COM, INC. CONSOLIDATED STATEMENTS OF OPERATIONS
+
+## Tables
+
+### Table 1: Amazon consolidated statements of operations
+- 来源: files/images/078.png
+- 表头行数: 2（第 0 行：col0 空白格 rowspan=2 + "Year Ended December 31," colspan=3；第 1 行为 "2015"/"2016"/"2017" 三个年度列，即 col1-col3 存在二级合并表头；col0 无二级合并）
+
+```json
+{
+  "row_count": 27,
+  "col_count": 4,
+  "cells": [
+    {"text": "", "row": 0, "col": 0, "rowspan": 2, "colspan": 1},
+    {"text": "Year Ended December 31,", "row": 0, "col": 1, "rowspan": 1, "colspan": 3},
+    {"text": "2015", "row": 1, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "2016", "row": 1, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "2017", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Net product sales", "row": 2, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "79268", "row": 2, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "94665", "row": 2, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "118573", "row": 2, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Net service sales", "row": 3, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "27738", "row": 3, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "41322", "row": 3, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "59293", "row": 3, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Total net sales", "row": 4, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "107006", "row": 4, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "135987", "row": 4, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "177866", "row": 4, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Operating expenses:", "row": 5, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "", "row": 5, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "", "row": 5, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "", "row": 5, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Cost of sales", "row": 6, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "71651", "row": 6, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "88265", "row": 6, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "111934", "row": 6, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Fulfillment", "row": 7, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "13410", "row": 7, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "17619", "row": 7, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "25249", "row": 7, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Marketing", "row": 8, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "5254", "row": 8, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "7233", "row": 8, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "10069", "row": 8, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Technology and content", "row": 9, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "12540", "row": 9, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "16085", "row": 9, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "22620", "row": 9, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "General and administrative", "row": 10, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "1747", "row": 10, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "2432", "row": 10, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "3674", "row": 10, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Other operating expense, net", "row": 11, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "171", "row": 11, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "167", "row": 11, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "214", "row": 11, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Total operating expenses", "row": 12, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "104773", "row": 12, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "131801", "row": 12, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "173760", "row": 12, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Operating income", "row": 13, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "2233", "row": 13, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "4186", "row": 13, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "4106", "row": 13, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Interest income", "row": 14, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "50", "row": 14, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "100", "row": 14, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "202", "row": 14, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Interest expense", "row": 15, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "(459)", "row": 15, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "(484)", "row": 15, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "(848)", "row": 15, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Other income (expense), net", "row": 16, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "(256)", "row": 16, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "90", "row": 16, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "346", "row": 16, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Total non-operating income (expense)", "row": 17, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "(665)", "row": 17, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "(294)", "row": 17, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "(300)", "row": 17, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Income before income taxes", "row": 18, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "1568", "row": 18, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "3892", "row": 18, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "3806", "row": 18, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Provision for income taxes", "row": 19, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "(950)", "row": 19, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "(1425)", "row": 19, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "(769)", "row": 19, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Equity-method investment activity, net of tax", "row": 20, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "(22)", "row": 20, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "(96)", "row": 20, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "(4)", "row": 20, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Net income", "row": 21, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "596", "row": 21, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "2371", "row": 21, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "3033", "row": 21, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Basic earnings per share", "row": 22, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "1.28", "row": 22, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "5.01", "row": 22, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "6.32", "row": 22, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Diluted earnings per share", "row": 23, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "1.25", "row": 23, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "4.90", "row": 23, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "6.15", "row": 23, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Weighted-average shares used in computation of earnings per share:", "row": 24, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "", "row": 24, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "", "row": 24, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "", "row": 24, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Basic", "row": 25, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "467", "row": 25, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "474", "row": 25, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "480", "row": 25, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Diluted", "row": 26, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "477", "row": 26, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "484", "row": 26, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "493", "row": 26, "col": 3, "rowspan": 1, "colspan": 1}
+  ]
+}
+```
+
+网格自检：27×4 = 108 格；(0,0) 空白格 rowspan=2 覆盖 (0,0) 与 (1,0)，(0,1) colspan=3 覆盖第 0 行 col1-col3，其余行各 4 格，无重叠无空洞。
+勾稽校验（全部通过）：净产品销售额+净服务销售额=总净销售额；六项营业费用之和=营业费用合计；总净销售额-营业费用=营业利润；营业利润+非经营性损益=税前利润；税前利润-所得税-权益法投资=净利润。
+
+## 其他文字
+- 标题: "AMAZON.COM, INC." / "CONSOLIDATED STATEMENTS OF OPERATIONS"
+- 单位说明: "(in millions, except per share data)"
+- 脚注: "See accompanying notes to consolidated financial statements."
+- 货币符号 "$" 印在 "Net product sales"、"Net income"、"Basic earnings per share"、"Diluted earnings per share" 各行三个年度列的左端，按规则未写入单元格文本。
+- 负数以括号表示，例如 "(459)" 表示 -459。

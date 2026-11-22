@@ -1,0 +1,22 @@
+# 032 - Excel测试成绩单
+
+## Tables
+
+### Table 1: Excel测试成绩单
+- 来源: files/images/032.jpg
+- 表头行数: 1（前 1 行为表头；无二级表头；5 列：编号 / 姓名 / 性别 / 年级 / 分数）
+- 规模: row_count=12, col_count=5
+- 说明: 「编号」列在全部 11 个数据行中均为空白（图中该列只有单元格边框，无内容）。数字均无千分位逗号。
+
+```json
+{"row_count": 12, "col_count": 5, "cells": [{"text": "编号", "row": 0, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "姓名", "row": 0, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "性别", "row": 0, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "年级", "row": 0, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "分数", "row": 0, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 1, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "张明", "row": 1, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "男", "row": 1, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应3班", "row": 1, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "91", "row": 1, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 2, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "吴沙", "row": 2, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "男", "row": 2, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应4班", "row": 2, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "79", "row": 2, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 3, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "安远", "row": 3, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "女", "row": 3, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应5班", "row": 3, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "87", "row": 3, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 4, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "聂冰", "row": 4, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "男", "row": 4, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应6班", "row": 4, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "86", "row": 4, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 5, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "高洁", "row": 5, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "女", "row": 5, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应7班", "row": 5, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "87", "row": 5, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 6, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "朱画", "row": 6, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "女", "row": 6, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应8班", "row": 6, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "85", "row": 6, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 7, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "江凤", "row": 7, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "男", "row": 7, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应9班", "row": 7, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "93", "row": 7, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 8, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "许飞", "row": 8, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "女", "row": 8, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应10班", "row": 8, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "82", "row": 8, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 9, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "黄小云", "row": 9, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "男", "row": 9, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应11班", "row": 9, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "70", "row": 9, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 10, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "姚依林", "row": 10, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "女", "row": 10, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应12班", "row": 10, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "73", "row": 10, "col": 4, "rowspan": 1, "colspan": 1}, {"text": "", "row": 11, "col": 0, "rowspan": 1, "colspan": 1}, {"text": "曾秀", "row": 11, "col": 1, "rowspan": 1, "colspan": 1}, {"text": "男", "row": 11, "col": 2, "rowspan": 1, "colspan": 1}, {"text": "计应13班", "row": 11, "col": 3, "rowspan": 1, "colspan": 1}, {"text": "88", "row": 11, "col": 4, "rowspan": 1, "colspan": 1}]}
+```
+
+网格自检：12 行 × 5 列 = 60 个 (row,col) 位置，全部由 60 个 rowspan=colspan=1 的单元格覆盖，无重叠、无空洞；最大 row=11 → row_count=12，最大 col=4 → col_count=5。
+
+## 其他文字
+
+- 表格标题（位于表格上方居中）：「Excel测试成绩单」
+- 图片带有斜向水印文字（覆盖在表格中部，非表格内容）
+- 语言：简体中文（表头与数据均为中文，分数为阿拉伯数字）
+- 题目相关派生值（可由上表 JSON 直接算出）：最高分 93（第 7 行，江凤，计应9班）；最低分 70（第 9 行，黄小云，计应11班）；计应10班分数 82；记录人数 11；第一名学生 江凤（93 分）；「张萌分数」按第 1 行「张明」计为 91（图中该行姓名写作「张明」）

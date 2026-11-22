@@ -1,0 +1,220 @@
+# 060 - Table 9-11 Search Q&A 评估（DeepSeek-V4-Pro Agentic Search）
+
+## Tables
+
+### Table 1: Table 9 Agentic Search vs. Retrieval Augmented Search for DeepSeek-V4-Pro
+- 来源: files/remaining/060.jpg
+- 表头行数: 1（无二级合并表头；Difficulty 列的 Easy/Hard 单元格纵向合并 2 行，Total 行的 Difficulty 单元格为空）
+
+```json
+{"row_count": 6, "col_count": 9, "cells": [
+{"text": "Difficulty", "row": 0, "col": 0, "rowspan": 1, "colspan": 1},
+{"text": "Category", "row": 0, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "#", "row": 0, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "Agent Win", "row": 0, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "RAG Win", "row": 0, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "Tie", "row": 0, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "Agent%", "row": 0, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "RAG%", "row": 0, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "Tie%", "row": 0, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Easy", "row": 1, "col": 0, "rowspan": 2, "colspan": 1},
+{"text": "Objective Q&A (客观问答)", "row": 1, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "196", "row": 1, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "110", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "43", "row": 1, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "43", "row": 1, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "56.1", "row": 1, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "21.9", "row": 1, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "21.9", "row": 1, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Subjective Q&A (主观问答)", "row": 2, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "321", "row": 2, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "198", "row": 2, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "56", "row": 2, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "67", "row": 2, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "61.7", "row": 2, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "17.4", "row": 2, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "20.9", "row": 2, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Hard", "row": 3, "col": 0, "rowspan": 2, "colspan": 1},
+{"text": "Objective Q&A (客观问答)", "row": 3, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "168", "row": 3, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "102", "row": 3, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "33", "row": 3, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "33", "row": 3, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "60.7", "row": 3, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "19.6", "row": 3, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "19.6", "row": 3, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Subjective Q&A (主观问答)", "row": 4, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "184", "row": 4, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "126", "row": 4, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "27", "row": 4, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "31", "row": 4, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "68.5", "row": 4, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "14.7", "row": 4, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "16.8", "row": 4, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "", "row": 5, "col": 0, "rowspan": 1, "colspan": 1},
+{"text": "Total (总计)", "row": 5, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "869", "row": 5, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "536", "row": 5, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "159", "row": 5, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "174", "row": 5, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "61.7", "row": 5, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "18.3", "row": 5, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "20.0", "row": 5, "col": 8, "rowspan": 1, "colspan": 1}
+]}
+```
+
+### Table 2: Table 10 Cost Comparison: Agentic Search vs. Retrieval Augmented Search (Mean)
+- 来源: files/remaining/060.jpg
+- 表头行数: 1（无合并单元格）
+
+```json
+{"row_count": 3, "col_count": 4, "cells": [
+{"text": "Version", "row": 0, "col": 0, "rowspan": 1, "colspan": 1},
+{"text": "Tool Calls", "row": 0, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "Prefill (tokens)", "row": 0, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "Output (tokens)", "row": 0, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "V4 Agentic Search", "row": 1, "col": 0, "rowspan": 1, "colspan": 1},
+{"text": "16.2", "row": 1, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "13649", "row": 1, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "1526", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "V4 Retrieval Augmented Search", "row": 2, "col": 0, "rowspan": 1, "colspan": 1},
+{"text": "—", "row": 2, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "10453", "row": 2, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "1308", "row": 2, "col": 3, "rowspan": 1, "colspan": 1}
+]}
+```
+
+### Table 3: Table 11 Comparative Evaluation of DeepSeek-V4-Pro and DeepSeek-V3.2 on Search Q&A Tasks
+- 来源: files/remaining/060.jpg
+- 表头行数: 2（第 0 行 Category / Subcategory / # 各 rowspan=2；"Internal Evaluation (内部综合评估)" colspan=6 覆盖 V4 win、V3.2 win、tie、V4%、V3.2%、tie% 六个子列；第 1 行为这 6 个子列名）
+
+```json
+{"row_count": 15, "col_count": 9, "cells": [
+{"text": "Category", "row": 0, "col": 0, "rowspan": 2, "colspan": 1},
+{"text": "Subcategory", "row": 0, "col": 1, "rowspan": 2, "colspan": 1},
+{"text": "#", "row": 0, "col": 2, "rowspan": 2, "colspan": 1},
+{"text": "Internal Evaluation (内部综合评估)", "row": 0, "col": 3, "rowspan": 1, "colspan": 6},
+{"text": "V4 win", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "V3.2 win", "row": 1, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "tie", "row": 1, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "V4%", "row": 1, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "V3.2%", "row": 1, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "tie%", "row": 1, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Objective Q&A (客观问答)", "row": 2, "col": 0, "rowspan": 4, "colspan": 1},
+{"text": "Single-value Search (单值信息查找)", "row": 2, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "95", "row": 2, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "36", "row": 2, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "10", "row": 2, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "49", "row": 2, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "37.9", "row": 2, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "10.5", "row": 2, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "51.6", "row": 2, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Entity Search (实体信息查找)", "row": 3, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "99", "row": 3, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "24", "row": 3, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "7", "row": 3, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "68", "row": 3, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "24.2", "row": 3, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "7.1", "row": 3, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "68.7", "row": 3, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Enumerative Search (枚举型信息查找)", "row": 4, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "95", "row": 4, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "19", "row": 4, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "8", "row": 4, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "68", "row": 4, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "20.0", "row": 4, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "8.4", "row": 4, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "71.6", "row": 4, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Subtotal (小计)", "row": 5, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "289", "row": 5, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "79", "row": 5, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "25", "row": 5, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "185", "row": 5, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "27.3", "row": 5, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "8.7", "row": 5, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "64.0", "row": 5, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Subjective Q&A (主观问答)", "row": 6, "col": 0, "rowspan": 8, "colspan": 1},
+{"text": "Causal Analysis (原因分析)", "row": 6, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "100", "row": 6, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "28", "row": 6, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "5", "row": 6, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "67", "row": 6, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "28.0", "row": 6, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "5.0", "row": 6, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "67.0", "row": 6, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Comparison (对比)", "row": 7, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "96", "row": 7, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "28", "row": 7, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "20", "row": 7, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "48", "row": 7, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "29.2", "row": 7, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "20.8", "row": 7, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "50.0", "row": 7, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Advice Seeking (寻求建议)", "row": 8, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "92", "row": 8, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "23", "row": 8, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "8", "row": 8, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "61", "row": 8, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "25.0", "row": 8, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "8.7", "row": 8, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "66.3", "row": 8, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Recommendation (推荐)", "row": 9, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "95", "row": 9, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "26", "row": 9, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "19", "row": 9, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "50", "row": 9, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "27.4", "row": 9, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "20.0", "row": 9, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "52.6", "row": 9, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Planning & Strategy (攻略计划)", "row": 10, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "92", "row": 10, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "32", "row": 10, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "11", "row": 10, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "49", "row": 10, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "34.8", "row": 10, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "12.0", "row": 10, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "53.3", "row": 10, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Opinion & Evaluation (评价看法)", "row": 11, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "96", "row": 11, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "30", "row": 11, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "8", "row": 11, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "58", "row": 11, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "31.2", "row": 11, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "8.3", "row": 11, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "60.4", "row": 11, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Trend Analysis (趋势分析)", "row": 12, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "96", "row": 12, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "23", "row": 12, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "3", "row": 12, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "70", "row": 12, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "24.0", "row": 12, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "3.1", "row": 12, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "72.9", "row": 12, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "Subtotal (小计)", "row": 13, "col": 1, "rowspan": 1, "colspan": 1},
+{"text": "667", "row": 13, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "190", "row": 13, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "74", "row": 13, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "403", "row": 13, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "28.5", "row": 13, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "11.1", "row": 13, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "60.4", "row": 13, "col": 8, "rowspan": 1, "colspan": 1},
+{"text": "TOTAL (总计)", "row": 14, "col": 0, "rowspan": 1, "colspan": 2},
+{"text": "956", "row": 14, "col": 2, "rowspan": 1, "colspan": 1},
+{"text": "269", "row": 14, "col": 3, "rowspan": 1, "colspan": 1},
+{"text": "99", "row": 14, "col": 4, "rowspan": 1, "colspan": 1},
+{"text": "588", "row": 14, "col": 5, "rowspan": 1, "colspan": 1},
+{"text": "28.1", "row": 14, "col": 6, "rowspan": 1, "colspan": 1},
+{"text": "10.4", "row": 14, "col": 7, "rowspan": 1, "colspan": 1},
+{"text": "61.5", "row": 14, "col": 8, "rowspan": 1, "colspan": 1}
+]}
+```
+
+## 其他文字
+- 页首为作者名单片段：「Wang, Peng Zhang, Ruyi Chen, Shangmian Sun, Shaoqing Wu, W.L. Xiao, Wei An, Wenqing Hou, Xianzu Wang, Xiaowen Sun, Xiaoxiang Wang, Xinyu Zhang, Xueyin Chen, Yao Xu, Yi Shao, Yiling Ma, Ying Tang, Yuehan Yang, Yue Xu, Yukun Zha, Yuping Lin, Yuting Yan, Zekai Zhang, Zhe Ju, Zheren Gao, Zhongyu Wu, Zihua Qu, Ziyi Wan.」
+- 「A.2. Acknowledgment」及正文：「We would like to thank Dolly Deng and other testers for their valuable suggestions and feedback regarding the capabilities of DeepSeek-V4 series models.」
+- 附录标题：「B. Evaluation Details」
+- 表 9 题注：「Table 9 | Agentic Search vs. Retrieval Augmented Search for DeepSeek-V4-Pro.」
+- 表 10 题注：「Table 10 | Cost Comparison:Agentic Search vs. Retrieval Augmented Search (Mean) for DeepSeek-V4-Pro. Most of the tool calls are parallel for Agentic Search.」
+- 表 11 题注：「Table 11 | Comparative Evaluation of DeepSeek-V4-Pro and DeepSeek-V3.2 on Search Q&A Tasks.」
+- 表 10 中 V4 Retrieval Augmented Search 的 Tool Calls 为长破折号「—」（原图即无该值）。
+- 页码：55。

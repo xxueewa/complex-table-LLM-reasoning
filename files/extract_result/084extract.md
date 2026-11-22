@@ -1,0 +1,240 @@
+# 084 - Catalog of chemicals
+
+## Tables
+
+### Table 1: Catalog of chemicals
+- 来源: files/images/084.png
+- 表头行数: 1（图中表头占两个视觉行：第 1 行是列名，第 2 行是单位 g/m³ / m²/s / °C / $。独立判断结论：单位行**不单独计为表头行**，而是并入所属列名，故逻辑表头为 1 行 12 列，与 headersquestion.md 中 Q809 参考结构「Density g/m³」「Viscosity m²/s」「Freezing point °C」「Price $」一致。表头下方的筛选行（输入框、All、< 1）为搜索表格控件，不属于表格内容，未计入）
+- 数据行: 15 行；逻辑网格 16 行 × 12 列
+
+```json
+{
+  "row_count": 16,
+  "col_count": 12,
+  "cells": [
+    {"text": "Chemical name", "row": 0, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "International number", "row": 0, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Vendor", "row": 0, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "Resistance index", "row": 0, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "Density g/m³", "row": 0, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "Viscosity m²/s", "row": 0, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "Freezing point °C", "row": 0, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Packaging", "row": 0, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "Pack size", "row": 0, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "Unit", "row": 0, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "Price $", "row": 0, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "Last update", "row": 0, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Ammonium Persulfate", "row": 1, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "72767-13557", "row": 1, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "DowDuPont", "row": 1, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.4435", "row": 1, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "3525.92", "row": 1, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "60.63", "row": 1, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "94.48", "row": 1, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 1, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "100.00", "row": 1, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 1, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "799.", "row": 1, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "February 5, 2018", "row": 1, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Caustic Potash", "row": 2, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "30021-15236", "row": 2, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 2, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.7622", "row": 2, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "3172.15", "row": 2, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "48.22", "row": 2, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "79.84", "row": 2, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 2, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "100.00", "row": 2, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 2, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "2384.", "row": 2, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "March 7, 2016", "row": 2, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Dimethylaminopropylamino", "row": 3, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "34781-55954", "row": 3, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 3, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.4630", "row": 3, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "8435.37", "row": 3, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "12.62", "row": 3, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "35.92", "row": 3, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Barrel", "row": 3, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "75.00", "row": 3, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "L", "row": 3, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "1038.", "row": 3, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "May 9, 2018", "row": 3, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Mono Ammonium Phosphate", "row": 4, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "98798-43037", "row": 4, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 4, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.5171", "row": 4, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "1597.65", "row": 4, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "76.51", "row": 4, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "85.15", "row": 4, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 4, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "105.00", "row": 4, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 4, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "2850.", "row": 4, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "July 27, 2018", "row": 4, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Ferric Nitrate", "row": 5, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "05863-88212", "row": 5, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 5, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.1131", "row": 5, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "364.04", "row": 5, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "14.90", "row": 5, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "28.21", "row": 5, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 5, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "105.00", "row": 5, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 5, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "4140.", "row": 5, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "January 25, 2017", "row": 5, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "n-Pentane", "row": 6, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "50666-16628", "row": 6, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 6, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.6979", "row": 6, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "4535.26", "row": 6, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "66.76", "row": 6, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "52.61", "row": 6, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "N/A", "row": 6, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "N/A", "row": 6, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "t", "row": 6, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "99.", "row": 6, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "February 21, 2018", "row": 6, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Glycol Ether PM", "row": 7, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "58809-84513", "row": 7, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 7, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.1099", "row": 7, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "6495.18", "row": 7, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "72.12", "row": 7, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "99.05", "row": 7, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 7, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "250.00", "row": 7, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 7, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "799.", "row": 7, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "May 7, 2018", "row": 7, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Stearalkonium Chloride", "row": 8, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "75340-49550", "row": 8, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "Formosa", "row": 8, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.9658", "row": 8, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "1206.06", "row": 8, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "54.23", "row": 8, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "55.81", "row": 8, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Barrel", "row": 8, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "100.00", "row": 8, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "L", "row": 8, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "404.", "row": 8, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "August 7, 2018", "row": 8, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Zinc Oxide USP", "row": 9, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "29008-24845", "row": 9, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 9, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.4140", "row": 9, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "2842.57", "row": 9, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "66.76", "row": 9, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "52.49", "row": 9, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "N/A", "row": 9, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "N/A", "row": 9, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "t", "row": 9, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "99.", "row": 9, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "July 2, 2017", "row": 9, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Ortho-Dichlorobenzene", "row": 10, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "data", "row": 10, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 10, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.3720", "row": 10, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "6798.92", "row": 10, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "95.91", "row": 10, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "54.21", "row": 10, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Barrel", "row": 10, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "105.00", "row": 10, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "L", "row": 10, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "3763.", "row": 10, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "February 15, 2017", "row": 10, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Ethoxylated Fatty Acid", "row": 11, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "24889-74634", "row": 11, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 11, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.5171", "row": 11, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "58.68", "row": 11, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "54.23", "row": 11, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "16.43", "row": 11, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Barrel", "row": 11, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "100.00", "row": 11, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "L", "row": 11, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "404.", "row": 11, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "August 9, 2018", "row": 11, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Thidiazuron", "row": 12, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "58946-81741", "row": 12, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 12, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.6976", "row": 12, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "1206.06", "row": 12, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "52.61", "row": 12, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "84.91", "row": 12, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 12, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "250.00", "row": 12, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 12, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "148.", "row": 12, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "May 17, 2018", "row": 12, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Guar Gum", "row": 13, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "data", "row": 13, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 13, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.9658", "row": 13, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "9792.02", "row": 13, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "72.12", "row": 13, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "97.73", "row": 13, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 13, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "250.00", "row": 13, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 13, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "799.", "row": 13, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "March 7, 2018", "row": 13, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Phosphoric Acid 85%", "row": 14, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "38521-71797", "row": 14, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 14, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.2059", "row": 14, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "4958.27", "row": 14, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "95.91", "row": 14, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "30.13", "row": 14, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Barrel", "row": 14, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "105.00", "row": 14, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "L", "row": 14, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "3763.", "row": 14, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "April 25, 2017", "row": 14, "col": 11, "rowspan": 1, "colspan": 1},
+
+    {"text": "Propylene Carbonate", "row": 15, "col": 0, "rowspan": 1, "colspan": 1},
+    {"text": "78248-71618", "row": 15, "col": 1, "rowspan": 1, "colspan": 1},
+    {"text": "LG Chem.", "row": 15, "col": 2, "rowspan": 1, "colspan": 1},
+    {"text": "0.4848", "row": 15, "col": 3, "rowspan": 1, "colspan": 1},
+    {"text": "536.85", "row": 15, "col": 4, "rowspan": 1, "colspan": 1},
+    {"text": "52.61", "row": 15, "col": 5, "rowspan": 1, "colspan": 1},
+    {"text": "95.91", "row": 15, "col": 6, "rowspan": 1, "colspan": 1},
+    {"text": "Bag", "row": 15, "col": 7, "rowspan": 1, "colspan": 1},
+    {"text": "250.00", "row": 15, "col": 8, "rowspan": 1, "colspan": 1},
+    {"text": "kg", "row": 15, "col": 9, "rowspan": 1, "colspan": 1},
+    {"text": "148.", "row": 15, "col": 10, "rowspan": 1, "colspan": 1},
+    {"text": "July 25, 2018", "row": 15, "col": 11, "rowspan": 1, "colspan": 1}
+  ]
+}
+```
+
+## 其他文字
+
+- 页面标题（表外，等宽字体）：「Catalog of chemicals」。
+- 页面底部（表外，品红色文字）：「Search table」。
+- 表格为可搜索表格控件截图：最左侧另有一列勾选框（✓，Ferric Nitrate / n-Pentane / Ortho-Dichlorobenzene 三行为蓝色选中 ✓），该列不属于数据列，未计入 col_count；表头每列右侧有排序箭头（Vendor 列为向下箭头，其余为上下双向箭头）。
+- 表头下方为筛选行：Chemical name 与 International number 为空输入框，Vendor 为「All」下拉，Resistance index 为「< 1」下拉，Density 为「All」下拉，Viscosity 为「All」下拉，Freezing point 为空输入框，Packaging 为「All」下拉，Pack size 为空输入框，Unit 为「All」下拉，Price 为空输入框，Last update 为空输入框。
+- 单位行（表头第 2 视觉行）内容：Density 下「g/m³」、Viscosity 下「m²/s」、Freezing point 下「°C」、Price 下「$」；其余列无单位。
+- 表格存在横向滚动：International number 列的表头显示为「ternational / mber」（首字母被裁切），该列数据首字符亦贴近列边界；右侧有纵向滚动条、底部有横向滚动条。
+- Price 列宽不足，小数位被裁切，只能看到整数部分加小数点（如「799.」「2384.」），已按可见内容记录。
+
+## 验证记录
+
+- Pass 1（整图）与 Pass 2（分列放大 2-4 倍逐格复核）在全部 15 行 × 12 列文本与数值上一致，无分歧。
+- 单位行归入表头列名（1 行表头）而非独立表头行，与 headersquestion.md 中 Q809 参考结构一致；旧版 084extract.md 把表头写成 2 行（row_count=2，单位单列成行），本次已改为 1 行合并写法。
+- Resistance index 最大值 0.9658 同时出现在 Stearalkonium Chloride（第 8 行）与 Guar Gum（第 13 行）两行，并列最高（见 _verify/084.md）。
