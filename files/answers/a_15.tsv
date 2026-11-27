@@ -1,0 +1,51 @@
+id	answer	confidence	note
+719	{"row_count":3,"col_count":13,"cells":[{"text":"Common","row":0,"col":0,"rowspan":3,"colspan":1},{"text":"Common Stock","row":0,"col":1,"rowspan":1,"colspan":4},{"text":"Investor Rounds","row":0,"col":5,"rowspan":1,"colspan":6},{"text":"Exit","row":0,"col":11,"rowspan":1,"colspan":2},{"text":"Founders' Shares","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Stock Options","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Round 1","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"Round 2","row":1,"col":8,"rowspan":1,"colspan":3},{"text":"$20000000","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Multiple","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"","row":2,"col":12,"rowspan":1,"colspan":1}]}	low	075 Table1 r0-r2；按现产物：Exit 下 $20000000(r1c11)/Multiple(r1c12) 各 rowspan=1、r2c11-12 补空格；角格 Common rowspan=3。未决口径见 _verify/075.md（参考 headersquestion Q719 写成 r1 "$20,000,000 Multiple" col9 colspan2 且 r2 无 c11/12，该写法网格自相重叠；每股价 $/1.50 落 c6/c7 归属亦未决但不影响表头）
+720	100000	high	075 Table2(Variables) r2c0="Stk Options" → r2c1=100000；Table1 r7c3 亦为 100000
+721	$750000	high	075 Table2 r1c2="Round 1 Premoney Valuation" → r1c3=$750000（原图带千分位 $750,000，extract 文本已去逗号）
+722	$250000	high	075 Table2 r2c2="Round 1 Raise" → r2c3=$250000（原图 $250,000）
+723	$3000000	high	075 Table2 r1c4="Round 2 Premoney value" → r1c5=$3000000（原图 $3,000,000）
+724	$1000000	high	075 Table2 r2c4="Round 2 Raise" → r2c5=$1000000（原图 $1,000,000）
+725	888889	high	075 Table1 r15(Total)c9=888889；勾稽 500000+388889=888889，与 _verify 复核一致
+726	1000000	high	075 Table1 r17(Post-money)c5=$1000000；亦 750000+250000=1000000
+727	9000000	high	075 Table1 r6(Total Founders)c11=$9000000（Exit 列）；勾稽 6750000+2250000
+728	20000000	high	075 Table1 r8(Total Common)c11 11250000 + r14(Total Investor Rounds)c11 8750000 = 20000000，与 r15c11 $20000000 一致
+729	{"row_count":2,"col_count":2,"cells":[{"text":"Income Statement:","row":0,"col":0,"rowspan":1,"colspan":2},{"text":"Revenue:","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Year 1","row":1,"col":1,"rowspan":1,"colspan":1}]}	low	076 Table1 表头按现产物 row_count=2（r0 "Income Statement:" colspan=2；r1 "Revenue:" + "Year 1"）。未决：若把整行深蓝条视作标题带、只认 "Year 1" 一行为列头，则 row_count=1，见 _verify/076.md
+730	900	high	076 r2 "(+) Online Courses:" c1=900
+731	100	high	076 r3 "(+) Resume/CV Editing and Coaching:" c1=100
+732	1000	high	076 r4 Total Revenue: c1=1000；900+100 勾稽通过
+733	-100	high	076 r8 Total COGS: c1="(100)" → 括号转负号 -100（-(50)-(50)）
+734	200	high	076 r19 Operating Income: c1=200；900-700 勾稽通过
+735	15.0%	high	076 r26 Net Income Margin: c1=15.0%（文本原样）
+736	900	high	076 1000-100(COGS 绝对值)=900，与 r12 Total Gross Profit:=900 勾稽一致
+737	-700	low	076 r15(-300)+r16(-250)+r17(-150)=-700，等于 r18 Total Operating Expenses "(700)"。符号口径未决：若按费用绝对值口径应为 700
+738	15.0%	low	076 150/1000=0.15 → 15.0%，与 r26 印值一致。string 形式不确定（也可能要 0.15 或 15%）
+739	{"row_count":1,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]}	low	077 hint 为整页级，实含三表（Balance Sheets 1x3、Income Statement/Cash Flows 1x4），取第一张 Table1 表头（r0c0 空、r0c1/c2 日期）。备选口径：{"",2021,2020,2019}（Table2/3），见 _verify/077.md
+740	7804784	high	077 Table1 r16 Total Assets c1(2021)=7804784；分项合计勾稽通过
+741	749988	high	077 Table1 r25 Total current liabilities c2(2020)=749988；六项之和勾稽通过
+742	5541352	high	077 Table2 r1 NET SALES c1(2021)=5541352；减 COST OF SALES 得 r3 GROSS PROFIT 3108513
+743	2.03	high	077 Table2 r12 Diluted(NET INCOME PER COMMON SHARE 下) c3(2019)=2.03（勿与 r15 Diluted 股数 546608 混）
+744	1155741	high	077 Table3 r22 Net cash provided by operating activities c1(2021)=1155741；全列逐项加总勾稽通过
+745	797957	high	077 Table3 r39 CASH AND CASH EQUIVALENTS, end of year c3(2019)=797957；637513+160444 勾稽通过
+746	1602068	high	077 Table1 r16：7804784(2021)-6202716(2020)=1602068
+747	3108513	high	077 Table2 r1-r2：5541352-2432839=3108513，与 r3 GROSS PROFIT 一致
+748	3894904	high	077 Table2 r9 NET INCOME：1377475+1409594+1107835=3894904
+749	{"row_count":2,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	high	078 表头 2 行：(0,0) 空格 rowspan=2、"Year Ended December 31," colspan=3、r1 年度列；与 headersquestion Q749 参考一致
+750	118573	high	078 r2 Net product sales c3(2017)=118573
+751	41322	high	078 r3 Net service sales c2(2016)=41322
+752	107006	high	078 r4 Total net sales c1(2015)=107006；79268+27738
+753	111934	high	078 r6 Cost of sales c3(2017)=111934（图面无括号，取正）
+754	2371	high	078 r21 Net income c2(2016)=2371
+755	6.15	high	078 r23 Diluted earnings per share c3(2017)=6.15
+756	4106	high	078 r4 177866 - r12 173760 = 4106，等于 r13 Operating income 2017
+757	6000	high	078 r21：596+2371+3033=6000（_verify/078.md 写 5000 为加法笔误，实际 6000）
+758	59280	high	078 r2c3 118573 - r3c3 59293 = 59280
+759	{"row_count":2,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	high	079 表头 2 行：(0,0) 空格 rowspan=2、"Year Ended December 31," colspan=3、r1 2015/2016/2017；与 headersquestion Q759 参考一致
+760	14557	high	079 r2 CASH AND CASH EQUIVALENTS, BEGINNING OF PERIOD c1(2015)=14557
+761	18434	high	079 r17 Net cash provided by (used in) operating activities c3(2017)=18434
+762	-7756	high	079 r23 Purchases of marketable securities c2(2016)="(7756)" → -7756
+763	-27819	high	079 r24 Net cash provided by (used in) investing activities c3(2017)="(27819)" → -27819；各项加总勾稽通过
+764	9860	high	079 r30 financing activities c3(2017)=9860；16231-1372-4799-200=9860
+765	20522	high	079 r33 CASH AND CASH EQUIVALENTS, END OF PERIOD c3(2017)=20522
+766	1188	high	079 20522(END)-19334(BEGIN)=1188，与 r32 Net increase 2017 值 1188 一致
+767	1642	high	079 r37 Cash paid for income taxes, net of refunds：273+412+957=1642
+768	23765	low	079 r22c3 9988 减 r23c3 "(13777)"：按括号转负号口径 9988-(-13777)=23765；若按绝对值口径为 9988-13777=-3789，符号约定未决（_verify/079.md 同记）

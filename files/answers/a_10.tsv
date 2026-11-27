@@ -1,0 +1,51 @@
+id	answer	confidence	note
+469	商品名称	high	049 Table1 r0c0（第 0 行最左字段名，其取值 colspan=3）
+470	中文为主，含英文	low	049 extract 其他文字：中文为主，商品名称/介绍含 NIKE SB COACHES、Nike Shield 等英文品牌技术名；语言组合表述口径不确定
+471	4	low	049 Table1 可见主表列数 4（x≈9/97/325/412/642）；若题目指 Table2 尺码表则为 6，未指定表
+472	商品名称	high	049 Table1 最左列 c0 第 0 行字段名（extract 标注 Q472）
+473	注意事项	high	049 Table1 r3c2（本区块第 3 行最右字段名；第 1、2 行最右字段名为 产地 1/产地 2，extract 标注 Q473）
+474	耐克	high	049 Table1 r1c1（商品品牌行取值）
+475	聚酯纤维	high	049 Table1 r2c1（面料行取值）
+476	中国 829510 -678	high	049 Table1 r1c3（产地 1 行右侧取值，原样含空格）
+477	印尼 829509 -678	high	049 Table1 r2c3（产地 2 行右侧取值，原样含空格）
+478	["冷水机洗","77","95","175-185"]	high	049 Table1 r3c1 洗涤建议；Table2 表头 row1 XL=col5/M=col3：衣长 row2×col5=77，胸围 row3×col3=95，适合身高 row4×col5=175-185
+479	["特殊关系确认：否","价格影响确认：否","支付特许权使用费确认：否","自报自缴："]	low	051 Table3（最后一个表格）row0 四个表头单元格原样；若只取字段名则去掉「：否」
+480	简体中文为主，含英文和数字	low	051 extract 其他文字（Q480）：简体中文，含 FOB、ROSSINKA、84818090.00；组合口径不确定
+481	8	low	051 Table1 可见主表列数 8（按最细第 4 行计）；若按 Table2 出口商品明细表则 9，extract 自身亦注明两种口径
+482	境外收货人	high	051 Table1 r1c0（本区块最左字段名，第 0、2 行最左单元格为空，extract 标注 Q482）
+483	杂费	high	051 Table1 r4c7（最细一行最右字段名，extract 标注 Q483）
+484	Yes	low	051 左上角有海关徽标图标、未发现二维码（顶部/编号被打码）；「二维码/图标」为复合项，取含图标=Yes
+485	Yes	high	051 Table2 含明细行 项号 1-5
+486	No	high	051 全表未见合计/总计行（Table2 仅 5 项明细，无汇总）
+487	Yes	high	051 图片 landscape 2048×1448，版面倾斜，属横向拍摄/扫描
+488	["No","Yes","Yes"]	high	051 无税率列（仅「征免」列）；含日期字段（出口日期、申报日期）；含签章栏（申报单位（签章）、海关批注及签章）
+489	["注塑机MA3200ⅡS/1700","注塑机MA860/260G"]	high	052 Table2 r1c2、r2c2（商品名称及规格型号列，按表内顺序）
+490	简体中文为主，夹带英文与数字	low	052 extract：简体中文，夹 SOUTH MANILA, PHILIPPINES / PALLETS / CIF / USD；组合口径不确定
+491	9	low	052 Table2 标注「可见主表，9 列」；若按 Table1 表头信息栏最细一行为 8，题目未指定表
+492	项号	low	052 Table2 r0c0；若指 Table1 表单区则最左字段为 境内发货人
+493	征免	low	052 Table2 r0c8；若指 Table1 最细一行则最右字段为 杂费
+494	Yes	high	052 Table3 报关人员/报关人员证号/电话 + 海关批注及盖章（申报与批注栏）
+495	No	high	052 仅海关 HS 商品编号 8477101090，无企业内部物料编码列
+496	Yes	high	052 Table2 c2 列名即「商品名称及规格型号」，值含 MA3200ⅡS/1700 等型号
+497	Yes	high	052 Table2 c3「数量及单位」，值 1 台
+498	["Yes","Yes","Yes","No"]	high	052 单价/总价/币制列存在（值被打码）；金额（总价、运费(USD) 50、保费(USD) 82.06）存在；2 行明细+4 空行；页面为纵向竖版非横向
+499	Nutrition Facts	high	053 Table1 r0 整行 colspan=2 标题行
+500	英文	high	053 全表纯英文标签（Serving Size/Calories/% Daily Value 等）
+501	2	high	053 Table1 col_count=2（营养素名 + 含量），底部维生素区为同网格并排
+502	Serving Size	low	053 无独立表头行；左列 c0 首个字段名 r1c0（extract 称左列为字段名/营养素名一列，备选 r0c0 标题 Nutrition Facts）
+503	% Daily Value	low	053 右列 c1 无表头；r12 整行「% Daily Value」为含量列口径标题（备选 Amount Per Serving r3、或首个取值 About 1/4 cup (7g)）
+504	About 1/4 cup (7g)	high	053 Table1 r1c1
+505	About 4	high	053 Table1 r2c1
+506	25	high	053 Table1 r4c1 Calories=25
+507	0g	high	053 Table1 r5c1 Total Fat=0g
+508	["0mg","6g","4g","0g"]	high	053 Table1 r7c1 Sodium、r8c1 Total Carbohydrate、r10c1 Sugars、r11c1 Protein
+509	Voeding / Nutrition	high	054 Table1 区块标题（extract 其他文字；表内首行为 Gemiddelde waarden per…）
+510	荷兰语和法语	high	054 行名荷兰语/法语并列：Vetten / Matières grasses、Eiwitten / Protéines、Zout / Sel
+511	4	high	054 Table1 col_count=4（项目 / 100 g / 125 g / % RI* % AR**）
+512	Gemiddelde waarden per: Valeurs moyennes pour :	high	054 Table1 r0c0
+513	% RI* % AR**	high	054 Table1 r0c3
+514	255 kJ 60 kcal	high	054 Table1 r1c1（Energie × 100 g）
+515	319 kJ 75 kcal	high	054 Table1 r1c2（Energie × 125 g）
+516	0 g	high	054 Table1 r2c1（Vetten/Matières grasses=Fat × 100 g）
+517	3,5 g	high	054 Table1 r4c1（Koolhydraten/Glucides=Carbohydrates × 100 g，逗号为小数点，原样）
+518	["4,4 g","12 g","14 g","0,11 g"]	high	054 Table1 r4c2、r7c1、r7c2、r8c1（Eiwitten=Proteins、Zout=Salt）

@@ -1,0 +1,51 @@
+id	answer	confidence	note
+619	{"row_count":1,"col_count":6,"cells":[{"text":"盈利预测和财务指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	high	065 Table1 盈利预测和财务指标 表头1行 r0c0-c5，无合并跨度
+620	21021	high	065 Table1 r1 营业收入（百万元）× c3(2024E)=21021；与066收入金额r1c3、067利润表r1c3一致
+621	2764	high	065 Table1 r3 净利润(百万元) × c4(2025E)=2764；与067利润表归母净利润r15c4一致
+622	0.63	high	065 Table1 r5 每股收益（元）× c5(2026E)=0.63；与067 Table4 每股收益r1c5一致
+623	15.5%	high	065 Table1 r6 EBIT Margin × c3(2024E)=15.5%（extract/string 原样含%）
+624	8.4	high	065 Table1 r8 市盈率（PE）× c2(2023)=8.4；与067 Table4 P/E r13c2一致
+625	6.50 - 7.00 元	low	值不在 Table1，取自065 Table2 基础数据 r2c1「合理估值」（hint 指向盈利预测表，表选择靠推断；文字层为 6.50-7.00元，空格为第一遍可读写法）
+626	3580	high	24601(2026E r1c5) − 21021(2024E r1c5) = 3580 百万元
+627	8163	high	2397+2764+3002 = 8163 百万元（Table1 r3 c3/c4/c5）
+628	2023	high	PE 行 r8：11.3/8.4/11.3/9.8/9.0，最低 8.4 → 2023
+629	{"row_count":1,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022A","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023A","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"2023H1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"2023H2","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"2024H1","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"2024H2","row":0,"col":9,"rowspan":1,"colspan":1}]}	high	066 Table1 表头1行 r0c0-c9；年列与半年列间为虚线，无跨列合并
+630	[21021,22776,24601]	low	收入金额 r1 c3/c4/c5（表内单位百万元）；「调整后」=表内值（正文210.2/227.8/246.0亿元印证），若gold按亿元则应为[210.2,227.8,246.0]
+631	[220.2,247.7,275.3]	low	表内无前值行，取066正文1「收入…（前值为220.2/247.7/275.3 亿元）」，单位亿元（若折百万元则22020/24770/27530）
+632	["44.4%","44.6%","44.6%"]	low	毛利率 r13 c3/c4/c5，正文2印证；保留百分号写法（若gold数值化则为[44.4,44.6,44.6]）
+633	22.6%	high	销售费用率 = 费用率块「销售费用」行 r20 c3(2024E)=22.6%，正文3「销售费用率…22.6%/21.5%/21.5%」印证
+634	12.1%	high	归母净利率 = 「净利润率」行 r30 c4(2025E)=12.1%，正文4「归母净利率…11.4%/12.1%/12.2%」印证
+635	[28.5,32.7,36.2]	low	表内无前值行，取066正文「归母净利润…（前值为 28.5/32.7/36.2 亿元）」，单位亿元
+636	29.3	low	前值275.3 − 调整后246.0 = 29.3 亿元（若用表内精确值24601→246.01则29.29）
+637	1.1	low	22.6%(表 r20c3) − 21.5%(正文前值2024E) = 1.1 百分点；前值仅见于正文
+638	8163	low	归母净利润合计 r28 c3/c4/c5 = 2397+2764+3002 = 8163 百万元（=81.6 亿元，题目未给单位）
+639	{"row_count":1,"col_count":6,"cells":[{"text":"关键财务与估值指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	high	067 Table4 关键财务与估值指标 表头 r0（草稿误用Table1资产负债表表头）
+640	39270	high	Table1 资产负债表 资产总计 r10 c5(2026E)=39270；勾稽 31981+1680+606+4809+194=39270，且=负债和股东权益总计r21c5
+641	21021	high	Table2 利润表 营业收入 r1 c3(2024E)=21021，与065/066同值
+642	4897	high	Table2 利润表 销售费用 r4 c4(2025E)=4897；4897/22776=21.5% 与066销售费用率2025E一致
+643	2155	high	Table3 现金流量表 净利润 r1 c1(2022)=2155（该行与利润表归母净利润r15c1同值）
+644	22388	high	Table1 负债合计 r18 c5(2026E)=22388；勾稽 流动21023+长期1365=22388
+645	16050	high	Table1 股东权益 r20 c2(2023)=16050；勾稽 33713−17675−(−12)=16050
+646	16882	high	39270(资产总计r10c5) − 22388(负债合计r18c5) = 16882
+647	3580	high	24601(r1c5) − 21021(r1c3) = 3580 百万元
+648	13270	high	Table2 归属于母公司净利润 r15 c1..c5：2155+2952+2397+2764+3002=13270
+649	{"row_count":2,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":5},{"text":"After Perturb","row":0,"col":6,"rowspan":1,"colspan":4},{"text":"dev","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":9,"rowspan":1,"colspan":1}]}	low	068 Table1 表头2行；Before跨5列/After跨4列及首列rowspan=2 由x中心推断，无像素核对
+650	81.6	high	Table1 TABLEFORMERLARGE inter r11 Before test c2=81.6（After test c6亦81.6，两列同值）
+651	71.2	high	Table1 TAPASBASE r4 After Perturb test c6=71.2（Before test c2=72.3，按题意指After组）
+652	92.3	high	Table1 Eisenschlos et al. (2020) r2 testsimple：Before c3=92.3，After c7=–，唯一数值
+653	52.6	high	Table2 WTQ TABLEFORMERLARGE inter-sqa r10 c2(test)=52.6
+654	49.9	high	Table2 WTQ TAPASLARGE inter-sqa r9 c1(dev)=49.9
+655	73.1	high	Table1 TABLEFORMERBASE inter r9 testcomplex：Before c4=73.1、After c8=73.1（两列同值）
+656	1.4	high	Table1 TAPASLARGE inter r10：Before test c2=80.6 − After test c6=79.2 = 1.4
+657	TABLEFORMERLARGE inter-sqa	high	Table2 WTQ test 列最大值 52.6（r10），高于TAPASLARGE inter-sqa 50.4
+658	17.4	high	Table1 TABLEFORMERLARGE inter r11：After testsimple c7=93.3 − After testcomplex c8=75.9 = 17.4
+659	{"row_count":2,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"After Perturb","row":0,"col":4,"rowspan":1,"colspan":2},{"text":"ALL","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"SEQ","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"ALLd","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"ALL","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"VP","row":1,"col":5,"rowspan":1,"colspan":1}]}	low	069 Table1 表头2行；Before跨3列/After跨2列由x中心(≈26.9/≈29.9)推断，竖线位置无像素验证
+660	61.1	high	Table1 TAPASBASE r6 Before ALL c1=61.1（inter 行 r10=67.5，已区分）
+661	66.7	high	Table1 TABLEFORMERBASE r7 After ALL c4=66.7（Before ALL c1同为66.7）
+662	15.1%	high	Table1 TAPASLARGE r8 VP c5=15.1%（extract/string 原样含%）
+663	75.9	high	Table1 TABLEFORMERLARGE inter r13 Before ALLd c3=75.9（ALLd列另一数值74.5属Liu et al. r5）
+664	61.0	high	Table1 TAPASBASE inter r10 After ALL c4=61.0（Before ALL c1=67.5）
+665	0.1%	high	Table1 TABLEFORMERBASE inter r11 VP c5=0.1%（r9/r13 亦0.1%）
+666	6.3	high	TAPASLARGE r8：Before ALL 66.8 − After ALL 60.5 = 6.3
+667	TAPASLARGE	high	VP 列 c5：14.0/0.2/15.1/0.1/14.3/0.1/10.8/0.1，最高 15.1% → TAPASLARGE (r8)
+668	0.1	high	TABLEFORMERLARGE inter r13：Before ALL 72.4 − After ALL 72.3 = 0.1（与脚注4「至多0.1%下降」一致）

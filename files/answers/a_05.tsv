@@ -1,0 +1,51 @@
+id	answer	confidence	note
+219	36.6	high	023 Table1: Visits列(col2)最大值6652在Area10(row10)，同行Malaria prevalence(col7)=36.6
+220	英文	high	023 extract「其他文字」语言：英文(English)，表头/数值均英文
+221	9	high	023 Table1 col_count=9，单行表头无合并
+222	Areas	high	023 Table1 表头 r0c0="Areas"
+223	aOR (95% CI)‡	high	023 Table1 表头最右 r0c8，原文含上标‡
+224	4992	high	023 Table1 Total行 r22c1=4992
+225	20827	high	023 Table1 Total行 r22c2=20827
+226	5045	high	023 Table1 Total行 r22c3="5045 (33.1)"，取n值
+227	10189	high	023 Table1 Total行 r22c4="10189 (66.9)"，取n值
+228	[2175,3418,34.7,21]	high	023 r22c5=2175、r22c6=3418、r22c7=34.7；Area数据行r1–r21共21个
+229	Services performed and frequency	low	024 图内无独立标题行，hint/文档标题即此；表内首格为"Services Performed"(见Q232)
+230	英文	high	024 extract 语言：英文(English)
+231	7	high	024 Table1 最细一层col_count=7（行名列+Residential3列+Small Commercial3列）
+232	Services Performed	high	024 Table1 表头 r0c0="Services Performed"(rowspan=2)
+233	Total	high	024 Table1 最右叶级表头 r1c6="Total"（属Small Commercial Customers）
+234	236	high	024 Sample Size行 r2c1(Residential Inland)=236
+235	65	high	024 Sample Size行 r2c5(Small Commercial Mild)=65
+236	51%	high	024 r3"Routine tune up and maintenance" Residential Total r3c3="51%"
+237	61	high	024 r3c5="61%"去%号=61
+238	[20,2,10,2]	low	024 r6"Have never had equipment serviced" Inland=20；024无Don't know/refused与"once every two years"行，按同族025 Table1 r10c3=2、r6c1=10推得；主分区数=2
+239	[297,300]	high	025 r2 Sample Size：Residential Total c3=297、Small Commercial Total c6=300
+240	36	low	025 r9"Never" Residential Inland r9c1原文存为"36"(该行其余格亦无%)，如按百分比读为36%
+241	0	low	025 r3「Three or more times a year」Residential Mild 原格印作 --（无数据）；题型为 number，按 --→0 处理。若口径要求空值请改回 ""
+242	[9,7,8,14,17,16]	high	025 r4"Two times a year"：c1=9、c2="7%"、c3=8、c4=14、c5=17、c6=16
+243	["Once a year or annually","Never"]	high	025 Residential Total列(c3)：15(r5)、33(r9)≥15；其余1/8/10/10/13/2低于15
+244	["Never",33]	high	025 c3列最大频率值=33(r9 Never)，Sample Size 297已排除
+245	["Once every two years","Once every three years"]	high	025 c3列r6=10、r7=10
+246	Small Commercial Customers	high	025 r10 Don't know/Refused：Residential Total c3=2 < Small Commercial Total c6=4
+247	1194	low	025 Sample Size行 r2 全部6格求和 236+61+297+235+65+300=1194；若只计两个Total列则为597
+248	["Once every two years","Once every three years","Once every four years or less frequently","Don’t know/Refused"]	low	025 Small Commercial Total列(c6)：6、2、5、4<10；Sample Size(300)与Installed Central AC(n/a)排除；"Don't know/Refused"作是否计入需推断
+249	[3,1,"",""]	low	026 Wrong Dose r2：1Q2017=3、2Q2017=1、3Q2017与4Q2017为空单元格；题目"2027"应为2017(表内年份)
+250	英文	high	026 extract：语言英文(English)，无其他语言混排
+251	8	high	026 Table1 col_count=8（空白行名列+Units+Baseline 4Q2016+1Q~4Q2017+YTD）
+252	Units	low	026 表头r0c0为空白单元格，最左有字表头为r0c1="Units"
+253	YTD	high	026 表头最右 r0c7="YTD"
+254	11	high	026 Total行 r15c2=11
+255	30	high	026 Total行 r15c3=30
+256	12	high	026 Total行 r15c4=12
+257	8	high	026 Total行 r15c5=8
+258	[1,51,4,14]	high	026 r15c6=1、r15c7=51；Wrong Patient r9c7=4；Procedure Not Followed r12c7=14
+259	OCR benchmark table	low	027 图内无独立标题文字，主表/主区域标题按hint为OCR benchmark table
+260	中英混合	high	027 extract：模型名/基准名为英文，类别标签(OCR专项/通用大模型、文档解析等)为中文
+261	8	high	027 Table1 col_count=8
+262	GLM-OCR	low	027 表头r0c0为空白，最左有字表头为r0c1="GLM-OCR"(其下为基准名/类别标签列)
+263	GPT-5.2-2025-12-11	high	027 表头最右 r0c7="GPT-5.2-2025-12-11"
+264	94.6	high	027 r3 OmniDocBench v1.5，GLM-OCR列 c1=94.6
+265	94.0	high	027 r5 OCRBench (Text)，c1=94.0
+266	96.5	high	027 r7 UniMERNet，c1=96.5
+267	85.2	high	027 r9 PubTabNet，c1=85.2
+268	[86,93.7,86.1,"GLM-OCR"]	high	027 GLM-OCR列c1：r10 TEDS_TEST=86.0、r12 Nanonets-KIE=93.7、r13 Handwritten-Forms=86.1；突出显示=蓝绿框住的GLM-OCR

@@ -1,0 +1,51 @@
+id	answer	confidence	note
+269	学期课程表	low	028 Table1 名=学期课程表；extract「其他文字」称表框上方标题为「20  -20  学期第   学期课程表」（年份/学期为空格），题干 hint 亦为「学期课程表」，取表名
+270	中文为主，含少量英文	high	028 extract 其他文字：语言 中文为主，课程名含 windows 等英文技术词
+271	6	high	028 Table1 col_count=6（时间+周一至周五），网格 11×6 全覆盖
+272	时间	high	028 Table1 r0c0=时间
+273	星期五	high	028 Table1 r0c5=星期五
+274	计算机网络工程	high	028 表框上方「院系：计算机网络工程」（extract 其他文字）
+275	计算机网络技术	high	028 表框上方「专业：计算机网络技术」
+276	XX网络1班	high	028 表框上方「班级：XX网络1班」
+277	windows网络服务搭建配置与管理(1-15周)	high	028 Table1 r1c1 与 r2c1 文本相同（星期一第1、2节），extract 未合并故两格同值
+278	["大学生心理健康教育(1-4周)","网络设备及应用(1-16周)","",5]	low	028 r1c2/r2c3…：周三第1、2节=r1c3、r2c3=大学生心理健康教育(1-4周)；周五第9、10节=r9c5、r10c5=网络设备及应用(1-16周)；extract 明确表中无午休行→空串；「每周列数」按星期列计=5（若按总列数则6），口径需推断
+279	3	high	029 Table1 col_count=3（Fag/Antall endelig valg/Antall grupper），extract 备注 Q279=3
+280	挪威语	high	029 extract：挪威语（Norsk），含少量英文借词 Engelsk，无中文
+281	3	high	029 两张表 col_count 均为 3
+282	Fag	high	029 Table1 r0c0=Fag（Table2 首列表头为空白）
+283	Antall grupper	high	029 Table1 r0c2 / Table2 r0c2=Antall grupper
+284	33	high	029 Table1 r1c1=33（Matematikk R1）
+285	60	high	029 Table1 r9c1=60（Rettslære 1）
+286	61	high	029 Table1 r10c1=61（Sosiologi og sosialentr.）
+287	10	high	029 Table2 r1c1=10（Matematikk R2）
+288	[0,11,21,"Sosiologi og sosialentr."]	high	029 Table2 r16c1=0、r19c1=11、r20c1=21；两表 Antall endelig valg 最大值 61 对应 Sosiologi og sosialentr.（Table1 r10）
+289	Povinnosti výrobcu	high	030 extract：无独立标题行，表标题即首列表头 r0c0
+290	斯洛伐克语	high	030 extract：slovenčina，含 PDS/OZE/KVET 缩写、网址与 § 符号
+291	3	high	030 Table1 col_count=3
+292	Povinnosti výrobcu	high	030 r0c0
+293	Komentár	high	030 r0c2
+294	8	low	030 数据行（义务 1.–8.）=8，含表头共 9 行（JSON row_count=9）；按「义务条数」取 8，口径需推断
+295	vrátiť	high	030 r1c0「1. vrátiť prevádzkovateľovi …」首句动词
+296	predložiť	high	030 r2c0「2. predložiť PDS potvrdenie o pôvode …」首句动词
+297	najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky	low	030 r3c0 含两个时间条件：「uvedených do prevádzky po 15. auguste」与「najneskôr 30 dní pred uvedením …」；取作为期限的那句，extract 备注亦并列两者，口径不确定
+298	["15. apríla","15. augustu","31.12.","Prislúchajúci právny predpis"]	high	030 r5c0 第5条=15. apríla；r6c0 第6条=15. augustu；r8c0 第8条=31.12.；法律依据列名 r0c1
+299	Grupo Especial – Carnaval 2016.2 - Sábado	high	031 Table1 r0c0（colspan=3 标题行），原文含长破折号 –
+300	葡萄牙语	high	031 extract：português，小数点用逗号（9,3/9,4）
+301	3	high	031 Table1 col_count=3（徽标与社团名同格，不计独立列）
+302	Agremiação	high	031 r1c0=Agremiação
+303	Notas por Extenso	high	031 r1c2=Notas por Extenso
+304	9.3	high	031 r2c1 原文「9,3」→ 数值 9.3
+305	9.4	high	031 r3c1 原文「9,4」→ 9.4
+306	10	high	031 r5c1=10
+307	10	high	031 r6c1=10
+308	[10,3,10,9.3]	high	031 r7c1=10；Nota 满分 10 共 3 支（r5/r6/r7）；最高 10，最低 9.3（r2、r4 均 9,3）
+309	Excel测试成绩单	high	032 extract：表格标题（表格上方居中）Excel测试成绩单
+310	简体中文	high	032 extract：表头与数据均中文，分数为阿拉伯数字
+311	5	high	032 Table1 col_count=5（编号/姓名/性别/年级/分数）
+312	编号	high	032 r0c0=编号
+313	分数	high	032 r0c4=分数
+314	江凤	high	032 分数列最大值 93 在 r7，姓名=江凤（计应9班）
+315	91	low	032 表内无「张萌」，只有 r1「张明」分数 91；按最接近行取值，题面姓名与 extract 对不上
+316	93	high	032 max(r1c4…r11c4)=93
+317	江凤	high	032 r7c1，对应 r7c4=93
+318	[70,"黄小云",82,11]	high	032 最低分 min=70（r9c4），姓名 黄小云（r9c1）；计应10班 r8c3→r8c4=82；数据行 r1–r11 共 11 人

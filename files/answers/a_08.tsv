@@ -1,0 +1,51 @@
+id	answer	confidence	note
+369	Initial dye concentration (mg L⁻¹)	high	038 Table1 r4c0（Coded name=x3 同行；Table2 r3c1 一致）
+370	英文	high	038 全文档语言：Table1–4 全为英文（extract「文档语言：英文」）
+371	6	high	038 Table1（主表）row0 Factor 跨2列+Levels 跨4列，按最细一层计 6 列；扁平化 Table2 为 7 列（多行号列）
+372	Factor	high	038 Table1 r0c0（跨2列）；第1行最左字段名为 Complete name
+373	Levels	high	038 Table1 r0c2（跨4列）；第1行最右字段名为 1
+374	["25", "30", "35"]	low	038 Table1 r2c3–c5（−1/0/1 三水平）；Levels 组另含 Range 列 25–35，若计入则为 ["25–35","25","30","35"]
+375	["4", "6", "8"]	low	038 Table1 r3c3–c5；同上未计入 Range 列 4–8
+376	["4", "6", "8"]	low	038 Table1 r4c3–c5；同上未计入 Range 列 4–8
+377	["50", "100", "150"]	low	038 Table1 r5c3–c5；同上未计入 Range 列 50–150
+378	[8.635, 84.172, "Coded name", 4]	low	038 Table3 r1c2=8.635、r1c3=84.172（题面 HCMRM，图中实为 HCMM，extract 已注明）；编码列名取表头 Coded name（若指编码取值则为 x1–x4）；设计因素数量 4（Table1 四行）
+379	No	high	039 Table1 c2 收入四档系数 0.1019/0.0841/0.0999/0.1065（r7–r10），非单调下降
+380	英文	high	039 extract「文档语言：英文」
+381	6	high	039 Table1 两个模型组各跨2列，按最细一层计 6 列
+382	Variable	high	039 Table1 r0c0（rowspan=2）
+383	Utility decrement associated with moderate AD health state	low	039 Table1 r0c4（跨2列，最右组表头）；最右列叶子表头为 Bootstrap SE*
+384	-0.0014	high	039 Table1 r3c2（Age/Years 行 EQ-5D health utility 列 Coefficient；另一列为效用减值 −0.0035）
+385	0.0170	high	039 Table1 r4c2（Gender Female versus male 行 Coefficient）
+386	0.0999	high	039 Table1 r9c2（Income: $60 to 80 K 行 Coefficient）
+387	Income: $80 K and +	high	039 Table1 r10，EQ-5D Coefficient 0.1065 为四档收入中最高
+388	[0.1028, 0.0877]	low	039 Table1 r13c2、r14c2（EQ-5D 模型）；AD 效用减值模型对应 0.1415、0.1208，题目未指明模型
+389	132	high	040 Table1 r5c1（Current smoker 行 Control N 列）
+390	英文	high	040 extract「文档语言：英文」
+391	6	high	040 Table1 可见主表列数 6（首列表头为空）
+392	Control N = 938 N	low	040 Table1 r0c1（图中竖排三行 Control / N = 938 / N）；第 0 列（行名称列）表头为空，故取最左侧非空表头
+393	P	high	040 Table1 r0c5
+394	938	high	040 Table1 r0c1 表头「Control N = 938 N」中的样本量
+395	962	high	040 Table1 r0c3 表头「Case N = 962 N」中的样本量
+396	343	high	040 Table1 r1c1（Women 行 Control N 列）
+397	363	high	040 Table1 r1c3（Women 行 Case N 列）
+398	[14.1, 18, 54.5, 55.1]	high	040 Table1 r5c2=14.1、r5c4=18.0；Table2 r1c1=54.5、r1c3=55.1
+399	A	high	041 Table1 r2（Young/Total）Contact area：A 142.877、B 131.852、C 142.342，均值最大为 A
+400	英文	high	041 extract「文档语言：英文」
+401	8	high	041 Table1 可见主表列数 8（Subjects+Mask+3 接触面积+3 最大力）；若整幅四指标块合并计 14 列
+402	Subjects	high	041 Table1 r0c0（rowspan=2）
+403	Maximum force (N)	low	041 Table1 r0c5（跨3列，本表最右指标组）；最右列叶子表头为 C；若以整幅图下半 Table2 为准则最右组为 Maximum mean pressure (kPa)
+404	142.877±6.584	high	041 Table1 r2c2（Young/Total 行 Contact area A 列）
+405	131.852±10.934	high	041 Table1 r2c3（Young/Total 行 Contact area B 列）
+406	592.178±95.362	high	041 Table1 r6c5（Elderly/Total 行 Maximum force A 列）
+407	270.869±70.830	high	041 Table2 r2c2（Young/Total 行 Peak pressure A 列）
+408	["213.564±45.475", 2, 3, 4]	high	041 Table2 r6c4（Elderly/Total Peak pressure C）；分组数量 2（Young/Elderly）、面罩类别数量 3、指标区块数量 4（extract 元数据行明示）
+409	["应用广度", "应用深度"]	high	043 Table1 r8c1、r9c1（分类=应用能力 下辖一级项）；其二级为已覆盖的行业数、客户业务流程关键环节渗透度
+410	中文	high	043 extract「文档语言：中文（简体），无英文」
+411	3	high	043 Table1 表头 分类 | 一级 | 二级
+412	分类	high	043 Table1 r0c0
+413	二级	high	043 Table1 r0c2
+414	6	low	043 Table1「一级」列去重 6 项：模型能力、工具平台能力、开放性、应用广度、应用深度、应用生态；若指「分类」列一级则为 3
+415	["模型能力", "工具平台能力", "开放性"]	high	043 Table1 分类=产品能力（r1–r7，rowspan=7）下辖一级三项
+416	应用广度	high	043 Table1 r8c1（应用能力下一级之一，另一为应用深度）
+417	应用生态	high	043 Table1 r10c1（生态能力 r10–r11 下辖唯一一级）
+418	["功能丰富度", "对用户数据隐私保护、数据安全措施", "已覆盖的行业数"]	high	043 Table1 r3c2（工具平台能力二级之一，亦可取平台成熟度/易上手程度）、r7c2（开放性第二项，题面「开发性」应为「开放性」笔误）、r8c2（应用广度二级）

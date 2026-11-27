@@ -1,0 +1,51 @@
+id	answer	confidence	note
+319	116.03	low	Table1 r7c1 面积="共有宗地面积46768.6㎡/房屋建筑面积116.03㎡"；"房产面积"取房屋建筑面积，与宗地面积存在口径歧义
+320	简体中文	high	033extract 其他文字「语言：简体中文」
+321	2	high	Table1 col_count=2（左列字段名+右列值）
+322	权利人	low	表头行数为0，取左列首个字段名 r0c0（口径为推断）
+323	权利其他状况	low	表头行数为0，取左列最末字段名 r9c0（口径为推断）
+324	共同共有	high	Table1 r1c1
+325	国有建设用地使用权/房屋所有权	high	Table1 r4c1
+326	出让/商品房	high	Table1 r5c1
+327	城镇住宅用地/成套住宅	high	Table1 r6c1
+328	["46768.6㎡","116.03㎡","2077年08月31日止","纵向"]	high	共有宗地/房屋建筑面积拆自 r7c1；使用期限 r8c1；表格方向见其他文字「纵向」
+329	员工信息表	high	034extract 其他文字：文档标题「员工信息表」（hint 写作"员工工作信息表"，图中无"工作"二字）
+330	简体中文	high	其他文字「简体中文为主，夹带英文/拼音」，取主要语言
+331	5	high	主表 Table1 员工基本信息 col_count=5（col4 为头像列）
+332	姓名	low	表头行数为0，左列字段名首格 Table1 r0c0
+333	姓名拼音	low	Table1 字段名分布在 col0 与 col2，最右侧字段名列首格 r0c2；col4 为无文字头像
+334	王嵩	high	Table1 r0c1
+335	WS WANG SONG	high	Table1 r0c3
+336	男	high	Table1 r1c3
+337	2000-04-03	high	Table1 r6c3（colspan2）
+338	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司","5"]	high	手机/电子邮件=Table2 r0c1、r0c3；入职公司=Table4 r0c3；职级=Table4 r5c3
+339	Quarkdown	high	其他文字派生统计：各工具✅总数 Quarkdown 7 为最多（Typst/AsciiDoc 5、MDX 4、LaTeX 3）
+340	英文	high	其他文字「语言：英文」
+341	6	high	Table1 col_count=6
+342	Concise and readable	low	第1列表头单元格为空（无列名），取最左列首个字段名 r1c0；若按有文字表头则为 Quarkdown(r0c1)
+343	MDX	high	最右列表头 r0c5
+344	4	high	r1 行 ✅ 计数：Quarkdown/Typst/AsciiDoc/MDX（LaTeX 为 ❌）
+345	["AsciiDoc","MDX"]	high	r2c4、r2c5 为 ❌
+346	Partial	high	LaTeX × Scripting = r3c2
+347	Experimental	high	Typst × Static site export = r6c3
+348	["Third-party","HTML, PDF, TXT","HTML, PDF, ePub","HTML"]	high	r4c5、r9c1、r9c4、r9c5
+349	NINGBO	high	Table1 r0c1「出境关别 NINGBO」（r3c6 离境口岸亦为 NINGBO）
+350	简体中文	high	其他文字「简体中文为主，并夹带英文/拼音」，取主要语言
+351	8	low	主表取 Table1 报关单表头信息区 col_count=8；若"主表"指 Table2 商品明细表则=10
+352	境内发货人	low	表头行数为0，Table1 r0c0；跨三个表存在歧义
+353	备案号	low	Table1 顶行最右字段 r0c6(colspan2)；若以商品明细表为主表则为「征免」
+354	121.75	low	手写批注三段 19CT/121.75/1.2，题型为 number 故取其中的数值段 121.75；若口径要三段需改为字符串
+355	是	high	其他文字记载黑色墨水手写批注三段（y≈700–880）
+356	否	high	其他文字「多级表头：无」
+357	8539500000	high	Table2 r1c1
+358	["是","是","否","是"]	high	拍摄方向=横向；金额列=单价/总价币制（值被打码）；无「订单号」字段；含1行商品明细 Table2 r1
+359	课程表	high	其他文字：表格上方居中标题「课程表」
+360	简体中文	high	其他文字「语言：简体中文」
+361	7	high	Table1 col_count=7
+362	上午	high	表头行 r0c0
+363	星期五	high	表头行 r0c6
+364	班会	high	星期一列 col2 × 第一节 row1 = r1c2
+365	语文	high	r1c3（星期二第一节）
+366	数学	high	r1c6（星期五第一节）
+367	体育	high	第三节=9:55-10:30 即 row5，周一 col2 → r5c2
+368	["数学","音乐","5","2"]	high	周三第三节 r5c4；周四第六节 r11c5；上午5节/下午2节正课见其他文字

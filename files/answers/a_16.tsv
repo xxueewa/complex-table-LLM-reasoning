@@ -1,0 +1,51 @@
+id	answer	confidence	note
+769	45	low	080 Table1（46 行单表）：Balance 段 Cash=row16，六值 167971/181210/183715/211069/239550/272530 与 Cash Flow 段 Closing Cash Balance=row45 逐格相同。题型 number，故给 0 基行号 45（行标签为 Closing Cash Balance；若按 1 基则为 46）
+770	181210	high	080 Table1 row45 "Closing Cash Balance" col2(2013)=181210
+771	158311	high	080 Table1 row2 "Revenue" col6(2017)=158311
+772	2474	high	080 Table1 row13 "Net Earnings"(Income) col1(2012)=2474（row32 CashFlow Net Earnings 同值）
+773	295951	high	080 Table1 row20 "Total Assets" col5(2016)=295951=35671+260280
+774	37505	high	080 Table1 row35 "Cash from Operations" col3(2014)=37505
+775	293627	high	080 Table1 row28 "Shareholder's Equity"(合计行) col6(2017)=293627；row25 同名分区标题六个年度值均为空，故取 row28
+776	99736	high	080 Table1 2017 Revenue 158311 - 2017 COGS 58575 = 99736（与 row4 Gross Profit 2017 吻合）
+777	13239	high	080 Table1 row45 Closing Cash Balance：2013 181210 - 2012 167971 = 13239（与 row43 Net Increase in Cash 2013 吻合）
+778	2017	high	080 Table1 row13 Net Earnings 2012-2017 = 2474/11791/21075/26713/28227/33346，最高 2017=33346
+779	{"row_count":2,"col_count":5,"cells":[{"text":"SCHOOL","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"BOARD","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"CLASSES","row":0,"col":2,"rowspan":1,"colspan":3},{"text":"CLASS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"STRENGTH","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"SPORTS","row":1,"col":4,"rowspan":1,"colspan":1}]}	high	081 Table1 表头 row0-1；SCHOOL/BOARD rowspan=2，CLASSES colspan=3 覆盖 col2-4，二级表头 CLASS/STRENGTH/SPORTS 在 row1；与 _verify/081.md 及 headersquestion Q779 参考一致
+780	CBSE	high	081 Table1 row2 col1（ABC Public School rowspan=2 的 BOARD 格）
+781	65	high	081 Table1 row2 col3（ABC Public School / XI / STRENGTH）
+782	Sports facility is not available for this class	high	081 Table1 row3 col4（ABC Public School / XII / SPORTS；ABC 两行均为 not available）
+783	45	high	081 Table1 row4 col3（XYZ Public School / X / STRENGTH）
+784	82	high	081 Table1 row6 col3（XYZ Public School / XII / STRENGTH）=82；草稿 45 为跨行继承错误（r4c3 属 X 班）
+785	Sports facility is available for this class	high	081 Table1 row5 col4（XYZ Public School / XI / SPORTS）
+786	105	high	081 Table1 65(row2c3)+40(row3c3)=105（ABC 两个班级 XI/XII）
+787	165	high	081 Table1 45(row4c3)+38(row5c3)+82(row6c3)=165（XYZ 三个班级 X/XI/XII）
+788	XYZ Public School XII	high	081 Table1 全表 STRENGTH 最大 =82，位于 row6（XYZ Public School / XII）；次高 65=ABC XI
+789	{"row_count":2,"col_count":12,"cells":[{"text":"序号","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"项目编码","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"项目名称","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"项目特征描述","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"计量单位","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"工程量","row":0,"col":5,"rowspan":2,"colspan":1},{"text":"综合单价(元)","row":0,"col":6,"rowspan":2,"colspan":1},{"text":"合价(元)","row":0,"col":7,"rowspan":2,"colspan":1},{"text":"其中","row":0,"col":8,"rowspan":1,"colspan":3},{"text":"备注","row":0,"col":11,"rowspan":2,"colspan":1},{"text":"人工费","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"机械费","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"管理费","row":1,"col":10,"rowspan":1,"colspan":1}]}	high	082 Table1 表头 row0-1；「其中」colspan=3 下辖人工费/机械费/管理费(col8-10)，其余 9 列 rowspan=2；单位在列名括号内无独立单位行
+790	表1-2 分部分项工程量清单及计价表（ 号清单）	high	082「其他文字」表格标题（居中加粗，括号内「号」前留空，图中无内容）
+791	第 7 页 共 10 页	low	082「其他文字」表头上方右侧页码标识；截图底部续页表头另有一处「第 8 页 共 10 页」，本表数据行所在页为第 7 页；图中数字两侧空格数不确定
+792	现浇构件钢筋	high	082 Table1 row2 序号24 col2 项目名称=现浇构件钢筋（特征：HRB400）；草稿 r0c2 取到表头，错
+793	2.238	high	082 Table1 row2 序号24 col5 工程量=2.238（t）；草稿取表头，错
+794	塑料管	high	082 Table1 row7 序号28 col2 项目名称=塑料管
+795	82809	high	082 Table1 row6「污水」分组小计行 col7 合价(元)=82809
+796	12786	high	082 Table1 col7 合价：序号24 10260 + 25 619 + 26 1329 + 27 578 = 12786（污水小计 82809 为更大范围小计，不含入内）
+797	16196	high	082 Table1 row6 污水小计：col8 人工费 12403 + col9 机械费 3793 = 16196
+798	污水	high	082 Table1 row6 col2：仅名称列有值「污水」，其余序号/编码/工程量等 7 格为空，为分组小计行
+799	{"row_count":2,"col_count":7,"cells":[{"text":"Form name","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"A","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"B","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total fields (X = A × B)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Fields with errors (Y)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Error rate* (Y/X) × 100 (%)","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"X/Y","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"%age","row":1,"col":6,"rowspan":1,"colspan":1}]}	high	083 Table1 表头 row0-1；Error rate colspan=2 覆盖 col5-6，其下 X/Y 与 %age；标题「The Error Rate on Different Forms」为跨 7 列合并标题不计入表头，与 headersquestion Q799 参考一致
+800	35184	high	083 Table1 row3 Breast pathology col3 Total fields=35184（48×733）
+801	2	high	083 Table1 row4 Clinical follow-up col4 Fields with errors=2
+802	0.26	high	083 Table1 row5 Patient consent col6 %age=0.26（col5 X/Y=0.0026）
+803	20	high	083 Table1 row7 Demographics col1 A=20
+804	63	high	083 Table1 row8 Specimen accession col4 Fields with errors=63
+805	81714	high	083 Table1 row9 Total col3 Total fields=81714（=35184+16725+4169+6960+18676）
+806	201	high	083 Table1 High Risk Errors 三子项 col4 Fields with errors：188(row3)+2(row4)+11(row5)=201
+807	25636	high	083 Table1 Low Risk Errors 两子项 col3 Total fields：6960(row7)+18676(row8)=25636
+808	Breast pathology	high	083 Table1 col6 %age：Breast pathology 0.53 最高（其余 0.01/0.26/0.13/0.34，Total 行 0.33 非表单）
+809	{"row_count":1,"col_count":12,"cells":[{"text":"Chemical name","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"International number","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Vendor","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Resistance index","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Density g/m³","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Viscosity m²/s","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Freezing point °C","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Packaging","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Pack size","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Unit","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Price $","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Last update","row":0,"col":11,"rowspan":1,"colspan":1}]}	high	084 Table1：单位行（g/m³ / m²/s / °C / $）并入所属列名、不单独计表头行，故 row_count=1、col_count=12，与 headersquestion Q809 及 _verify/084.md 一致；表下筛选行与左侧勾选框列不计入
+810	Formosa	high	084 Table1 row5 Ferric Nitrate col2 Vendor=Formosa
+811	4535.26	high	084 Table1 row6 n-Pentane col4 Density g/m³=4535.26（单位在列名内，不抄入数值）
+812	250.00	high	084 Table1 row7 Glycol Ether PM col8 Pack size=250.00（单位在 col9 Unit=kg；草稿 250 为同值去尾零写法）
+813	LG Chem.	high	084 Table1 row9 Zinc Oxide USP col2 Vendor=LG Chem.
+814	95.91	high	084 Table1 row10 Ortho-Dichlorobenzene col5 Viscosity m²/s=95.91
+815	April 25, 2017	high	084 Table1 row14 Phosphoric Acid 85% col11 Last update=April 25, 2017
+816	4899.3	high	084 Table1 col4 Density：Ferric Nitrate 364.04(row5) + n-Pentane 4535.26(row6) = 4899.30
+817	Stearalkonium Chloride	low	084 Table1 col3 Resistance index 可见 15 行最大值 0.9658 并列出现两次：Stearalkonium Chloride(row8) 与 Guar Gum(row13)；按表内先后取首行，若 gold 要求全部则应含 Guar Gum
+818	205	high	084 Table1 col8 Pack size：Ortho-Dichlorobenzene 105.00(row10) + Ethoxylated Fatty Acid 100.00(row11) = 205

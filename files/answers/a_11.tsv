@@ -1,0 +1,51 @@
+id	answer	confidence	note
+519	套餐表	high	055 Table1；extract「其他文字」：标题 套餐表（页面顶部居中黑色大字）
+520	中文为主，夹带英文/型号与单位	high	055 extract 语言项原文「简体中文为主，夹带英文/型号与单位（DDR4、ECC、i7-8750H、P2000、G 等）」；若 gold 为短口径可能写作「中文」或「中英混合」
+521	13	high	055 Table1 col_count=13（套餐/处理器/内存/固态硬盘1/固态硬盘2/机械盘1/机械盘2/系统/屏幕/显卡/显存/价格/活动价）
+522	套餐	high	055 Table1 r0c0
+523	活动价	high	055 Table1 r0c12
+524	官方标配(原封)	low	055 Table1 r1c0 为「套餐」列第一个分类值；同列其余取值 套餐A-F(定制/原封)、套餐G/H(原封)、加内存(定制)、加机械硬盘(定制)，「之一」gold 可能取其中任一项
+525	是	high	055 extract 其他文字：红色文字（表示本店定制）= 套餐A/B/C/E/F(定制)、加内存/加机械硬盘(定制) 及固态硬盘1/2 列部分值；表头整行红底白字
+526	是	high	055 Table1 内存列含「8G DDR4」「16G DDR4」，r10/r11 备注「仅限DDR4」
+527	是	high	055 Table1 含价格列 c11「价格」与 c12「活动价」
+528	[399,79999,"是",3]	low	最低活动价=399（r12 加1000G机械硬盘 活动价列；若只统计套餐行则最低为 20699，见_verify/055 第5条口径分歧）；最高活动价=79999（r9 套餐H c12）；注2「3年内非人为原因质量问题硬件免费换新」属换货规则（无退货条款，按“退换”记 是）；表格下方说明 3 条（注1/注2/注3）
+529	6	low	056 正文模块内蓝色标签 6 个（Day2 BP模块Problem 上午、Day3 BP模块Product、Day5 BP模块Business、Day2 BP模块Problem 下午、Day2 BP模块Solution、Day5 Story|Pitch Deck）；若连表头 Day1「机会发现」/Day6「路演与成果」一起计则为 8，与_verify/056 第1条登记的 6/8 口径分歧一致
+530	中文为主，夹带英文术语	high	056 extract 语言项原文（AI、PBI、BP模块、MVP、Vibe Coding、Pitch Deck、Story）
+531	7	low	056 Table1 col_count=7（1 个时间列 + Day1-Day6）；若不计时序列 6 列，见_verify/056 第3条口径待确认
+532	时间段	low	056 表头 r0c0 无文字（extract：时间列无文字标题，仅显示 9:30|12:00 等时间段）；gold 可能为「时间」/「时间段」或改取 r0c1「Day 1 / 机会发现」，见_verify/056 第2条
+533	Day 6 / 路演与成果	high	056 extract「最右侧字段：Day 6 / 路演与成果」（r0c6，单元格含 Day 名 + 彩色标签两行）
+534	6	high	056 extract 其他文字：天数 6（Day 1 - Day 6）
+535	是	high	056 左侧时间轴 9:30|12:00、12:00|14:00、14:00|17:30、17:30|19:00、19:00|21:00、21:30、22:00，extract 记为覆盖上午/中午/下午/傍晚/晚间
+536	是	high	056 r1c6「项目路演 / 完成展示与答辩」（Day 6 上午）；另 Day 5 晚「路演演练」
+537	是	high	056 r3c3「MVP AI开发实战」、r5c3「MVP开发推进」
+538	["是","是","是","22:00"]	high	自由调整 2 处（r2「自由调整 + 午餐」c1 colspan=6、r4「自由调整 + 阶段整理 + 晚餐」）；评审记录 3 处（r5 c2/c4/c5）；复盘 2 处（r6「阶段复盘 + 明确次日目标」、r5c2「复盘并改进产品方案」）；最后时间段 22:00「晚间休息」（r7；21:30 是否独立计时段见_verify/056 第5条）
+539	芯片公司这么挣钱，员工能拿到多少？	high	057 extract「大标题」行
+540	中文为主，夹带英文/外文	high	057 extract 语言项原文（CEO、SK、Wind、The Chosun Daily、The Korea Herald、Finance.BigGo、THE PAPER）
+541	5	high	057 Table1 col_count=5（公司名列/年份列/CEO总薪酬/人均工资/人均奖金）
+542	公司	low	057 表头 r0c0、r0c1 在图中均无文字标题（r0c0 位置为「澎湃·美数课」栏目标识），第 0 列为公司名；gold 可能为「CEO总薪酬」（最左侧有文字的表头）或「澎湃·美数课」，见_verify/057 第1条
+543	人均奖金	high	057 Table1 r0c4
+544	万美元	high	057 extract「单位：万美元」（写在英伟达块右侧，r2c4 覆盖全部数值列）
+545	30.1	high	057 Table1 r3c3（英伟达 2025 人均工资）
+546	4986.6	high	057 Table1 r3c2（英伟达 2025 CEO总薪酬）
+547	1.8	high	057 Table1 r6c4（阿斯麦 2025 人均奖金）；_verify/057 第5条记两遍读数一致
+548	[3.6,47.7,39.3,5]	high	台积电人均奖金2025 r10c4=3.6；SK海力士人均奖金2026E r15c4=47.7；三星电子人均奖金2026E r20c4=39.3；公司数量=5（英伟达/阿斯麦/台积电/SK海力士/三星电子）
+549	{"row_count":1,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"# Shots","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"DeepSeek-V3.2 Base","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Flash Base","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Pro Base","row":0,"col":5,"rowspan":1,"colspan":1}]}	low	58.pdf Table 1 表头仅 1 行、6 列（首列为竖排大类列、表头空白）；_verify/058 第2条记旧版按 5 列建模（丢弃首列）或将 Benchmark 记 colspan=2，且来自 pdf 文字层重建无像素核对
+550	["MoE","MoE","MoE"]	low	58.pdf r1c3/c4/c5（Architecture 行三模型列，按表头左→右 V3.2/Flash/Pro）；058 为文字层重建，列归属未经像素核对
+551	1.6T	low	58.pdf r3c5（# Total Params 行 DeepSeek-V4-Pro Base）；纯数值口径则为 1.6；文字层重建，列归属待核
+552	[80.1,82.6,83.1]	low	58.pdf r4c3/c4/c5 AGIEval (EM) 三模型列；文字层重建，列归属待核
+553	73.5	low	58.pdf r7c5（MMLU-Pro (EM) 行 DeepSeek-V4-Pro Base）；文字层重建，列归属待核
+554	[62.8,69.5,76.8]	low	58.pdf r22c3/c4/c5 HumanEval (Pass@1)；文字层重建，列归属待核
+555	44.7	low	58.pdf r27c4（LongBench-V2 (EM)，Long Context 组唯一一行，Flash Base 列）；文字层重建，列归属待核
+556	8	low	58.pdf r7c5 73.5 − r7c3 65.5 = 8.0；文字层重建，列归属待核
+557	DeepSeek-V4-Pro Base	low	58.pdf AGIEval (EM) r4 三值 80.1/82.6/83.1，最高 83.1 落在 c5 即 DeepSeek-V4-Pro Base；文字层重建
+558	183.9	low	58.pdf World Knowl. 组 C-Eval (EM) r9c5 93.1 + CMMLU (EM) r10c5 90.8 = 183.9；文字层重建，列归属待核
+559	{"row_count":1,"col_count":8,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Opus-4.6 Max","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"GPT-5.4 xHigh","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Gemini-3.1-Pro High","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"K2.6 Thinking","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"GLM-5.1 Thinking","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"DS-V4-Pro Max","row":0,"col":7,"rowspan":1,"colspan":1}]}	low	59.pdf Table 6 表头 1 行 8 列（首列竖排大类列无表头文字）；_verify/059 第2条记旧版 col_count=7 未含该列，且来自 pdf 文字层重建无像素核对
+560	[46.2,45.3,75.6,36.9,38.1,57.9]	low	59.pdf r2c2-c7 SimpleQA-Verified (Pass@1)，按表头六模型列 Opus/GPT/Gemini/K2.6/GLM/DS 顺序；文字层重建，列归属待核
+561	3206	low	59.pdf r7c7（Codeforces (Rating) DS-V4-Pro Max）；文字层重建
+562	90.2	low	59.pdf r11c7（Apex Shortlist (Pass@1) DS-V4-Pro Max）；文字层重建
+563	75.1	low	59.pdf r14c3（Terminal Bench 2.0 (Acc) GPT-5.4 xHigh）；文字层重建
+564	1619	low	59.pdf r20c2（GDPval-AA (Elo) Opus-4.6 Max）；文字层重建
+565	40.7	low	59.pdf r22c6（Toolathlon (Pass@1) GLM-5.1 Thinking）；文字层重建
+566	4.2	low	59.pdf GPQA Diamond r4c4 94.3 − r4c7 90.1 = 4.2；文字层重建，列归属待核
+567	60.9	low	59.pdf Apex (Pass@1) r10 c2-c7 = 34.5/54.1/60.9/24.0/11.5/38.3，最高 60.9（Gemini-3.1-Pro High）；文字层重建
+568	82.80	low	59.pdf BrowseComp (Pass@1) r18：c4 85.9 + c5 83.2 + c6 79.3 = 248.4，÷3 = 82.80；文字层重建，列归属待核

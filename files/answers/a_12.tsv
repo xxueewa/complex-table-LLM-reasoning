@@ -1,0 +1,51 @@
+id	answer	confidence	note
+569	{"row_count":1,"col_count":9,"cells":[{"text":"Difficulty","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Category","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Agent Win","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"RAG Win","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Agent%","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"RAG%","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":0,"col":8,"rowspan":1,"colspan":1}]}	high	Table 9 表头仅1行×9列，无列组（Agent Win/RAG Win/Tie 与 Agent%/RAG%/Tie% 均为单层，Difficulty 的合并只在正文）；与草稿一致
+570	[869,536,159,174]	high	Table 9 Total 行 r5：# c2=869、Agent Win c3=536、RAG Win c4=159、Tie c5=174；脚本草稿[196,321,168,184,869]误把整列#都取走
+571	16.2	high	Table 10 r1c1 Tool Calls（V4 Agentic Search，表无列组）
+572	10453	high	Table 10 r2c2 Prefill (tokens)（V4 Retrieval Augmented Search）
+573	289	high	Table 11 Objective Q&A Subtotal r5c2，# 列在 Internal Evaluation 列组之外
+574	28.5	high	Table 11 Subjective Q&A Subtotal r13c6 V4%，属 Internal Evaluation (内部综合评估) 列组；非 Objective Subtotal r5c6=27.3
+575	61.5	high	Table 11 TOTAL r14c8 tie%，属 Internal Evaluation 列组；非同组 c5 tie=588
+576	377	high	Table 9 Total 行 Agent Win r5c3 536 − RAG Win r5c4 159 = 377；脚本草稿 67 为错值
+577	218	high	Table 10 Output tokens r1c3 1526 − r2c3 1308 = 218
+578	368	high	Table 11 TOTAL r14c3 V4 win 269 + r14c4 V3.2 win 99 = 368，两值同属 Internal Evaluation 列组
+579	{"row_count":2,"col_count":9,"cells":[{"text":"Category","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Subcategory","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Internal Evaluation (内部综合评估)","row":0,"col":3,"rowspan":1,"colspan":6},{"text":"DS win","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Gem win","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":8,"rowspan":1,"colspan":1}]}	high	Table 12 表头2行×9列，唯一列组 Internal Evaluation (内部综合评估) colspan=6 覆盖 c3–c8；与草稿一致
+580	["Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52]	low	Table 12 Business Writing 组 Subtotal 行 r11 全行（c3–c8 属 Internal Evaluation 列组，c0 被大类 rowspan 覆盖）；是否包含行标签口径不明，纯数值版为[1349,879,436,34,65.16,32.32,2.52]
+581	73.29	high	Table 12 Email & Letter r5c6 DS%，属 Internal Evaluation 列组
+582	98	high	Table 12 Media Writing 组 Ad Copy r13c4 Gem win；脚本草稿 101 落在 r12c4（Social Media）为错行
+583	68	high	Table 12 Everyday Writing 组 Reflection r23c3 DS win；脚本草稿 54 落在 r21c3（Congratulatory）为错行
+584	40.00	high	Table 12 Oral Writing 组 Dialogue r30c6 DS%，属 Internal Evaluation 列组（同组 c7 Gem%=60.00 易混）
+585	3170	high	Table 12 Total r44c2，# 列在 Internal Evaluation 列组之外；与草稿一致
+586	188	high	Table 12 Business Writing/Report r2c3 DS win 350 − r2c4 Gem win 162 = 188，两列同属 Internal Evaluation 列组
+587	Review (介绍评价)	high	Table 12 Everyday Writing 子类 DS% 列 c6（Internal Evaluation 组）：r21 53.47、r22 71.00、r23 75.56、r24 80.00、r25 77.27，最高 r24 Review (介绍评价)；Subtotal r26 69.49 不计
+588	642	high	Table 12 Media Writing Subtotal r20c3 DS win 386 + r20c4 Gem win 256 = 642（Internal Evaluation 列组）
+589	{"row_count":2,"col_count":14,"cells":[{"text":"Subcategory (文体)","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Instruction Following(指令遵循)","row":0,"col":2,"rowspan":1,"colspan":6},{"text":"Writing Quality (写作质量)","row":0,"col":8,"rowspan":1,"colspan":6},{"text":"DS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"DS","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":10,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":13,"rowspan":1,"colspan":1}]}	high	Table 13 表头2行×14列，两个列组：Instruction Following(指令遵循) c2–c7、Writing Quality (写作质量) c8–c13，组内各重复 DS/Gem/Tie/DS%/Gem%/Tie%；与草稿一致
+590	836	high	Table 13 Fiction (小说故事) r2c1，# 列不在任一列组内；与草稿一致（勿与 General Fiction r3c1=662 混）
+591	26.67	high	Table 13 Lyrics (歌词) r12c5 = 指令遵循组 DS%；写作质量组 DS% 在 r12c11=53.33
+592	[24,24,0]	low	Table 13 Classical Poetry r10c2/c3/c4 = 指令遵循组 DS/Gem/Tie 三值；脚本草稿[24,24,0,50,50,0]把同组 DS%/Gem%/Tie% 也带上，取值个数口径待定（备选[24,24,0,50.00,50.00,0.00]）
+593	76.79	high	Table 13 Writing Style (文笔) r9c11 = 写作质量组 DS%；指令遵循组 DS% 在 r9c5=72.32
+594	52.17	high	Table 13 General Narrative (泛记叙文) r15c6 = 指令遵循组 Gem%；写作质量组 Gem% 在 r15c12=34.78
+595	[4,2,0]	low	Table 13 Creative Writing r17c8/c9/c10 = 写作质量组 DS/Gem/Tie 三值（勿取指令遵循组 r17c2/c3/c4=2,4,0）；脚本草稿[4,2,0,66.67,33.33,0]多带百分比，个数口径待定（备选[4,2,0,66.67,33.33,0.00]）
+596	515	high	写作质量组 DS r2c8 672 − 写作质量组 Gem r2c9 157 = 515；脚本草稿 349 用了指令遵循组 DS r2c2 504，属跨组错配
+597	Lyrics (歌词)	high	Table 13 指令遵循组 DS% 列 c5，遍历子类 r2–r19：60.58/55.67/62.32/54.95/67.25/66.94/66.07/72.32/50.00/53.49/26.67/74.07/62.50/47.83/55.56/33.33/100.00/50.00，仅 Lyrics 26.67<30；Total r20 60.03 不计
+598	591	high	Table 13 Fan Fiction r4：指令遵循组 DS r4c2 253 + 写作质量组 DS r4c8 338 = 591
+599	{"row_count":1,"col_count":11,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Area (ha)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Species","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"% Area planted","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Mean annual rainfall (mm)","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"*Rain distrib.","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Pre-treatment (years)","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Forest age (years)","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Mean soil depth (m)","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"BFI","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Key references","row":0,"col":10,"rowspan":1,"colspan":1}]}	high	Table 1 表头1行×11列，单层无列组；首列（站点名）表头为空串；与草稿一致
+600	8700	high	Table 1 Traralgon Ck (Vic) r1c1 Area (ha)；与草稿一致
+601	P. radiata	high	Table 1 Redhill (NSW) r2c2 Species（Traralgon 为 Eucalypt）；与草稿一致
+602	100	high	Table 1 Pine Ck (Vic) r3c3 % Area planted；与草稿一致
+603	0.64	high	Table 1 Glendhu 2 (NZ) r5c9 BFI；与草稿一致
+604	1504	high	Table 1 Cathedral Peak 3 (SA) r7c4 Mean annual rainfall (mm)（勿取 r6c4 Cathedral Peak 2=1436）
+605	17	high	Table 1 Lambrechtbos B (SA) r9c6 Pre-treatment (years)；与草稿一致（勿取 r9c7 Forest age=20）
+606	2940	high	Table 1 r6c4 1436 + r7c4 1504 = 2940（Cathedral Peak 2 与 3 的 Mean annual rainfall）
+607	Lambrechtbos B (SA)	high	Table 1 BFI 列 c9：0.37/0.39/0.26/0.28/0.64/0.66/0.75/0.78/0.87/0.72，最大 r9c9=0.87 对应 Lambrechtbos B (SA)
+608	8673	high	Table 1 r1c1 8700 − r10c1 27 = 8673（Traralgon Ck 与 Biesievlei 的 Area (ha)）
+609	{"row_count":2,"col_count":7,"cells":[{"text":"Catchment","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Rainfalla (mm)","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total flow reduction (%)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Low flow reduction (%)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Estimated from Fig. 4","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"Total flow reduction (%)b","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Low flow reduction (%)c","row":1,"col":6,"rowspan":1,"colspan":1}]}	high	Table 5 表头2行×7列，列组 Estimated from Fig. 4 覆盖 c5–c6（Estimated total/low），c3/c4 为 Published 两列；与草稿一致
+610	21	high	Table 5 Cathedral Peak 2 r2c1 Year；与草稿一致
+611	78	high	Table 5 Lambrechtsbos B Published 口径取 c4 Low flow reduction (%)=78；列组 Estimated from Fig. 4 的 c6=63 不取
+612	100	high	Table 5 Redhill Estimated 口径取列组 Estimated from Fig. 4 内 c6 Low flow reduction (%)c=100（Published c4 亦为100，不影响结果）
+613	1388 (+6)	high	Table 5 Biesievlei r6c2 Rainfalla (mm)，文本原样含括号偏移；与草稿一致
+614	69	high	Table 5 Stewarts Ck 5 r8c3 Published total flow reduction (%)=69；Estimated 组 c5=64 不取
+615	[32,35]	low	Table 5 列组 Estimated from Fig. 4 内 c5=32、c6=35；脚本草稿[32,"<20"]把 Published 组 c4 当成 Estimated low flow，属跨列组错配；另 extract r9c0=Glendhu 与 r9c1=Average reduction 同行，疑两行被合并，Glendhu 自身数据缺失，建议看图核实
+616	-9	low	Table 5 Redhill Published total r7c3 66 − Estimated total r7c5 75 = -9；若评测按绝对值则为 9
+617	Redhill	high	Table 5 Published low flow reduction 列 c4：48/53/34/78/62/100/空/(<20)，最高 r7c4=100 对应 Redhill
+618	59.5	high	Table 5 Estimated from Fig. 4 组 c5：Cathedral Peak 2 r2c5 57 与 Cathedral Peak 3 r3c5 62，(57+62)/2=59.5

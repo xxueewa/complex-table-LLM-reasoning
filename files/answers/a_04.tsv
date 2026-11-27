@@ -1,0 +1,51 @@
+id	answer	confidence	note
+169	ART. 03.- DATOS DE CONSUMO ESTIMADOS	high	018 Table4 条款标题（下划线斜体），hint=Datos de consumo estimado
+170	Spanish	high	表头 DEPENDENCIA/SITUACION/Consumo 全为西班牙语
+171	3	high	Table4 col_count=3（Partida/Servicio/Consumo）
+172	Partida	high	Table4 r0c0
+173	Consumo	high	Table4 r0c2
+174	10200	high	Table4 r2c2，原图 10.200 litros（点号为千分位）
+175	16000	high	Table4 r12c2（920.03 Casa Consistorial）
+176	10000	high	Table4 r13c2（920.03 Nuevas oficinas）
+177	2	high	Servicios generales(920.03) 组含 Casa Consistorial、Nuevas oficinas 两项
+178	["Teatro Principal","Servicios generales",5,"PCT gasóleo C"]	low	标黄=334.06 Teatro Principal；标蓝=920.03 Servicios generales（橙色才是 Deportes）；页码取页脚 Página 5 de 14；主题取页脚 PCT gasóleo C，属推断
+179	2.1. Santechnikos įtaisai	low	extract 记左栏框首行章节标题为该文字；题面 hint「Santykinis ir maksimalusis vandens srautas」在 extract 中无对应
+180	Lithuanian	high	表头 Nr./Gaminių pogrupis/Vandens srautas 为立陶宛语
+181	3	high	Table1(1.1 表) col_count=3
+182	Nr.	high	Table1 r0c0
+183	Vandens srautas [l/min.]	high	Table1 r0c2
+184	Virtuvės čiaupai	high	Table1 r1c1
+185	8	high	Table1 r1c2=8,0（逗号为小数点）→8
+186	Virtuvės kriauklės čiaupai	high	Table2(1.2 表) r1c1
+187	2	high	Table2 r1c2=2,0→2
+188	["Virtuvės kriauklės čiaupai",6,"l/min.",3]	high	Table3(1.3 表) r1c1 与 r1c3=6,0→6；单位取表头 [l/min.]；本文档共 3 表
+189	Program 1.1: Food regulatory activity and services to the Minister and Parliament	high	Table1 r2c0 表内首行加粗标题
+190	English	high	表内文字全英文
+191	6	high	Table1 col_count=6（1 行名列 + 5 年度列）
+192	Program 1.1: Food regulatory activity and services to the Minister and Parliament	low	Table1 r0c0/r1c0 皆空，行名列无表头文字，取左列首个标签 r2c0
+193	2015-16 Forward year 3	high	Table1 r0c5
+194	22429	high	Table1 r7c1（Total for Program 1.1 × 2011-12）
+195	21572	high	Table1 r8c2（Total expenses for Outcome 1 × 2012-13 Budget）
+196	0	low	Table1 r6c3（Operating deficit (surplus) × 2013-14）为「-」，按 nil 记 0
+197	2169	low	extract 中无「Expenses from own-source income」行，取最接近行 Revenues from independent sources r5c5
+198	[129,129,"$'000",5]	high	Table2 r1c1/r1c2=129；Table1 r1c1–c5 单位 $'000；年度列 r0c1–r0c5 共 5
+199	Material composition limits	high	hint 即表名；extract 注明图内无独立标题行
+200	English	high	Material/C%/Si% 及 ASTM 牌号，英文加符号
+201	3	high	Table1 col_count=3
+202	Material	high	Table1 r0c0
+203	Si%	high	Table1 r0c2
+204	≤0.3	high	Table1 r1c1
+205	≤0.6	high	Table1 r1c2
+206	≤0.08	high	Table1 r6c1
+207	0.38-0.48	high	Table1 r9c1
+208	[0.22,0.45,8,16]	low	BTM 疑为 B7M 笔误，取实测行 r10c2=0.220→0.22；2HM C% 取实测行 r12c1=0.450→0.45；红色限值单元=4 限值行×2 列=8，绿色数值单元=8 实测行×2 列=16（extract 配色核验注）
+209	Statement of financial position	high	hint 即表名；extract 注明图内无独立标题文字
+210	English	high	ASSETS/LIABILITIES/EQUITY 全英文
+211	6	high	Table1 col_count=6（项目列 + 5 年度列）
+212	ASSETS	low	r0c0/r1c0 空，最左项目列无表头文字，取左列首个标签 r2c0
+213	Forward estimate 2015-16	high	Table1 r0c5
+214	12884	high	Table1 r13c1（Total assets × Estimated actual 2011-12）
+215	13178	high	Table1 r13c2（Total assets × Budget estimate 2012-13）
+216	7615	high	Table1 r26c3（Total liabilities × 2013-14）
+217	5563	high	Table1 r32c5（Total equity × 2015-16）
+218	[2806,6485,5735,5]	high	r4c1 Cash 2011-12=2806；r5c2 Receivables 2012-13=6485；r23c4 Employees 2014-15=5735；年度列 5

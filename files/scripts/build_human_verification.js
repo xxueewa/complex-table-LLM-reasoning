@@ -2,173 +2,150 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '../..');
-const VERIFY_DIR = path.join(ROOT, 'files/extract_result/_verify');
-const EXTRACT_DIR = path.join(ROOT, 'files/extract_result');
+const ANS = path.join(ROOT, 'files/answers');
+const HQ = path.join(ROOT, 'files/headersquestion.md');
+const EXTRACT = path.join(ROOT, 'files/extract_result');
 const OUT = path.join(ROOT, 'human_verification.md');
 
-const TESTS = fs.readFileSync(path.join(ROOT, 'files/tests.md'), 'utf8').split('\n');
-const norm = s => s.replace(/^0+/, '').padStart(3, '0');
-
-const rawRanges = [];
-TESTS.forEach((line, idx) => {
-    const m = /^## ([0-9]+)\.(?:jpg|jpeg|png|pdf|webp)/.exec(line.trim());
-    if (m) rawRanges.push({ id: norm(m[1]), qLine: idx + 1 });
-});
-
-const qcount = {};
-for (let i = 0; i < rawRanges.length; i++) {
-    const start = rawRanges[i].qLine;
-    const end = i + 1 < rawRanges.length ? rawRanges[i + 1].qLine - 1 : TESTS.length;
-    let n = 0;
-    for (let r = start; r < end; r++) if (/^- Q\d+/.test(TESTS[r])) n++;
-    qcount[rawRanges[i].id] = (qcount[rawRanges[i].id] || 0) + n;
+const tests = fs.readFileSync(path.join(ROOT, 'files/tests.md'), 'utf8').split('\n');
+let cur = null;
+const Q = {};
+for (const raw of tests) {
+    const t = raw.trim();
+    const h = /^## ([0-9]+)\./.exec(t);
+    if (h) { cur = h[1].replace(/^0+/, '').padStart(3, '0'); continue; }
+    const q = /^- Q(\d+) \[([^\]]+)\]\s*(.*)$/.exec(t);
+    if (q) Q[+q[1]] = { doc: cur, kind: q[2], text: q[3] };
 }
-const docIds = [...new Set(rawRanges.map(r => r.id))].sort();
 
-const fragments = new Map();
-if (fs.existsSync(VERIFY_DIR)) {
-    for (const f of fs.readdirSync(VERIFY_DIR).filter(f => f.endsWith('.md'))) {
-        const id = f.replace(/\.md$/, '');
-        fragments.set(id, fs.readFileSync(path.join(VERIFY_DIR, f), 'utf8').trim());
+const ans = {}, low = {};
+for (const f of fs.readdirSync(ANS).filter(f => /^a_\d+\.tsv$/.test(f))) {
+    for (const l of fs.readFileSync(path.join(ANS, f), 'utf8').split('\n')) {
+        if (!l.trim() || /^id\t/.test(l)) continue;
+        const c = l.split('\t');
+        const id = Number(c[0]);
+        if (!Number.isInteger(id)) continue;
+        const rec = { answer: c[1] || '', conf: (c[2] || '').toLowerCase(), note: c.slice(3).join('\t').trim() };
+        ans[id] = rec;
+        if (rec.conf === 'low') low[id] = rec;
     }
 }
 
-const extractIds = fs.readdirSync(EXTRACT_DIR)
-    .filter(f => /^\d{3}extract\.md$/.test(f))
-    .map(f => f.replace('extract.md', ''));
+const refs = {};
+if (fs.existsSync(HQ)) {
+    const txt = fs.readFileSync(HQ, 'utf8');
+    const re = /### Q(\d+)[^\n]*\n[\s\S]*?```json\n([\s\S]*?)```/g;
+    let m;
+    while ((m = re.exec(txt))) {
+        try { refs[+m[1]] = JSON.parse(m[2]); } catch (e) { /* 忽略不可解析的参考条目 */ }
+    }
+}
+const shape = t => JSON.stringify({
+    r: t.row_count, c: t.col_count,
+    cells: (t.cells || []).map(x => [x.text, x.row, x.col, x.rowspan, x.colspan]).sort(),
+});
+const diffOnly = [];
+for (const id of Object.keys(refs).map(Number)) {
+    if (id in low || !(id in ans)) continue;
+    let mine;
+    try { mine = JSON.parse(ans[id].answer); } catch (e) { continue; }
+    if (shape(mine) !== shape(refs[id])) diffOnly.push(id);
+}
+diffOnly.sort((a, b) => a - b);
 
-const ids = [...new Set([...docIds, ...extractIds, ...fragments.keys()])].sort();
+const rows = [...Object.keys(low).map(Number), ...diffOnly].sort((a, b) => a - b);
+const cell = s => String(s).replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>');
+const typeOf = id => {
+    const seg = ((Q[id] || {}).kind || '').split('/');
+    return seg[seg.length - 1];
+};
+const submitted = (id, v) => {
+    if (typeOf(id) === 'number' && /^-?\d+(\.\d+)?([eE][-+]?\d+)?$/.test(String(v).trim())) return String(Number(v));
+    return v;
+};
 
-const TAGS = [
-    { key: '需人工', re: /\[需人工\]/g },
-    { key: '来源风险', re: /\[来源风险\]/g },
-    { key: '两遍分歧', re: /\[两遍分歧/g },
-    { key: '与旧版不符', re: /\[与旧版不符\]/g },
-    { key: '固有风险', re: /固有风险/g },
-];
-const MARK_RE = /\[需人工\]|\[来源风险\]|\[两遍分歧|\[与旧版不符|固有风险/;
-
-function tally(body) {
-    const per = {};
-    for (const t of TAGS) { const n = (body.match(t.re) || []).length; if (n) per[t.key] = n; }
-    return per;
+// 从 extract 的每张表「来源」行取图片；同一文档多页时按 TableN 区分
+const docTables = {};
+for (const id of new Set(rows.map(id => (Q[id] || {}).doc))) {
+    const f = path.join(EXTRACT, `${id}extract.md`);
+    const map = {};
+    if (fs.existsSync(f)) {
+        let curTable = null;
+        for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
+            let m = /^### Table (\d+):/.exec(line);
+            if (m) { curTable = +m[1]; continue; }
+            m = /^- 来源:\s*(\S+\.(?:jpg|jpeg|png|webp))/i.exec(line);
+            if (m && curTable) { map[curTable] = m[1]; curTable = null; }
+        }
+    }
+    docTables[id] = map;
 }
 
-// 每文档只计一次来源：有复核片段则以片段为准，否则退回 extract.md 正文标注
-const pending = new Map();
-for (const id of ids) {
-    const exPath = path.join(EXTRACT_DIR, `${id}extract.md`);
-    if (!fs.existsSync(exPath)) continue;
-    const per = fragments.has(id)
-        ? tally(fragments.get(id))
-        : tally(fs.readFileSync(exPath, 'utf8'));
-    const total = Object.values(per).reduce((a, b) => a + b, 0);
-    if (total > 0) pending.set(id, { per, total });
+function imageSize(file) {
+    const b = fs.readFileSync(path.join(ROOT, file));
+    if (b[0] === 0x89 && b[1] === 0x50) return { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+    if (b[0] === 0xFF && b[1] === 0xD8) {
+        let i = 2;
+        while (i < b.length - 9) {
+            if (b[i] !== 0xFF) { i++; continue; }
+            const marker = b[i + 1];
+            if (marker === 0xD8 || marker === 0x01 || (marker >= 0xD0 && marker <= 0xD7)) { i += 2; continue; }
+            if ((marker >= 0xC0 && marker <= 0xCF) && marker !== 0xC4 && marker !== 0xC8 && marker !== 0xCC) {
+                return { h: b.readUInt16BE(i + 5), w: b.readUInt16BE(i + 7) };
+            }
+            i += 2 + b.readUInt16BE(i + 2);
+        }
+    }
+    return null;
 }
-const tagTotals = {};
-for (const { per } of pending.values()) for (const k in per) tagTotals[k] = (tagTotals[k] || 0) + per[k];
 
-const out = [];
+const thumbWidth = {};
+const imageCell = (id, note) => {
+    const map = docTables[(Q[id] || {}).doc] || {};
+    const nums = Object.keys(map).map(Number).sort((a, b) => a - b);
+    const m = /\bTable\s*(\d+)\b/i.exec(note);
+    const img = (m && map[+m[1]]) || (nums.length ? map[nums[0]] : '');
+    if (!img) return '';
+    if (!(img in thumbWidth)) {
+        const s = imageSize(img);
+        const r = s ? s.h / s.w : 1;
+        thumbWidth[img] = r > 2.5 ? 70 : r > 1.6 ? 90 : r > 1.0 ? 120 : 140;
+    }
+    return `<a href="${img}" target="_blank"><img src="${img}" width="${thumbWidth[img]}" alt="${path.basename(img)}" loading="lazy"></a>`;
+}
+
 const now = new Date();
 const pad = n => String(n).padStart(2, '0');
 const stamp = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())} ` +
     `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
 
-out.push('# 待人工验证清单');
+const out = [];
+out.push('# 待人工确认清单（仅不确定答案）');
 out.push('');
 out.push(`- 生成时间：${stamp}（本地时间）`);
-out.push(`- 生成脚本：\`node files/scripts/build_human_verification.js\`（可重复执行）`);
-out.push(`- 校验规则：\`extraction_rule/rule.md\`；schema 机械校验：\`node files/scripts/validate_extract.js\``);
-out.push(`- 产物目录：\`files/extract_result/\`（${extractIds.length} 个 \`xxxextract.md\`）`);
-out.push(`- 复核片段目录：\`files/extract_result/_verify/\`（${fragments.size} 个片段）`);
+out.push('- 生成脚本：`node files/scripts/build_human_verification.js`（可重复执行）');
+out.push(`- 来源：\`files/answers/*.tsv\` 中 confidence=low 的 ${Object.keys(low).length} 条` +
+    (diffOnly.length ? `；另加与 \`files/headersquestion.md\` 手工参考不一致的结构题 ${diffOnly.length} 条` : ''));
+out.push(`- 合计：${rows.length} 题`);
+out.push('- 图片：取自 `files/extract_result/*extract.md` 各表「来源」；缩略图可点击查看原图，002/005 按题目所指表格所在页取图');
 out.push('');
-out.push('## 一、索引：需要人工确认的文档');
-out.push('');
-
-const pendingIds = new Set(pending.keys());
-out.push('| 文档 | tests.md 题数 | 需人工 | 来源风险 | 两遍分歧 | 与旧版不符 | 固有风险 | 合计 |');
-out.push('|---|---|---|---|---|---|---|---|');
-for (const id of [...pendingIds].sort()) {
-    const { per, total } = pending.get(id);
-    out.push(`| ${id} | ${qcount[id] || 0} | ${per['需人工'] || 0} | ${per['来源风险'] || 0} | ${per['两遍分歧'] || 0} | ${per['与旧版不符'] || 0} | ${per['固有风险'] || 0} | ${total} |`);
-}
-out.push('');
-out.push(`**分类合计**：${TAGS.map(t => `${t.key} ${tagTotals[t.key] || 0}`).join(' / ')}；待确认文档 ${pendingIds.size} 个。`);
-out.push('');
-out.push('> 口径：**需人工** = 两遍都能读但存在判定/口径歧义或视觉遮挡；**来源风险** = 源为扫描 JPEG / 仅有 PDF 文字层，无像素级核对手段；**两遍分歧** = 第二遍与第一遍读数不同、已按证据定稿；**与旧版不符** = 本轮修正了上一版产物；**固有风险** = 文字层无格线、合并跨度只能由 x 空缺推断。');
-out.push('');
-
-out.push('## 二、两遍一致、无需人工的文档');
-out.push('');
-const clean = [], unverified = [];
-for (const id of ids) {
-    if (!fs.existsSync(path.join(EXTRACT_DIR, `${id}extract.md`))) continue;
-    if (pendingIds.has(id)) continue;
-    if (fragments.has(id)) clean.push(id); else unverified.push(id);
-}
-out.push(clean.length ? clean.join('、') : '（无）');
-out.push('');
-out.push('> 说明：`files/extract_result/_verify/<id>.md` 复核片段是「已完成第二遍独立复核」的唯一凭证。');
-out.push('');
-out.push('## 二b、有产物但缺复核片段（第二遍未留痕）');
-out.push('');
-out.push('| 文档 | 状态 |');
-out.push('|---|---|');
-for (const id of unverified) out.push(`| ${id} | 待补第二遍复核 |`);
-if (!unverified.length) out.push('| — | 全部产物均已有复核片段 |');
-out.push('');
-
-out.push('## 三、未生成产物的文档');
-out.push('');
-out.push('| 文档 | 原因 |');
-out.push('|---|---|');
-const skipped = [];
-for (const id of ids) {
-    if (!fs.existsSync(path.join(EXTRACT_DIR, `${id}extract.md`))) skipped.push(id);
-}
-for (const id of skipped) {
-    out.push(`| ${id} | tests.md 中无对应题目，或本机无源文件，按「只抽 tests.md 被问到的表格」口径跳过 |`);
-}
-if (!skipped.length) out.push('| — | 全部题库文档均已产出 |');
-out.push('');
-
-const srcIds = new Set();
-for (const dir of ['files/images', 'files/pdf']) {
-    const p = path.join(ROOT, dir);
-    if (!fs.existsSync(p)) continue;
-    for (const f of fs.readdirSync(p)) {
-        const m = /^([0-9]+)\.(?:jpg|jpeg|png|pdf|webp)$/i.exec(f);
-        if (m) srcIds.add(norm(m[1]));
+out.push('| 题号 | 图片 | 问题 | 答案 | 不确定的原因 |');
+out.push('|---|---|---|---|---|');
+for (const id of rows) {
+    const q = Q[id] || {};
+    const rec = low[id] || ans[id];
+    let reason = rec.note || '';
+    if (!(id in low) && rec) {
+        const mine = JSON.parse(rec.answer);
+        const same = mine.row_count === refs[id].row_count && mine.col_count === refs[id].col_count;
+        const diff = same
+            ? '行列数一致、单元格建模不同'
+            : `行列数不同（参考 ${refs[id].row_count}×${refs[id].col_count} / 现答案 ${mine.row_count}×${mine.col_count}）`;
+        reason = `与 files/headersquestion.md 手工参考答案不一致（${diff}）` + (reason ? `；${reason}` : '');
     }
-}
-const orphan = [...srcIds].filter(id => !(id in qcount)).sort();
-out.push(`> 本机存在源文件、但 tests.md 未出任何题目的文档（因此不抽取）：${orphan.join('、') || '无'}`);
-out.push('');
-
-out.push('## 四、明细（逐文档）');
-out.push('');
-for (const id of [...pendingIds].sort()) {
-    out.push(`---`);
-    out.push('');
-    if (fragments.has(id)) {
-        out.push(fragments.get(id).replace(/^# .*$/m, `# ${id} 需人工确认项`));
-    } else {
-        const body = fs.readFileSync(path.join(EXTRACT_DIR, `${id}extract.md`), 'utf8');
-        const lines = body.split('\n').filter(l => MARK_RE.test(l));
-        out.push(`# ${id} 需人工确认项`);
-        out.push('');
-        out.push('（缺复核片段，以下条目取自 extract.md 正文标注）');
-        out.push('');
-        out.push(lines.join('\n'));
-    }
-    out.push('');
+    out.push(`| Q${id} | ${imageCell(id, rec ? rec.note : '')} | ${cell(q.text || '')} | ${cell(submitted(id, rec ? rec.answer : ''))} | ${cell(reason)} |`);
 }
 
-fs.writeFileSync(OUT, out.join('\n'));
-
-const withFrag = ids.filter(id => fragments.has(id)).length;
-const totalItems = [...pending.values()].reduce((a, p) => a + p.total, 0);
-console.log(`文档总数(题库口径)=${docIds.length} 产物=${extractIds.length} 复核片段=${fragments.size} 已复核=${ids.filter(id => fragments.has(id)).length}`);
-console.log(`待确认文档=${pendingIds.size} 条目=${totalItems} | ${TAGS.map(t => `${t.key}=${tagTotals[t.key] || 0}`).join(' ')}`);
-console.log(`缺复核片段的产物文档：${ids.filter(id => !fragments.has(id) && fs.existsSync(path.join(EXTRACT_DIR, `${id}extract.md`))).join('、') || '无'}`);
-console.log(`human_verification.md -> ${(fs.statSync(OUT).size / 1024).toFixed(1)} KB`);
+fs.writeFileSync(OUT, out.join('\n') + '\n');
+console.log(`low=${Object.keys(low).length} diff-only=${diffOnly.length} total=${rows.length}`);
+console.log(`-> ${OUT} (${(fs.statSync(OUT).size / 1024).toFixed(1)} KB)`);

@@ -1,0 +1,51 @@
+id	answer	confidence	note
+669	{"row_count":1,"col_count":5,"cells":[{"text":"Method","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"GPU","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"MDE/s¹","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"FPS²","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Error³","row":0,"col":4,"rowspan":1,"colspan":1}]}	high	070 Table II 单行表头，5 个列组各 1 行 1 列、无跨行跨列（extract 表头行数=1）
+670	GeForce GTX 680	high	列组 GPU（r1c1），行组 Our Method（r1c0）
+671	5.55	high	列组 Error³（r2c4），行组 CostFilter [10]
+672	46	high	列组 FPS²（r4c3），行组 RealtimeBFV [8]
+673	194.8	high	列组 MDE/s¹（r6c2），行组 ESAW [6]
+674	Quadro FX 5800	high	列组 GPU（r8c1），行组 DCBGrid [19]
+675	9.82	high	列组 Error³（r7c4），行组 RealTimeGPU [5]
+676	157.8	high	列组 MDE/s¹：Our Method r1c2 215.7 − CostFilter [10] r2c2 57.9 = 157.8
+677	Our Method	high	列组 FPS² 最大值 90（r1c3）；次高 ESAW [6] 79
+678	5.35	high	列组 Error³：最高 DCBGrid [19] r8c4 10.90 − 最低 CostFilter [10] r2c4 5.55 = 5.35
+679	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	low	按 extract 4 行平铺；列组「杂质，不大于」按 colspan=7 覆盖 col18–24（含「其他元素」单一/总和），若按 colspan=5 则「其他元素」应上移第 1 行；files/headersquestion.md 的 Q679 参考 JSON 另把 合金牌号/名义化学成分 记 rowspan=3、「化学成分（质量分数）/%」记 row0 col23 colspan=1（与「其他元素」重叠），与此不一致，需人工定口径
+680	GB/T 3620.1—2016	high	071 右上角标准号，破折号为原表的一字线「—」，非题目表格内单元格
+681	[0.15,0.10,0.03,0.015,0.15]	high	列组「杂质，不大于」下子列 Fe/C/N/H/O = r4 c18/c19/c20/c21/c22；小数位按原表（C 为 0.10 而非 0.1）；草稿只给 1 个元素（跨列组继承 bug）
+682	4.0~5.5	high	列组「主要成分」下子列 Al（TA6 r18c3），非杂质组
+683	Ti-8Al-1Mo-1V	high	列「名义化学成分」r26c1
+684	4.0~6.0	high	列组「主要成分」下子列 Zr（TA14 r30c10）
+685	表1 工业纯钛、α型和近α型钛合金牌号和化学成分	high	071 左侧竖排表名（extract「其他文字」）
+686	0.3	high	列组「杂质，不大于」下子列 Fe（r4c18）0.15 + 子列 O（r4c22）0.15 = 0.30 → 0.3
+687	No	high	列组「主要成分」下子列 Cu（TA14 r30c9）为「—」；名义成分 Ti-2.3Al-11Sn-5Zr-1Mo-0.2Si 亦无 Cu
+688	杂质，不大于	high	第 1 行列组名（r1c18，colspan=7 覆盖 col18–24，其中 Fe C N H O 为 col18–22）；若按 colspan=5 口径其覆盖恰为 Fe…O，答案文本不变
+689	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	low	题面含两张表：本答案取 Table1「表1（续）」4×25 表头（与 071 同）；Table2 表2 的表头为 4×20（主要成分 col2–12、杂质，不大于 col13–19），若 gold 取表2 需换用；列组「杂质，不大于」按 colspan=7 作答（colspan=5 口径未决）
+690	2	high	072extract「第 1 页页码 4；第 2 页页码 5；本 PDF 共 2 页」
+691	GB/T 3620.1—2016	high	第 1 页右上角标准号（页眉，非表格单元格）
+692	表1（续）	high	第 1 页左侧竖排表名
+693	表2 β型和近β型钛合金牌号及化学成分	high	第 1 页右侧竖排表名
+694	Ti-5Mo-5V-8Cr-3Al	high	Table2 列「名义化学成分」TB2 r4c1
+695	3.0~4.5	high	Table2 列组「主要成分」下子列 Al（TB4 r6c3）
+696	Yes	high	同一页同时出现「表1（续）」（上半）与「表2 β型和近β型…」（下半，TB2–TB4）
+697	4	high	TB2 列组「主要成分」内非「—」子列：Al 2.5~3.5、V 4.7~5.7、Cr 7.5~8.5、Mo 4.7~5.7，计 4 种（不含 Ti「余量」）；与名义成分 Ti-5Mo-5V-8Cr-3Al 一致
+698	TB4	high	Table2 列组「主要成分」下子列 V（col5）=9.0~10.5 仅 TB4（TB2 4.7~5.7、TB3 7.5~8.5）
+699	{"row_count":4,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}	low	按 extract 4×20 平铺；列组「杂质，不大于」col13–19 按 colspan=7（含「其他元素」单一/总和），colspan=5 口径未决；files/headersquestion.md 的 Q699 参考 JSON 元素顺序记为 Ti Al Si V Mo Cr Fe Cu Zr Nb Pd（含 Cu、无 Sn）且 合金牌号 rowspan=3，与像素复核的 extract 不符，需人工定口径
+700	13	high	表2（续）数据行 TB5–TB17 共 13 行（row_count 17 − 表头 4 行）
+701	1.6~2.2	high	列组「主要成分」下子列 Fe（TB6 r5c7）=1.6~2.2；同表列组「杂质，不大于」下子列 Fe（c13）为「—」，故按有值的「主要成分」组作答
+702	TB8	high	列组「杂质，不大于」子列 Fe C N H O（c13–c17）求和：TB8=0.40+0.05+0.05+0.015+0.17=0.685 最高（次高 TB7 0.645）；把「其他元素」单一/总和（c18、c19）一并计入仍为 TB8，口径不影响结果
+703	2	low	列组「主要成分」下子列 Zr（c8）仅两行有值：TB9 3.5~4.5、TB17 0.5~2.5；按区间上限>1.5 计 2 个，按区间下限>1.5（整体大于）计 1 个（仅 TB9）；「—」不计
+704	2.5~3.5、2.6~3.4、—、2.5~3.5、3.0~4.0、2.5~3.5、—、—、3.0~4.5、—、3.5~4.5、2.5~3.5、3.5~5.5	low	列组「主要成分」下子列 Al（c3）TB5→TB17 共 13 格、按行序以「、」连接（题型为 string，非数组）；若 gold 只要表头文本则为「Al」，若要求杂质组需另计（本表 Al 只在「主要成分」组出现一次）
+705	8	high	列组「主要成分」下子列 Mo（c10）值>0.5 的行：TB7 30.0~34.0、TB8 14.0~16.0、TB9 3.5~4.5、TB10 4.5~5.5、TB11 14.0~16.0、TB15 4.5~5.5、TB16 4.5~5.7、TB17 5.0~7.5 = 8 个；按上限或下限口径均为 8（「—」5 行不计）
+706	Yes	high	第 1 页有表2（续）＋表3 α-β型…，第 2 页为表3（续），均属 GB/T 3620.1—2016
+707	4	low	页数 2 × 第 1 页可见主表 2 张（表2（续）、表3）= 4；若「主表」只算被提取的表2（续）则为 2×1=2
+708	Nb	low	TB14（Ti-45Nb）列组「主要成分」下子列 Nb（c9）=42.0~47.0 为唯一大值元素；但同组 Ti 列（c2）为「余量」（约 53%~58%），若把「余量」计入则含量最多的是 Ti——两种结果：计入=Ti、不计入=Nb
+709	{"row_count":3,"col_count":4,"cells":[{"text":"Invoice #123456789","row":0,"col":0,"rowspan":1,"colspan":3},{"text":"14 January 2025","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Pay to: Acme Billing Co. 123 Main St. Cityville, NA 12345","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Customer: John Smith 321 Willow Way Southeast Northwesternshire, MA 54321","row":1,"col":2,"rowspan":1,"colspan":2},{"text":"Name / Description","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Qty.","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"@","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Cost","row":2,"col":3,"rowspan":1,"colspan":1}]}	low	按 extract 的「表头行数: 3」（HTML 语义：Invoice 行 3+1、地址行 2+2、列名行 1+1+1+1）；若按视觉文字行计 6 行表头（全表 row_count 8→11）则需重算；files/headersquestion.md Q709 的合并写法与此一致，但其 row1 文本仅写「Pay to:」「Customer:」（本答案按 extract 保留整格原文）
+710	123456789	low	row0 合并格（col0 colspan=3）原文为「Invoice #123456789」；题问「编号」故取纯数字，若 gold 要求原样整格文本则为「Invoice #123456789」（或 #123456789）
+711	14 January 2025	high	row0 c3（与 Invoice 行同行）
+712	Acme Billing Co.	high	row1 c0 colspan=2 合并格「Pay to: Acme Billing Co. 123 Main St. Cityville, NA 12345」中的公司名
+713	John Smith	high	row1 c2 colspan=2 合并格「Customer: John Smith 321 Willow Way …」中的姓名
+714	[1000,0.01,10.00]	high	Paperclips r3：列「Qty.」c1=1000、列「@」c2=0.01、列「Cost」c3=10.00（小数位按原表）
+715	$ 118.80	high	Grand Total r7 c3（colspan=3 标签 + 1 数值格），原样含「$ 」
+716	110	high	列「Cost」：Paperclips r3c3 10.00 + Staples (box) r4c3 100.00 = 110.00
+717	110	high	列「Cost」Tax r6c3 8.80 ÷ 8%（r6c2）= 110.00，与 Subtotal r5c3 110.00 相符
+718	118.8	high	Subtotal r5c3 110.00 + Tax r6c3 8.80 = 118.80，即 Grand Total r7c3「$ 118.80」

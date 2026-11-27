@@ -1,0 +1,51 @@
+id	answer	confidence	note
+819	{"row_count":1,"col_count":9,"cells":[{"text":"Chemicals by producer","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Status","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Planned MT","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Produced MT","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Ordered MT","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Sold, Europe M$","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Sold, Asia M$","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Sold, Americas M$","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Sold, Total M$","row":0,"col":8,"rowspan":1,"colspan":1}]}	high	085 Table1 表头1行9列；单位行(MT/M$)并入列名不单独计行，与 _verify/085.md 及 headersquestion.md Q819 参考结构逐字一致
+820	Warning	high	085 Table1 DowDuPont 汇总行 r1c1
+821	244.97	high	085 Table1 DowDuPont 汇总行 Planned r1c2（草稿一致）
+822	61.67	high	085 Table1 Ammonium Persulfate r2，Produced MT = r2c3（草稿一致）
+823	Warning	high	085 Table1 Caustic Potash r3c1
+824	11026.43	high	085 Table1 Formosa 汇总行 r6，Sold, Total M$ = r6c8（草稿一致）
+825	Risk	high	085 Table1 LG Chem. 汇总行 r10c1
+826	36.49	high	085 Table1 r1：Produced 281.46 - Planned 244.97 = 36.49
+827	33761.56	high	085 Table1 Formosa r6：Sold Europe 15712.75 + Sold Asia 18048.81 = 33761.56（注意 LG Chem. Sold Europe=129406.7 为可疑值，本题不用）
+828	DowDuPont	high	085 Table1 可见生产商汇总行 Planned：DowDuPont 244.97(r1c2) > LG Chem. 212.62(r10c2) > Formosa 191.89(r6c2)；嵌套分组行 EDTA Plant 76.51 亦不更大
+829	{"row_count":1,"col_count":5,"cells":[{"text":"id","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"entry_id","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"field_id","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"slug","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"value","row":0,"col":4,"rowspan":1,"colspan":1}]}	high	086 Table1 表头1行5列，无合并无单位行（草稿一致）
+830	Sandeep	high	086 Table1 id=45 行 r1：slug first_name → value r1c4
+831	Singh	high	086 Table1 id=46 行 r2：slug last_name → value r2c4
+832	kamboj@yahoo.com	high	086 Table1 entry_id=5 且 slug=email_id 的行 r3（id 47）→ value r3c4；草稿取 r0c1 为误
+833	India	high	086 Table1 entry_id=5、slug=country 行 r6（id 50）→ value r6c4；草稿取 r0c1 为误
+834	Nitin	high	086 Table1 entry_id=6、slug=first_name 行 r12（id 56）→ value r12c4；草稿取 r0c1 为误
+835	343242423432	high	086 Table1 entry_id=6、slug=phone_number 行 r15（id 59）→ value r15c4；草稿取 r0c1 为误
+836	Sandeep Singh	high	086 Table1 entry_id=5：first_name r1c4 Sandeep + last_name r2c4 Singh
+837	11	high	086 Table1 entry_id=5 可见行 id 45-55（r1-r11）共 11 行；entry_id=6 为 r12-r16 共 5 行，总 16 数据行
+838	example@gmail.com	high	086 Table1 entry_id=6、slug=email_id 行 r14（id 58）→ value r14c4
+839	{"row_count":1,"col_count":13,"cells":[{"text":"Fruit","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Data1-Precision","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Data1-Recall","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Data1-F1","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Precision","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Recall","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Data2-Orig-F1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Precision","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Recall","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-F1","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Precision","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Recall","row":0,"col":11,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-F1","row":0,"col":12,"rowspan":1,"colspan":1}]}	high	087 Table1 热力图 1 行表头 13 列：r0c0 为纵轴标签 Fruit，col1-12 为 12 个横轴指标；无合并无单位行
+840	0.91	low	087 Table1 Apple r1 × Data1-Recall c2；色阶反演值（Pass2-A 与格内标注一致，最大偏差 0.0036）
+841	0.86	low	087 Table1 Banana r2 × Data2-Orig-Precision c4；色阶反演值
+842	0.28	low	087 Table1 Grapes r3 × Data2-Exp3-Recall c8；色阶反演值
+843	0.87	low	087 Table1 Mango r4 × Data2-Orig-Precision c4；色阶反演值
+844	0.18	low	087 Table1 Orange r5 × Data1-F1 c3；色阶反演值
+845	0.87	low	087 Table1 Apple r1 × Data2-Exp4-F1 c12；色阶反演值
+846	0.76	low	087 Table1 Apple：(Data1-Precision r1c1 0.61 + Data1-Recall r1c2 0.91)/2 = 0.76；色阶反演值
+847	Orange	high	087 Table1 Data1-F1 列 c3：Apple 0.71/Banana 0.36/Grapes 0.76/Mango 0.45/Orange 0.18，最低 Orange（r5c3）；0.18 与次低 0.36 差远大于色阶反演误差 0.0036
+848	0.73	low	087 Table1 Banana Data2-Orig 三项 c4/c5/c6 = 0.86/0.81/0.53，(0.86+0.81+0.53)/3 = 0.7333 → 0.73（两位小数）；色阶反演值
+849	{"row_count":2,"col_count":9,"cells":[{"text":"Games by Continent","row":0,"col":0,"rowspan":1,"colspan":9},{"text":"","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Place","row":1,"col":2,"rowspan":1,"colspan":3},{"text":"Dates","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"","row":1,"col":8,"rowspan":1,"colspan":1}]}	low	按本轮修正后的 088extract.md（表头2行、像素竖线 x=179/423/727 → Place=Flag/City/Country 即 c2-4、Dates=Year/From/To 即 c5-7、c0-1 空、c8 空）给；注意 headersquestion.md Q849 参考为 3 行（并把 Place 放 c1-3、并把子表头 Season/Number/… 计入第3行），两种口径需人工定夺，故标 low
+850	Oceania	high	088 Table1 r5c0（跨9列大洲行）；_verify/088.md 登记仅 Oceania 行首为 ▼ 展开，其余 ▲ 收起（JSON 内无箭头字符，需靠说明）
+851	Melbourne	high	088 Table1 展开子表 r7（Season Summer / Number 16）City = r7c3
+852	Australia	high	088 Table1 r7 Country = r7c4
+853	22 November	high	088 Table1 r7 From = r7c6
+854	Sydney	high	088 Table1 r8（Summer / Number 27 / Year 2000）City = r8c3
+855	1 October	high	088 Table1 r8 To = r8c7
+856	2	high	088 Table1 Oceania 展开块内数据行仅 r7（Melbourne 1956）与 r8（Sydney 2000）两条
+857	44	high	088 Table1 r8c5 Year 2000 - r7c5 Year 1956 = 44
+858	27	high	088 Table1 Year 较晚为 r8（2000 Sydney），其 Number = r8c1 = 27（Summer 27）
+859	{"count":10}	low	_verify/089.md 判读：红色(255,0,0)连通块共 10 个 = 带编号 1(r0-2,c0)/8(r7-9,c3)/15(r14,c3) 三块 + 7 个空白红块（见 089extract.md 颜色补充说明）；另一口径「仅带编号的红块」为 3。题问"一共有多少个"取 10
+860	1	high	089 Table1 最上方左侧红色合并块 = r0c0 rowspan3，编号 1（颜色说明：红 255,0,0）
+861	9	low	089 _verify/089.md 登记的未决口径：按 Q862/Q866 对"黄色小块"的同一口径（紫色块右侧 r8c1=9、r9c1=10），上方者为 9（row8）；另一口径按像素纯黄(255,255,0)小块 3(r2,c1-2)/10(r9,c1)/17(r17,c0)，最靠上为 3。证据不硬，标 low
+862	[9, 10]	low	_verify/089.md 判读：紫色大块 7（r6-9,c0）右侧与其同高的成对小块 r8c1=9、r9c1=10，按 Q866 口径记为紫色区域内黄色小块 → [9,10]；严格像素上 9 为橙(255,192,0)、10 为黄(255,255,0)，若只取纯黄则为 [10]
+863	18	high	089 Table1 底部 r18 绿色横条（c0 编号块 + c1-6 空白合并条，绿 0,176,80）编号 = 18（r18c0）
+864	8	high	089 Table1 中部红色大块 r7c3 rowspan3，编号 8
+865	13	high	089 Table1 最大蓝色块 = r12c0 rowspan5 colspan3（深蓝 0,112,192），编号 13（_verify/089.md 覆盖检查同此）
+866	19	high	089 Table1 紫色区域内黄色编号 9(r8c1) + 10(r9c1) = 19
+867	33	high	089 Table1 绿色块编号 4(r3c0) + 11(r10c0) + 18(r18c0) = 33
+868	[1, 4, 5, 6, 7, 11, 12, 13, 17, 18]	high	089 Table1 col0 自上而下含编号块：1(r0-2)、4(r3)、5(r4)、6(r5)、7(r6-9)、11(r10)、12(r11,c0-2)、13(r12-16,c0-2)、17(r17)、18(r18)；_verify/089.md 覆盖检查一致

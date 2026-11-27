@@ -1,0 +1,908 @@
+id	doc	kind/type	status	answer	why
+1	001	structure/json	OK	{"row_count":1,"col_count":3,"cells":[{"text":"公司名称","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"工具名称","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"国别","row":0,"col":2,"rowspan":1,"colspan":1}]}	行列裁剪 rows=1 cols=3
+2	001	extract/string	PATTERN		非模板句式
+3	001	thinking/number	PATTERN		尾串 "产品有多少个" 无算符
+4	001	thinking/number	PATTERN		尾串 "产品有多少个" 无算符
+5	002	extract/json_array	PATTERN		
+6	002	extract/number	PATTERN		非模板句式
+7	002	extract/json_array	PATTERN		
+8	002	extract/json_array	PATTERN		
+9	002	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+10	002	thinking/number	PATTERN		无算符尾
+11	002	thinking/number	PATTERN		无算符尾
+12	002	thinking/number	PATTERN		无算符尾
+13	002	thinking/number	PATTERN		无算符尾
+14	002	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+15	002	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+16	003	extract/number	PATTERN		非模板句式
+17	003	extract/json_array	PATTERN		
+18	003	extract/json_array	PATTERN		
+19	003	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+20	003	thinking/number	PATTERN		无算符尾
+21	005	extract/json_array	PATTERN		
+22	005	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+23	005	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+24	005	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+25	006	structure/json	OK	{"row_count":1,"col_count":1,"cells":[{"text":"项目","row":0,"col":0,"rowspan":1,"colspan":1}]}	行列裁剪 rows=1 cols=1
+26	006	extract/json_array	PATTERN		
+27	006	extract/json_array	PATTERN		
+28	006	thinking/number	PATTERN		无算符尾
+29	006	thinking/number	PATTERN		无算符尾
+30	006	thinking/number	PATTERN		无算符尾
+31	006	thinking/number	PATTERN		无算符尾
+32	006	structure/json	OK	{"row_count":2,"col_count":1,"cells":[{"text":"项目","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"分类为以公允价值计量且变动计入当期损益的金融资产小计","row":1,"col":0,"rowspan":1,"colspan":1}]}	行列裁剪 rows=2 cols=1
+33	006	extract/json_array	PATTERN		
+34	006	extract/number	PATTERN		非模板句式
+35	006	extract/json_array	PATTERN		
+36	006	extract/json_array	PATTERN		
+37	006	extract/number	PATTERN		非模板句式
+38	006	extract/json_array	PATTERN		
+39	006	thinking/number	MISS_LOC		操作数 1/2
+40	006	thinking/number	MISS_LOC		操作数 1/2
+41	006	thinking/number	PATTERN		尾串 "插值是多少" 无算符
+42	006	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+43	006	structure/json	OK	{"row_count":2,"col_count":1,"cells":[{"text":"单位名称","row":0,"col":0,"rowspan":2,"colspan":1}]}	行列裁剪 rows=2 cols=1
+44	006	extract/json_array	PATTERN		
+45	006	extract/number	PATTERN		非模板句式
+46	006	extract/number	PATTERN		非模板句式
+47	006	thinking/string	PATTERN		thinking/string 交人工或 agent
+48	006	thinking/number	PATTERN		无算符尾
+49	006	thinking/number	PATTERN		尾串 "账款总计多少" 无算符
+50	006	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+569	060	structure/json	OK	{"row_count":1,"col_count":9,"cells":[{"text":"Difficulty","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Category","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Agent Win","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"RAG Win","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Agent%","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"RAG%","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":0,"col":8,"rowspan":1,"colspan":1}]}	表头 1 行
+51	007	structure/json	OK	{"row_count":1,"col_count":1,"cells":[{"text":"项目","row":0,"col":0,"rowspan":1,"colspan":1}]}	行列裁剪 rows=1 cols=1
+52	007	thinking/number	PATTERN		无算符尾
+53	007	thinking/number	PATTERN		无算符尾
+54	007	thinking/string	PATTERN		thinking/string 交人工或 agent
+55	007	thinking/number	PATTERN		无算符尾
+56	007	thinking/number	PATTERN		无算符尾
+57	007	extract/json_array	PATTERN		
+58	007	extract/json_array	PATTERN		
+59	007	extract/json_array	PATTERN		
+60	008	extract/json_array	PATTERN		
+61	008	extract/json_array	PATTERN		
+62	008	extract/number	PATTERN		非模板句式
+64	008	thinking/number	PATTERN		无算符尾
+65	008	thinking/number	PATTERN		无算符尾
+66	008	thinking/string	PATTERN		thinking/string 交人工或 agent
+67	008	extract/number	PATTERN		非模板句式
+68	008	extract/number	PATTERN		非模板句式
+69	008	thinking/number	PATTERN		无算符尾
+70	008	thinking/number	PATTERN		无算符尾
+71	010	thinking/string	PATTERN		thinking/string 交人工或 agent
+72	010	extract/string	PATTERN		非模板句式
+73	010	extract/string	PATTERN		非模板句式
+74	010	thinking/number	PATTERN		尾串 "持续时间是多少分钟" 无算符
+75	010	extract/json_array	PATTERN		
+76	010	extract/string	PATTERN		非模板句式
+77	010	extract/string	PATTERN		非模板句式
+78	010	thinking/number	PATTERN		无算符尾
+79	010	thinking/number	PATTERN		无算符尾
+80	010	thinking/string	PATTERN		thinking/string 交人工或 agent
+81	010	thinking/number	PATTERN		无算符尾
+82	010	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+83	010	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+84	010	thinking/number	PATTERN		无算符尾
+85	010	extract/string	PATTERN		非模板句式
+86	010	extract/string	PATTERN		非模板句式
+87	010	extract/string	PATTERN		非模板句式
+88	010	extract/string	PATTERN		非模板句式
+89	010	extract/json_array	PATTERN		
+90	010	extract/json_array	PATTERN		
+91	010	thinking/number	PATTERN		无算符尾
+92	010	thinking/number	PATTERN		无算符尾
+93	010	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+94	010	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+95	010	extract/string	PATTERN		非模板句式
+96	010	extract/string	PATTERN		非模板句式
+97	010	thinking/number	PATTERN		无算符尾
+98	010	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+99	011	extract/string	PATTERN		非模板句式
+100	011	extract/string	PATTERN		非模板句式
+101	011	thinking/number	PATTERN		无算符尾
+102	011	extract/string	PATTERN		非模板句式
+103	011	extract/string	PATTERN		非模板句式
+104	011	extract/string	PATTERN		非模板句式
+105	011	extract/number	PATTERN		非模板句式
+106	011	extract/string	PATTERN		非模板句式
+107	011	extract/string	PATTERN		非模板句式
+108	011	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+109	012	extract/string	PATTERN		非模板句式
+110	012	extract/string	PATTERN		非模板句式
+111	012	thinking/number	PATTERN		无算符尾
+112	012	extract/string	PATTERN		非模板句式
+113	012	extract/string	PATTERN		非模板句式
+114	012	extract/string	PATTERN		非模板句式
+115	012	extract/string	PATTERN		非模板句式
+116	012	extract/string	PATTERN		非模板句式
+117	012	extract/string	PATTERN		非模板句式
+118	012	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+119	013	extract/string	PATTERN		非模板句式
+120	013	extract/string	PATTERN		非模板句式
+121	013	extract/number	PATTERN		非模板句式
+122	013	extract/string	PATTERN		非模板句式
+123	013	extract/string	PATTERN		非模板句式
+124	013	extract/string	PATTERN		非模板句式
+125	013	extract/string	PATTERN		非模板句式
+126	013	thinking/string	PATTERN		thinking/string 交人工或 agent
+127	013	extract/string	PATTERN		非模板句式
+128	013	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+129	014	extract/string	PATTERN		非模板句式
+130	014	extract/string	PATTERN		非模板句式
+131	014	extract/number	PATTERN		非模板句式
+132	014	extract/string	PATTERN		非模板句式
+133	014	extract/string	PATTERN		非模板句式
+134	014	extract/number	PATTERN		非模板句式
+135	014	extract/number	PATTERN		非模板句式
+136	014	extract/number	PATTERN		非模板句式
+137	014	extract/number	PATTERN		非模板句式
+138	014	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+139	015	extract/string	PATTERN		非模板句式
+140	015	extract/string	PATTERN		非模板句式
+141	015	extract/number	PATTERN		非模板句式
+142	015	extract/string	PATTERN		非模板句式
+143	015	extract/string	PATTERN		非模板句式
+144	015	extract/string	PATTERN		非模板句式
+145	015	extract/string	PATTERN		非模板句式
+146	015	thinking/number	PATTERN		尾串 "最高电压是多少" 无算符
+147	015	thinking/string	PATTERN		thinking/string 交人工或 agent
+148	015	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+149	016	extract/string	PATTERN		非模板句式
+150	016	extract/string	PATTERN		非模板句式
+151	016	extract/number	PATTERN		非模板句式
+152	016	extract/string	PATTERN		非模板句式
+153	016	extract/string	PATTERN		非模板句式
+154	016	extract/string	PATTERN		非模板句式
+155	016	extract/string	PATTERN		非模板句式
+156	016	extract/string	PATTERN		非模板句式
+157	016	extract/string	PATTERN		非模板句式
+158	016	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+159	017	extract/string	PATTERN		非模板句式
+160	017	extract/string	PATTERN		非模板句式
+161	017	extract/number	PATTERN		非模板句式
+162	017	extract/string	PATTERN		非模板句式
+163	017	extract/string	PATTERN		非模板句式
+164	017	extract/string	PATTERN		非模板句式
+165	017	extract/string	PATTERN		非模板句式
+166	017	extract/string	PATTERN		非模板句式
+167	017	extract/string	PATTERN		非模板句式
+168	017	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+169	018	extract/string	PATTERN		非模板句式
+170	018	extract/string	PATTERN		非模板句式
+171	018	extract/number	PATTERN		非模板句式
+172	018	extract/string	PATTERN		非模板句式
+173	018	extract/string	PATTERN		非模板句式
+174	018	extract/number	PATTERN		非模板句式
+175	018	extract/number	PATTERN		非模板句式
+176	018	extract/number	PATTERN		非模板句式
+177	018	extract/number	PATTERN		非模板句式
+178	018	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+179	019	extract/string	PATTERN		非模板句式
+180	019	extract/string	PATTERN		非模板句式
+181	019	extract/number	PATTERN		非模板句式
+182	019	extract/string	PATTERN		非模板句式
+183	019	extract/string	PATTERN		非模板句式
+184	019	extract/string	PATTERN		非模板句式
+185	019	extract/number	PATTERN		非模板句式
+186	019	extract/string	PATTERN		非模板句式
+187	019	extract/number	PATTERN		非模板句式
+188	019	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+189	020	extract/string	PATTERN		非模板句式
+190	020	extract/string	PATTERN		非模板句式
+191	020	extract/number	PATTERN		非模板句式
+192	020	extract/string	PATTERN		非模板句式
+193	020	extract/string	PATTERN		非模板句式
+194	020	extract/number	PATTERN		非模板句式
+195	020	extract/number	PATTERN		非模板句式
+196	020	extract/number	PATTERN		非模板句式
+197	020	extract/number	PATTERN		非模板句式
+198	020	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+199	021	extract/string	PATTERN		非模板句式
+200	021	extract/string	PATTERN		非模板句式
+201	021	extract/number	PATTERN		非模板句式
+202	021	extract/string	PATTERN		非模板句式
+203	021	extract/string	PATTERN		非模板句式
+204	021	extract/string	PATTERN		非模板句式
+205	021	extract/string	PATTERN		非模板句式
+206	021	extract/string	PATTERN		非模板句式
+207	021	extract/string	PATTERN		非模板句式
+208	021	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+209	022	extract/string	PATTERN		非模板句式
+210	022	extract/string	PATTERN		非模板句式
+211	022	extract/number	PATTERN		非模板句式
+212	022	extract/string	PATTERN		非模板句式
+213	022	extract/string	PATTERN		非模板句式
+214	022	extract/number	PATTERN		非模板句式
+215	022	extract/number	PATTERN		非模板句式
+216	022	extract/number	PATTERN		非模板句式
+217	022	extract/number	PATTERN		非模板句式
+218	022	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+219	023	thinking/number	PATTERN		尾串 "城市，患病率是多少" 无算符
+220	023	extract/string	PATTERN		非模板句式
+221	023	extract/number	PATTERN		非模板句式
+222	023	extract/string	PATTERN		非模板句式
+223	023	extract/string	PATTERN		非模板句式
+224	023	extract/number	PATTERN		非模板句式
+225	023	extract/number	PATTERN		非模板句式
+226	023	extract/number	PATTERN		非模板句式
+227	023	extract/number	PATTERN		非模板句式
+228	023	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+229	024	extract/string	PATTERN		非模板句式
+230	024	extract/string	PATTERN		非模板句式
+231	024	extract/number	PATTERN		非模板句式
+232	024	extract/string	PATTERN		非模板句式
+233	024	extract/string	PATTERN		非模板句式
+234	024	extract/number	PATTERN		非模板句式
+235	024	extract/number	PATTERN		非模板句式
+236	024	extract/string	PATTERN		非模板句式
+237	024	extract/number	PATTERN		非模板句式
+238	024	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+239	025	extract/json_array	PATTERN		
+240	025	extract/string	PATTERN		非模板句式
+241	025	extract/number	PATTERN		非模板句式
+242	025	extract/json_array	PATTERN		
+243	025	extract/json_array	PATTERN		
+244	025	extract/json_array	PATTERN		
+245	025	extract/json_array	PATTERN		
+246	025	extract/string	PATTERN		非模板句式
+247	025	thinking/number	PATTERN		无算符尾
+248	025	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+249	026	extract/json_array	PATTERN		
+250	026	extract/string	PATTERN		非模板句式
+251	026	extract/number	PATTERN		非模板句式
+252	026	extract/string	PATTERN		非模板句式
+253	026	extract/string	PATTERN		非模板句式
+254	026	extract/number	PATTERN		非模板句式
+255	026	extract/number	PATTERN		非模板句式
+256	026	extract/number	PATTERN		非模板句式
+257	026	extract/number	PATTERN		非模板句式
+258	026	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+259	027	extract/string	PATTERN		非模板句式
+260	027	extract/string	PATTERN		非模板句式
+261	027	extract/number	PATTERN		非模板句式
+262	027	extract/string	PATTERN		非模板句式
+263	027	extract/string	PATTERN		非模板句式
+264	027	extract/number	PATTERN		非模板句式
+265	027	extract/number	PATTERN		非模板句式
+266	027	extract/number	PATTERN		非模板句式
+267	027	extract/number	PATTERN		非模板句式
+268	027	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+269	028	extract/string	PATTERN		非模板句式
+270	028	extract/string	PATTERN		非模板句式
+271	028	extract/number	PATTERN		非模板句式
+272	028	extract/string	PATTERN		非模板句式
+273	028	extract/string	PATTERN		非模板句式
+274	028	extract/string	PATTERN		非模板句式
+275	028	extract/string	PATTERN		非模板句式
+276	028	extract/string	PATTERN		非模板句式
+277	028	extract/string	PATTERN		非模板句式
+278	028	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+279	029	extract/number	PATTERN		非模板句式
+280	029	extract/string	PATTERN		非模板句式
+281	029	extract/number	PATTERN		非模板句式
+282	029	extract/string	PATTERN		非模板句式
+283	029	extract/string	PATTERN		非模板句式
+284	029	extract/number	PATTERN		非模板句式
+285	029	extract/number	PATTERN		非模板句式
+286	029	extract/number	PATTERN		非模板句式
+287	029	extract/number	PATTERN		非模板句式
+288	029	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+289	030	extract/string	PATTERN		非模板句式
+290	030	extract/string	PATTERN		非模板句式
+291	030	extract/number	PATTERN		非模板句式
+292	030	extract/string	PATTERN		非模板句式
+293	030	extract/string	PATTERN		非模板句式
+294	030	extract/number	PATTERN		非模板句式
+295	030	extract/string	PATTERN		非模板句式
+296	030	extract/string	PATTERN		非模板句式
+297	030	extract/string	PATTERN		非模板句式
+298	030	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+299	031	extract/string	PATTERN		非模板句式
+300	031	extract/string	PATTERN		非模板句式
+301	031	extract/number	PATTERN		非模板句式
+302	031	extract/string	PATTERN		非模板句式
+303	031	extract/string	PATTERN		非模板句式
+304	031	extract/number	PATTERN		非模板句式
+305	031	extract/number	PATTERN		非模板句式
+306	031	extract/number	PATTERN		非模板句式
+307	031	extract/number	PATTERN		非模板句式
+308	031	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+309	032	extract/string	PATTERN		非模板句式
+310	032	extract/string	PATTERN		非模板句式
+311	032	extract/number	PATTERN		非模板句式
+312	032	extract/string	PATTERN		非模板句式
+313	032	extract/string	PATTERN		非模板句式
+314	032	extract/string	PATTERN		非模板句式
+315	032	extract/number	PATTERN		非模板句式
+316	032	extract/number	PATTERN		非模板句式
+317	032	extract/string	PATTERN		非模板句式
+318	032	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+319	033	extract/number	PATTERN		非模板句式
+320	033	extract/string	PATTERN		非模板句式
+321	033	extract/number	PATTERN		非模板句式
+322	033	extract/string	PATTERN		非模板句式
+323	033	extract/string	PATTERN		非模板句式
+324	033	extract/string	PATTERN		非模板句式
+325	033	extract/string	PATTERN		非模板句式
+326	033	extract/string	PATTERN		非模板句式
+327	033	extract/string	PATTERN		非模板句式
+328	033	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+329	034	extract/string	PATTERN		非模板句式
+330	034	extract/string	PATTERN		非模板句式
+331	034	extract/number	PATTERN		非模板句式
+332	034	extract/string	PATTERN		非模板句式
+333	034	extract/string	PATTERN		非模板句式
+334	034	extract/string	PATTERN		非模板句式
+335	034	extract/string	PATTERN		非模板句式
+336	034	extract/string	PATTERN		非模板句式
+337	034	extract/string	PATTERN		非模板句式
+338	034	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+339	035	thinking/string	PATTERN		thinking/string 交人工或 agent
+340	035	extract/string	PATTERN		非模板句式
+341	035	extract/number	PATTERN		非模板句式
+342	035	extract/string	PATTERN		非模板句式
+343	035	extract/string	PATTERN		非模板句式
+344	035	extract/number	PATTERN		非模板句式
+345	035	extract/string	PATTERN		非模板句式
+346	035	extract/string	PATTERN		非模板句式
+347	035	extract/string	PATTERN		非模板句式
+348	035	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+349	036	extract/string	PATTERN		非模板句式
+350	036	extract/string	PATTERN		非模板句式
+351	036	extract/number	PATTERN		非模板句式
+352	036	extract/string	PATTERN		非模板句式
+353	036	extract/string	PATTERN		非模板句式
+354	036	extract/number	PATTERN		非模板句式
+355	036	extract/string	PATTERN		非模板句式
+356	036	extract/string	PATTERN		非模板句式
+357	036	extract/string	PATTERN		非模板句式
+358	036	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+359	037	extract/string	PATTERN		非模板句式
+360	037	extract/string	PATTERN		非模板句式
+361	037	extract/number	PATTERN		非模板句式
+362	037	extract/string	PATTERN		非模板句式
+363	037	extract/string	PATTERN		非模板句式
+364	037	extract/string	PATTERN		非模板句式
+365	037	extract/string	PATTERN		非模板句式
+366	037	extract/string	PATTERN		非模板句式
+367	037	extract/string	PATTERN		非模板句式
+368	037	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+369	038	extract/string	PATTERN		非模板句式
+370	038	extract/string	PATTERN		非模板句式
+371	038	extract/number	PATTERN		非模板句式
+372	038	extract/string	PATTERN		非模板句式
+373	038	extract/string	PATTERN		非模板句式
+374	038	extract/string	PATTERN		非模板句式
+375	038	extract/string	PATTERN		非模板句式
+376	038	extract/string	PATTERN		非模板句式
+377	038	extract/string	PATTERN		非模板句式
+378	038	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+379	039	extract/string	PATTERN		非模板句式
+380	039	extract/string	PATTERN		非模板句式
+381	039	extract/number	PATTERN		非模板句式
+382	039	extract/string	PATTERN		非模板句式
+383	039	extract/string	PATTERN		非模板句式
+384	039	extract/string	PATTERN		非模板句式
+385	039	extract/number	PATTERN		非模板句式
+386	039	extract/number	PATTERN		非模板句式
+387	039	extract/string	PATTERN		非模板句式
+388	039	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+389	040	extract/number	PATTERN		非模板句式
+390	040	extract/string	PATTERN		非模板句式
+391	040	extract/number	PATTERN		非模板句式
+392	040	extract/string	PATTERN		非模板句式
+393	040	extract/string	PATTERN		非模板句式
+394	040	extract/number	PATTERN		非模板句式
+395	040	extract/number	PATTERN		非模板句式
+396	040	extract/number	PATTERN		非模板句式
+397	040	extract/number	PATTERN		非模板句式
+398	040	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+399	041	extract/string	PATTERN		非模板句式
+400	041	extract/string	PATTERN		非模板句式
+401	041	extract/number	PATTERN		非模板句式
+402	041	extract/string	PATTERN		非模板句式
+403	041	extract/string	PATTERN		非模板句式
+404	041	extract/string	PATTERN		非模板句式
+405	041	extract/string	PATTERN		非模板句式
+406	041	extract/string	PATTERN		非模板句式
+407	041	extract/string	PATTERN		非模板句式
+408	041	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+409	043	extract/json_array	PATTERN		
+410	043	extract/string	PATTERN		非模板句式
+411	043	extract/number	PATTERN		非模板句式
+412	043	extract/string	PATTERN		非模板句式
+413	043	extract/string	PATTERN		非模板句式
+414	043	extract/number	PATTERN		非模板句式
+415	043	extract/string	PATTERN		非模板句式
+416	043	extract/string	PATTERN		非模板句式
+417	043	extract/string	PATTERN		非模板句式
+418	043	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+419	044	extract/string	PATTERN		非模板句式
+420	044	extract/string	PATTERN		非模板句式
+421	044	extract/number	PATTERN		非模板句式
+422	044	extract/string	PATTERN		非模板句式
+423	044	extract/string	PATTERN		非模板句式
+424	044	extract/string	PATTERN		非模板句式
+425	044	extract/string	PATTERN		非模板句式
+426	044	extract/string	PATTERN		非模板句式
+427	044	extract/string	PATTERN		非模板句式
+428	044	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+429	045	extract/string	PATTERN		非模板句式
+430	045	extract/string	PATTERN		非模板句式
+431	045	extract/number	PATTERN		非模板句式
+432	045	extract/string	PATTERN		非模板句式
+433	045	extract/string	PATTERN		非模板句式
+434	045	extract/number	PATTERN		非模板句式
+435	045	extract/number	PATTERN		非模板句式
+436	045	extract/number	PATTERN		非模板句式
+437	045	extract/number	PATTERN		非模板句式
+438	045	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+439	046	extract/string	PATTERN		非模板句式
+440	046	extract/string	PATTERN		非模板句式
+441	046	extract/number	PATTERN		非模板句式
+442	046	extract/string	PATTERN		非模板句式
+443	046	extract/string	PATTERN		非模板句式
+444	046	extract/string	PATTERN		非模板句式
+445	046	extract/string	PATTERN		非模板句式
+446	046	extract/string	PATTERN		非模板句式
+447	046	extract/string	PATTERN		非模板句式
+448	046	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+449	047	thinking/number	PATTERN		无算符尾
+450	047	extract/string	PATTERN		非模板句式
+451	047	extract/number	PATTERN		非模板句式
+452	047	extract/string	PATTERN		非模板句式
+453	047	extract/string	PATTERN		非模板句式
+454	047	extract/string	PATTERN		非模板句式
+455	047	extract/string	PATTERN		非模板句式
+456	047	extract/string	PATTERN		非模板句式
+457	047	extract/string	PATTERN		非模板句式
+458	047	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+459	048	extract/string	PATTERN		非模板句式
+460	048	extract/string	PATTERN		非模板句式
+461	048	extract/number	PATTERN		非模板句式
+462	048	extract/string	PATTERN		非模板句式
+463	048	extract/string	PATTERN		非模板句式
+464	048	extract/number	PATTERN		非模板句式
+465	048	extract/number	PATTERN		非模板句式
+466	048	extract/number	PATTERN		非模板句式
+467	048	extract/number	PATTERN		非模板句式
+468	048	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+469	049	extract/string	PATTERN		非模板句式
+470	049	extract/string	PATTERN		非模板句式
+471	049	extract/number	PATTERN		非模板句式
+472	049	extract/string	PATTERN		非模板句式
+473	049	extract/string	PATTERN		非模板句式
+474	049	extract/string	PATTERN		非模板句式
+475	049	extract/string	PATTERN		非模板句式
+476	049	extract/string	PATTERN		非模板句式
+477	049	extract/string	PATTERN		非模板句式
+478	049	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+479	051	extract/string	PATTERN		非模板句式
+480	051	extract/string	PATTERN		非模板句式
+481	051	extract/number	PATTERN		非模板句式
+482	051	extract/string	PATTERN		非模板句式
+483	051	extract/string	PATTERN		非模板句式
+484	051	extract/string	PATTERN		非模板句式
+485	051	extract/string	PATTERN		非模板句式
+486	051	extract/string	PATTERN		非模板句式
+487	051	extract/string	PATTERN		非模板句式
+488	051	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+489	052	extract/json_array	PATTERN		
+490	052	extract/string	PATTERN		非模板句式
+491	052	extract/number	PATTERN		非模板句式
+492	052	extract/string	PATTERN		非模板句式
+493	052	extract/string	PATTERN		非模板句式
+494	052	extract/string	PATTERN		非模板句式
+495	052	extract/string	PATTERN		非模板句式
+496	052	extract/string	PATTERN		非模板句式
+497	052	extract/string	PATTERN		非模板句式
+498	052	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+499	053	extract/string	PATTERN		非模板句式
+500	053	extract/string	PATTERN		非模板句式
+501	053	extract/number	PATTERN		非模板句式
+502	053	extract/string	PATTERN		非模板句式
+503	053	extract/string	PATTERN		非模板句式
+504	053	extract/string	PATTERN		非模板句式
+505	053	extract/string	PATTERN		非模板句式
+506	053	extract/number	PATTERN		非模板句式
+507	053	extract/string	PATTERN		非模板句式
+508	053	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+509	054	extract/string	PATTERN		非模板句式
+510	054	extract/string	PATTERN		非模板句式
+511	054	extract/number	PATTERN		非模板句式
+512	054	extract/string	PATTERN		非模板句式
+513	054	extract/string	PATTERN		非模板句式
+514	054	extract/string	PATTERN		非模板句式
+515	054	extract/string	PATTERN		非模板句式
+516	054	extract/string	PATTERN		非模板句式
+517	054	extract/string	PATTERN		非模板句式
+518	054	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+519	055	extract/string	PATTERN		非模板句式
+520	055	extract/string	PATTERN		非模板句式
+521	055	extract/number	PATTERN		非模板句式
+522	055	extract/string	PATTERN		非模板句式
+523	055	extract/string	PATTERN		非模板句式
+524	055	extract/string	PATTERN		非模板句式
+525	055	extract/string	PATTERN		非模板句式
+526	055	extract/string	PATTERN		非模板句式
+527	055	extract/string	PATTERN		非模板句式
+528	055	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+529	056	extract/string	PATTERN		非模板句式
+530	056	extract/string	PATTERN		非模板句式
+531	056	extract/number	PATTERN		非模板句式
+532	056	extract/string	PATTERN		非模板句式
+533	056	extract/string	PATTERN		非模板句式
+534	056	extract/number	PATTERN		非模板句式
+535	056	extract/string	PATTERN		非模板句式
+536	056	extract/string	PATTERN		非模板句式
+537	056	extract/string	PATTERN		非模板句式
+538	056	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+539	057	extract/string	PATTERN		非模板句式
+540	057	extract/string	PATTERN		非模板句式
+541	057	extract/number	PATTERN		非模板句式
+542	057	extract/string	PATTERN		非模板句式
+543	057	extract/string	PATTERN		非模板句式
+544	057	extract/string	PATTERN		非模板句式
+545	057	extract/number	PATTERN		非模板句式
+546	057	extract/number	PATTERN		非模板句式
+547	057	extract/number	PATTERN		非模板句式
+548	057	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+570	060	extract/json_array	OK	[196,321,168,184,869]	n=5
+571	060	extract/number	MISS_LOC		未定位 "Table 10 V4 Agentic Search 的 Tool Calls"
+572	060	extract/number	MISS_LOC		未定位 "Table 10 V4 Retrieval Augmented Search 的 Prefill tokens"
+573	060	extract/number	AMBIG		命中 5 格
+574	060	extract/number	MISS_LOC		未定位 "Table 11 Subjective Q&A Subtotal 的 V4%"
+575	060	extract/number	AMBIG		命中 5 格
+576	060	thinking/number	OK	67	Table 9 中 Total 行 Agent Win|RAG Win => 差值
+577	060	thinking/number	MISS_LOC		操作数 0/2
+578	060	thinking/number	PATTERN		无算符尾
+579	061	structure/json	OK	{"row_count":2,"col_count":9,"cells":[{"text":"Category","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Subcategory","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Internal Evaluation (内部综合评估)","row":0,"col":3,"rowspan":1,"colspan":6},{"text":"DS win","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Gem win","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":8,"rowspan":1,"colspan":1}]}	表头 2 行
+580	061	extract/json_array	MISS_LOC		Business Writing 的 Subtotal 行
+581	061	extract/number	MISS_LOC		未定位 "Email & Letter (邮件书信) 的 DS%"
+582	061	extract/number	OK	101	r12c4
+583	061	extract/number	OK	54	r21c3
+584	061	extract/number	MISS_LOC		未定位 "Oral Writing 中 Dialogue 的 DS%"
+585	061	extract/number	OK	3170	r44c2
+586	061	thinking/number	PATTERN		无算符尾
+587	061	thinking/string	PATTERN		thinking/string 交人工或 agent
+588	061	thinking/number	MISS_LOC		操作数 1/2
+589	062	structure/json	OK	{"row_count":2,"col_count":14,"cells":[{"text":"Subcategory (文体)","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Instruction Following(指令遵循)","row":0,"col":2,"rowspan":1,"colspan":6},{"text":"Writing Quality (写作质量)","row":0,"col":8,"rowspan":1,"colspan":6},{"text":"DS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"DS","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":10,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":13,"rowspan":1,"colspan":1}]}	表头 2 行
+590	062	extract/number	OK	836	r2c1
+591	062	extract/number	AMBIG		命中 6 格
+592	062	extract/json_array	OK	[24,24,0,50,50,0]	n=6
+593	062	extract/number	AMBIG		命中 6 格
+594	062	extract/number	AMBIG		命中 6 格
+595	062	extract/json_array	OK	[4,2,0,66.67,33.33,0]	n=6
+596	062	thinking/number	OK	349	Fiction 的写作质量 DS win|Gem win => 差值
+597	062	thinking/string	PATTERN		thinking/string 交人工或 agent
+598	062	thinking/number	PATTERN		无算符尾
+599	063	structure/json	OK	{"row_count":1,"col_count":11,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Area (ha)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Species","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"% Area planted","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Mean annual rainfall (mm)","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"*Rain distrib.","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Pre-treatment (years)","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Forest age (years)","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Mean soil depth (m)","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"BFI","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Key references","row":0,"col":10,"rowspan":1,"colspan":1}]}	表头 1 行
+600	063	extract/number	OK	8700	r1c1
+601	063	extract/string	OK	P. radiata	r2c2
+602	063	extract/number	OK	100	r3c3
+603	063	extract/number	OK	0.64	r5c9
+604	063	extract/number	AMBIG		命中 2 格
+605	063	extract/number	OK	17	r9c6
+606	063	thinking/number	PATTERN		无算符尾
+607	063	thinking/string	PATTERN		thinking/string 交人工或 agent
+608	063	thinking/number	PATTERN		无算符尾
+609	064	structure/json	OK	{"row_count":2,"col_count":7,"cells":[{"text":"Catchment","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Rainfalla (mm)","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total flow reduction (%)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Low flow reduction (%)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Estimated from Fig. 4","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"Total flow reduction (%)b","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Low flow reduction (%)c","row":1,"col":6,"rowspan":1,"colspan":1}]}	表头 2 行
+610	064	extract/number	OK	21	r2c1
+611	064	extract/number	MISS_LOC		未定位 "Lambrechtsbos B 的 Published low flow reduction (%)"
+612	064	extract/number	AMBIG		命中 2 格
+613	064	extract/string	OK	1388 (+6)	r6c2
+614	064	extract/number	MISS_LOC		未定位 "Stewarts Ck 5 的 Published total flow reduction (%)"
+615	064	extract/json_array	OK	[32,"<20"]	n=2
+616	064	thinking/number	MISS_LOC		操作数 1/2
+617	064	thinking/string	PATTERN		thinking/string 交人工或 agent
+618	064	thinking/number	PATTERN		无算符尾
+619	065	structure/json	OK	{"row_count":1,"col_count":6,"cells":[{"text":"盈利预测和财务指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	表头 1 行
+620	065	extract/number	AMBIG		命中 10 格
+621	065	extract/number	AMBIG		命中 10 格
+622	065	extract/number	AMBIG		命中 10 格
+623	065	extract/string	AMBIG		命中 10 格
+624	065	extract/number	AMBIG		命中 10 格
+625	065	extract/string	MISS_LOC		未定位 "合理估值区间"
+626	065	thinking/number	PATTERN		无算符尾
+627	065	thinking/number	PATTERN		无算符尾
+628	065	thinking/string	PATTERN		thinking/string 交人工或 agent
+629	066	structure/json	OK	{"row_count":1,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022A","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023A","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"2023H1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"2023H2","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"2024H1","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"2024H2","row":0,"col":9,"rowspan":1,"colspan":1}]}	表头 1 行
+630	066	extract/json_array	MISS_LOC		调整后 2024-2026 年收入
+631	066	extract/json_array	MISS_LOC		收入前值 2024-2026 年
+632	066	extract/json_array	MISS_LOC		调整后毛利率 2024-2026 年
+633	066	extract/string	MISS_LOC		未定位 "销售费用率 2024E 调整后"
+634	066	extract/string	MISS_LOC		未定位 "归母净利率 2025E 调整后"
+635	066	extract/json_array	MISS_LOC		归母净利润前值 2024-2026 年
+636	066	thinking/number	PATTERN		无算符尾
+637	066	thinking/number	PATTERN		无算符尾
+638	066	thinking/number	PATTERN		无算符尾
+639	067	structure/json	OK	{"row_count":1,"col_count":6,"cells":[{"text":"资产负债表（百万元）","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	表头 1 行
+640	067	extract/number	OK	["现金及现金等价物","应收款项","存货净额","其他流动资产","流动资产合计","固定资产","无形资产及其他","投资性房地产","长期股权投资","资产总计","短期借款及交易性金融负债","应付款项","其他流动负债","流动负债合计","长期借款及应付债券","其他长期负债","长期负债合计","负债合计","少数股东权益","股东权益","负债和股东权益总计"]	多列
+641	067	extract/number	MISS_LOC		未定位 "利润表中 2024E 营业收入"
+642	067	extract/number	MISS_LOC		未定位 "利润表中 2025E 销售费用"
+643	067	extract/number	MISS_LOC		未定位 "现金流量表中 2022 净利润"
+644	067	extract/number	AMBIG		命中 21 格
+645	067	extract/number	AMBIG		命中 21 格
+646	067	thinking/number	PATTERN		无算符尾
+647	067	thinking/number	PATTERN		无算符尾
+648	067	thinking/number	PATTERN		无算符尾
+649	068	structure/json	OK	{"row_count":2,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":5},{"text":"After Perturb","row":0,"col":6,"rowspan":1,"colspan":4},{"text":"dev","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":9,"rowspan":1,"colspan":1}]}	表头 2 行
+650	068	extract/number	MISS_LOC		未定位 "TABLEFORMERLARGE inter 在 TABFACT Before Perturb 的 test"
+651	068	extract/number	MISS_LOC		未定位 "TAPASBASE 在 After Perturb 的 test"
+652	068	extract/number	MISS_LOC		未定位 "Eisenschlos et al. (2020) 的 testsimple"
+653	068	extract/number	MISS_LOC		未定位 "WTQ 表中 TABLEFORMERLARGE inter-sqa 的 test"
+654	068	extract/number	MISS_LOC		未定位 "WTQ 表中 TAPASLARGE inter-sqa 的 dev"
+655	068	extract/number	MISS_LOC		未定位 "TABFACT 中 TABLEFORMERBASE inter 的 testcomplex"
+656	068	thinking/number	MISS_LOC		操作数 1/2
+657	068	thinking/string	PATTERN		thinking/string 交人工或 agent
+658	068	thinking/number	MISS_LOC		操作数 0/2
+659	069	structure/json	OK	{"row_count":2,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"After Perturb","row":0,"col":4,"rowspan":1,"colspan":2},{"text":"ALL","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"SEQ","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"ALLd","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"ALL","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"VP","row":1,"col":5,"rowspan":1,"colspan":1}]}	表头 2 行
+660	069	extract/number	AMBIG		命中 2 格
+661	069	extract/number	OK	66.7	r7c4
+662	069	extract/string	MISS_LOC		未定位 "TAPASLARGE 的 VP"
+663	069	extract/number	AMBIG		命中 2 格
+664	069	extract/number	OK	61	r10c4
+665	069	extract/string	MISS_LOC		未定位 "TABLEFORMERBASE inter 的 VP"
+666	069	thinking/number	PATTERN		无算符尾
+667	069	thinking/string	PATTERN		thinking/string 交人工或 agent
+668	069	thinking/number	PATTERN		无算符尾
+669	070	structure/json	OK	{"row_count":1,"col_count":5,"cells":[{"text":"Method","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"GPU","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"MDE/s¹","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"FPS²","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Error³","row":0,"col":4,"rowspan":1,"colspan":1}]}	表头 1 行
+670	070	extract/string	OK	GeForce GTX 680	r1c1
+671	070	extract/number	OK	5.55	r2c4
+672	070	extract/number	OK	46	r4c3
+673	070	extract/number	AMBIG		命中 2 格
+674	070	extract/string	OK	Quadro FX 5800	r8c1
+675	070	extract/number	OK	9.82	r7c4
+676	070	thinking/number	MISS_LOC		操作数 0/2
+677	070	thinking/string	PATTERN		thinking/string 交人工或 agent
+678	070	thinking/number	MISS_LOC		操作数 0/2
+679	071	structure/json	OK	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	表头 4 行
+680	071	extract/string	MISS_LOC		未定位 "右上角标准号"
+681	071	extract/json_array	OK	[0.15]	n=1
+682	071	extract/string	MISS_LOC		未定位 "TA6 的 Al 范围"
+683	071	extract/string	OK	Ti-8Al-1Mo-1V	r26c1
+684	071	extract/string	MISS_LOC		未定位 "TA14 的 Zr 范围"
+685	071	extract/string	MISS_LOC		未定位 "表格左侧竖排标题"
+686	071	thinking/number	PATTERN		无算符尾
+687	071	thinking/string	PATTERN		thinking/string 交人工或 agent
+688	071	thinking/string	PATTERN		thinking/string 交人工或 agent
+689	072	structure/json	OK	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	表头 4 行
+690	072	extract/number	MISS_LOC		未定位 "PDF 页数"
+691	072	extract/string	MISS_LOC		未定位 "第1页右上角标准号"
+692	072	extract/string	MISS_LOC		未定位 "第1页左侧竖排表名"
+693	072	extract/string	MISS_LOC		未定位 "第1页右侧竖排表名"
+694	072	extract/string	AMBIG		命中 20 格
+695	072	extract/string	MISS_LOC		未定位 "TB4 的 Al 范围"
+696	072	thinking/string	PATTERN		thinking/string 交人工或 agent
+697	072	thinking/number	PATTERN		无算符尾
+698	072	thinking/string	PATTERN		thinking/string 交人工或 agent
+699	073	structure/json	OK	{"row_count":4,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}	表头 4 行
+700	073	thinking/number	PATTERN		无算符尾
+701	073	extract/string	PATTERN		非模板句式
+702	073	extract/string	PATTERN		非模板句式
+703	073	extract/string	PATTERN		非模板句式
+704	073	extract/string	MISS_LOC		未定位 "表格中的 Al 列单元格内容"
+705	073	extract/string	PATTERN		非模板句式
+706	073	thinking/string	PATTERN		thinking/string 交人工或 agent
+707	073	thinking/number	PATTERN		尾串 "乘积" 无算符
+708	073	thinking/string	PATTERN		thinking/string 交人工或 agent
+709	074	structure/json	OK	{"row_count":3,"col_count":4,"cells":[{"text":"Invoice #123456789","row":0,"col":0,"rowspan":1,"colspan":3},{"text":"14 January 2025","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Pay to: Acme Billing Co. 123 Main St. Cityville, NA 12345","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Customer: John Smith 321 Willow Way Southeast Northwesternshire, MA 54321","row":1,"col":2,"rowspan":1,"colspan":2},{"text":"Name / Description","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Qty.","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"@","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Cost","row":2,"col":3,"rowspan":1,"colspan":1}]}	表头 3 行
+710	074	extract/string	MISS_LOC		未定位 "Invoice 编号"
+711	074	extract/string	MISS_LOC		未定位 "发票日期"
+712	074	extract/string	MISS_LOC		未定位 "Pay to 公司名称"
+713	074	extract/string	MISS_LOC		未定位 "Customer 姓名"
+714	074	extract/json_array	MISS_LOC		Paperclips 的 Qty、单价、Cost
+715	074	extract/string	MISS_LOC		未定位 "Grand Total"
+716	074	thinking/number	MISS_LOC		操作数 0/2
+717	074	thinking/number	PATTERN		尾串 " Subtotal" 无算符
+718	074	thinking/number	PATTERN		无算符尾
+719	075	structure/json	OK	{"row_count":3,"col_count":13,"cells":[{"text":"Common","row":0,"col":0,"rowspan":3,"colspan":1},{"text":"Common Stock","row":0,"col":1,"rowspan":1,"colspan":4},{"text":"Investor Rounds","row":0,"col":5,"rowspan":1,"colspan":6},{"text":"Exit","row":0,"col":11,"rowspan":1,"colspan":2},{"text":"Founders' Shares","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Stock Options","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Round 1","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"Round 2","row":1,"col":8,"rowspan":1,"colspan":3},{"text":"$20000000","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Multiple","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"","row":2,"col":12,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":10,"rowspan":1,"colspan":1}]}	表头 3 行
+720	075	extract/number	MISS_LOC		未定位 "Stock Options 变量值"
+721	075	extract/string	MISS_LOC		未定位 "Round 1 Premoney Valuation"
+722	075	extract/string	MISS_LOC		未定位 "Round 1 Raise"
+723	075	extract/string	MISS_LOC		未定位 "Round 2 Premoney value"
+724	075	extract/string	MISS_LOC		未定位 "Round 2 Raise"
+725	075	extract/number	OK	888889	r15c9
+726	075	thinking/number	PATTERN		无算符尾
+727	075	thinking/number	PATTERN		尾串 "金额" 无算符
+728	075	thinking/number	MISS_LOC		操作数 0/2
+729	076	structure/json	OK	{"row_count":2,"col_count":2,"cells":[{"text":"Income Statement:","row":0,"col":0,"rowspan":1,"colspan":2},{"text":"Revenue:","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Year 1","row":1,"col":1,"rowspan":1,"colspan":1}]}	表头 2 行
+730	076	extract/number	MISS_LOC		未定位 "Online Courses Revenue"
+731	076	extract/number	MISS_LOC		未定位 "Resume/CV Editing and Coaching Revenue"
+732	076	extract/number	MISS_LOC		未定位 "Total Revenue"
+733	076	extract/number	MISS_LOC		未定位 "Total Cost of Goods Sold (COGS)"
+734	076	extract/number	MISS_LOC		未定位 "Operating Income"
+735	076	extract/string	MISS_LOC		未定位 "Net Income Margin"
+736	076	thinking/number	PATTERN		无算符尾
+737	076	thinking/number	PATTERN		无算符尾
+738	076	thinking/string	PATTERN		thinking/string 交人工或 agent
+739	077	structure/json	OK	{"row_count":1,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2020","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2019","row":0,"col":3,"rowspan":1,"colspan":1}]}	表头 1 行
+740	077	extract/number	MISS_LOC		未定位 "Balance Sheets 中 2021 Total Assets"
+741	077	extract/number	MISS_LOC		未定位 "Balance Sheets 中 2020 Total current liabilities"
+742	077	extract/number	MISS_LOC		未定位 "Income Statement 中 2021 NET SALES"
+743	077	extract/number	MISS_LOC		未定位 "Income Statement 中 2019 Diluted EPS"
+744	077	extract/number	MISS_LOC		未定位 "Cash Flows 中 2021 Net cash provided by operating activities"
+745	077	extract/number	MISS_LOC		未定位 "Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year"
+746	077	thinking/number	MISS_LOC		操作数 0/2
+747	077	thinking/number	PATTERN		无算符尾
+748	077	thinking/number	PATTERN		无算符尾
+749	078	structure/json	OK	{"row_count":2,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	表头 2 行
+750	078	extract/number	MISS_LOC		未定位 "2017 Net product sales"
+751	078	extract/number	MISS_LOC		未定位 "2016 Net service sales"
+752	078	extract/number	MISS_LOC		未定位 "2015 Total net sales"
+753	078	extract/number	MISS_LOC		未定位 "2017 Cost of sales"
+754	078	extract/number	MISS_LOC		未定位 "2016 Net income"
+755	078	extract/number	MISS_LOC		未定位 "2017 Diluted earnings per share"
+756	078	thinking/number	PATTERN		无算符尾
+757	078	thinking/number	PATTERN		无算符尾
+758	078	thinking/number	MISS_LOC		操作数 0/2
+759	079	structure/json	OK	{"row_count":2,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	表头 2 行
+760	079	extract/number	MISS_LOC		未定位 "2015 beginning cash and cash equivalents"
+761	079	extract/number	MISS_LOC		未定位 "2017 Net cash provided by operating activities"
+762	079	extract/number	MISS_LOC		未定位 "2016 Purchases of marketable securities"
+763	079	extract/number	MISS_LOC		未定位 "2017 Net cash used in investing activities"
+764	079	extract/number	MISS_LOC		未定位 "2017 Net cash provided by financing activities"
+765	079	extract/number	MISS_LOC		未定位 "2017 ending cash and cash equivalents"
+766	079	thinking/number	PATTERN		无算符尾
+767	079	thinking/number	PATTERN		无算符尾
+768	079	thinking/number	PATTERN		无算符尾
+769	080	thinking/number	PATTERN		尾串 "哪一行" 无算符
+770	080	extract/number	AMBIG		命中 30 格
+771	080	extract/number	AMBIG		命中 30 格
+772	080	extract/number	AMBIG		命中 30 格
+773	080	extract/number	AMBIG		命中 30 格
+774	080	extract/number	AMBIG		命中 30 格
+775	080	extract/number	AMBIG		命中 30 格
+776	080	thinking/number	PATTERN		无算符尾
+777	080	thinking/number	MISS_LOC		操作数 0/2
+778	080	thinking/string	PATTERN		thinking/string 交人工或 agent
+779	081	structure/json	OK	{"row_count":2,"col_count":5,"cells":[{"text":"SCHOOL","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"BOARD","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"CLASSES","row":0,"col":2,"rowspan":1,"colspan":3},{"text":"CLASS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"STRENGTH","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"SPORTS","row":1,"col":4,"rowspan":1,"colspan":1}]}	表头 2 行
+780	081	extract/string	OK	CBSE	r2c1
+781	081	extract/number	OK	65	r2c3
+782	081	extract/string	OK	Sports facility is not available for this class	r2c4
+783	081	extract/number	OK	45	r4c3
+784	081	extract/number	OK	45	r4c3
+785	081	extract/string	OK	Sports facility is available for this class	r4c4
+786	081	thinking/number	PATTERN		无算符尾
+787	081	thinking/number	PATTERN		无算符尾
+788	081	thinking/string	PATTERN		thinking/string 交人工或 agent
+789	082	structure/json	OK	{"row_count":2,"col_count":12,"cells":[{"text":"序号","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"项目编码","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"项目名称","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"项目特征描述","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"计量单位","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"工程量","row":0,"col":5,"rowspan":2,"colspan":1},{"text":"综合单价(元)","row":0,"col":6,"rowspan":2,"colspan":1},{"text":"合价(元)","row":0,"col":7,"rowspan":2,"colspan":1},{"text":"其中","row":0,"col":8,"rowspan":1,"colspan":3},{"text":"备注","row":0,"col":11,"rowspan":2,"colspan":1},{"text":"人工费","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"机械费","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"管理费","row":1,"col":10,"rowspan":1,"colspan":1}]}	表头 2 行
+790	082	extract/string	MISS_LOC		未定位 "表格标题"
+791	082	extract/string	MISS_LOC		未定位 "页码标识"
+792	082	extract/string	OK	项目名称	r0c2
+793	082	extract/number	OK	工程量	r0c5
+794	082	extract/string	OK	项目名称	r0c2
+795	082	extract/number	OK	82809	r6c7
+796	082	thinking/number	PATTERN		无算符尾
+797	082	thinking/number	PATTERN		无算符尾
+798	082	thinking/string	PATTERN		thinking/string 交人工或 agent
+799	083	structure/json	OK	{"row_count":2,"col_count":7,"cells":[{"text":"Form name","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"A","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"B","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total fields (X = A × B)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Fields with errors (Y)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Error rate* (Y/X) × 100 (%)","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"X/Y","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"%age","row":1,"col":6,"rowspan":1,"colspan":1}]}	表头 2 行
+800	083	extract/number	OK	35184	r3c3
+801	083	extract/number	OK	2	r4c4
+802	083	extract/number	MISS_LOC		未定位 "Patient consent 的 %age"
+803	083	extract/number	AMBIG		命中 2 格
+804	083	extract/number	OK	63	r8c4
+805	083	extract/number	OK	81714	r9c3
+806	083	thinking/number	PATTERN		无算符尾
+807	083	thinking/number	PATTERN		无算符尾
+808	083	thinking/string	PATTERN		thinking/string 交人工或 agent
+809	084	structure/json	OK	{"row_count":1,"col_count":12,"cells":[{"text":"Chemical name","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"International number","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Vendor","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Resistance index","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Density g/m³","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Viscosity m²/s","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Freezing point °C","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Packaging","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Pack size","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Unit","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Price $","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Last update","row":0,"col":11,"rowspan":1,"colspan":1}]}	表头 1 行
+810	084	extract/string	OK	Formosa	r5c2
+811	084	extract/number	OK	4535.26	r6c4
+812	084	extract/number	OK	250	r7c8
+813	084	extract/string	OK	LG Chem.	r9c2
+814	084	extract/number	OK	95.91	r10c5
+815	084	extract/string	OK	April 25, 2017	r14c11
+816	084	thinking/number	PATTERN		无算符尾
+817	084	thinking/string	PATTERN		thinking/string 交人工或 agent
+818	084	thinking/number	PATTERN		无算符尾
+819	085	structure/json	OK	{"row_count":1,"col_count":9,"cells":[{"text":"Chemicals by producer","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Status","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Planned MT","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Produced MT","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Ordered MT","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Sold, Europe M$","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Sold, Asia M$","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Sold, Americas M$","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Sold, Total M$","row":0,"col":8,"rowspan":1,"colspan":1}]}	表头 1 行
+820	085	extract/string	OK	Warning	r1c1
+821	085	extract/number	OK	244.97	r1c2
+822	085	extract/number	OK	61.67	r2c3
+823	085	extract/string	OK	Warning	r3c1
+824	085	extract/number	OK	11026.43	r6c8
+825	085	extract/string	OK	Risk	r10c1
+826	085	thinking/number	PATTERN		无算符尾
+827	085	thinking/number	PATTERN		无算符尾
+828	085	thinking/string	PATTERN		thinking/string 交人工或 agent
+829	086	structure/json	OK	{"row_count":1,"col_count":5,"cells":[{"text":"id","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"entry_id","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"field_id","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"slug","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"value","row":0,"col":4,"rowspan":1,"colspan":1}]}	表头 1 行
+830	086	extract/string	MISS_LOC		未定位 "第45行 first_name 的 value"
+831	086	extract/string	MISS_LOC		未定位 "第46行 last_name 的 value"
+832	086	extract/string	OK	entry_id	r0c1
+833	086	extract/string	OK	entry_id	r0c1
+834	086	extract/string	OK	entry_id	r0c1
+835	086	extract/string	OK	entry_id	r0c1
+836	086	thinking/string	PATTERN		thinking/string 交人工或 agent
+837	086	thinking/number	PATTERN		无算符尾
+838	086	thinking/string	PATTERN		thinking/string 交人工或 agent
+839	087	structure/json	OK	{"row_count":1,"col_count":13,"cells":[{"text":"Fruit","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Data1-Precision","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Data1-Recall","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Data1-F1","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Precision","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Recall","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Data2-Orig-F1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Precision","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Recall","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-F1","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Precision","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Recall","row":0,"col":11,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-F1","row":0,"col":12,"rowspan":1,"colspan":1}]}	表头 1 行
+840	087	extract/number	MISS_LOC		未定位 "Apple 在 Data1-Recall 的值"
+841	087	extract/number	MISS_LOC		未定位 "Banana 在 Data2-Orig-Precision 的值"
+842	087	extract/number	MISS_LOC		未定位 "Grapes 在 Data2-Exp3-Recall 的值"
+843	087	extract/number	MISS_LOC		未定位 "Mango 在 Data2-Orig-Precision 的值"
+844	087	extract/number	MISS_LOC		未定位 "Orange 在 Data1-F1 的值"
+845	087	extract/number	MISS_LOC		未定位 "Apple 在 Data2-Exp4-F1 的值"
+846	087	thinking/number	PATTERN		尾串 "平均值" 无算符
+847	087	thinking/string	PATTERN		thinking/string 交人工或 agent
+848	087	thinking/number	PATTERN		尾串 "平均值，保留两位小数" 无算符
+849	088	structure/json	OK	{"row_count":2,"col_count":9,"cells":[{"text":"Games by Continent","row":0,"col":0,"rowspan":1,"colspan":9},{"text":"","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Place","row":1,"col":2,"rowspan":1,"colspan":3},{"text":"Dates","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"","row":1,"col":8,"rowspan":1,"colspan":1}]}	表头 2 行
+850	088	extract/string	MISS_LOC		未定位 "展开的大洲"
+851	088	extract/string	MISS_LOC		未定位 "Summer 16 的 City"
+852	088	extract/string	MISS_LOC		未定位 "Summer 16 的 Country"
+853	088	extract/string	MISS_LOC		未定位 "Summer 16 的 From 日期"
+854	088	extract/string	MISS_LOC		未定位 "Summer 27 的 City"
+855	088	extract/string	MISS_LOC		未定位 "Summer 27 的 To 日期"
+856	088	thinking/number	PATTERN		无算符尾
+857	088	thinking/number	PATTERN		无算符尾
+858	088	thinking/number	PATTERN		无算符尾
+859	089	thinking/json	PATTERN		thinking/json 交人工或 agent
+860	089	extract/number	MISS_LOC		未定位 "最上方左侧红色合并块编号"
+861	089	extract/number	MISS_LOC		未定位 "黄色小块中位于上方的编号"
+862	089	extract/json_array	MISS_LOC		紫色大块内黄色小块编号
+863	089	extract/number	MISS_LOC		未定位 "底部绿色横条编号"
+864	089	extract/number	MISS_LOC		未定位 "中部红色大块编号"
+865	089	extract/number	MISS_LOC		未定位 "蓝色大块编号"
+866	089	thinking/number	PATTERN		尾串 "和" 无算符
+867	089	thinking/number	PATTERN		尾串 "和" 无算符
+868	089	thinking/json_array	PATTERN		thinking/json_array 交人工或 agent
+869	090	structure/json	OK	{"row_count":1,"col_count":6,"cells":[{"text":"A","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"B","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"C","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"D","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"F","row":0,"col":5,"rowspan":1,"colspan":1}]}	表头 1 行
+870	090	extract/string	MISS_LOC		未定位 "Row 1 中绿色区域显示的文本"
+871	090	extract/string	MISS_LOC		未定位 "Row 3-5 中黄色纵向合并区域显示的文本"
+872	090	extract/string	MISS_LOC		未定位 "Row 6-8 左侧黄色纵向合并区域显示的文本"
+873	090	extract/string	MISS_LOC		未定位 "Row 7 蓝色区域显示的文本"
+874	090	extract/string	MISS_LOC		未定位 "Row 8 灰色区域显示的文本"
+875	090	extract/number	MISS_LOC		未定位 "可见总行数"
+876	090	thinking/number	MISS_LOC		操作数 0/2
+877	090	thinking/string	PATTERN		thinking/string 交人工或 agent
+878	090	thinking/number	PATTERN		尾串 "区域数量" 无算符
+879	091	structure/json	OK	{"row_count":3,"col_count":9,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Predicted","row":0,"col":1,"rowspan":1,"colspan":8},{"text":"Count","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Overall Percent","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Row Percent","row":1,"col":5,"rowspan":1,"colspan":2},{"text":"Column Percent","row":1,"col":7,"rowspan":1,"colspan":2},{"text":"Actual","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":8,"rowspan":1,"colspan":1}]}	表头 3 行
+880	091	extract/number	OK	Actual	r0c0
+881	091	extract/number	OK	Actual	r0c0
+882	091	extract/number	OK	Actual	r0c0
+883	091	extract/number	OK	Actual	r0c0
+884	091	extract/number	OK	Pass	r2c6
+885	091	extract/number	OK	Fail	r2c7
+886	091	thinking/number	PATTERN		无算符尾
+887	091	thinking/number	MISS_LOC		操作数 0/2
+888	091	thinking/string	PATTERN		thinking/string 交人工或 agent
+889	092	structure/json	OK	{"row_count":6,"col_count":13,"cells":[{"text":"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES","row":0,"col":0,"rowspan":1,"colspan":13},{"text":"Account Manager","row":1,"col":0,"rowspan":1,"colspan":3},{"text":"Debaljit Mukherjee","row":1,"col":3,"rowspan":1,"colspan":10},{"text":"","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"1","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"2","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"3","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"4","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"5","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"6","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"7","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"8","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"9","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"10","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"11","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"12","row":2,"col":12,"rowspan":1,"colspan":1},{"text":"","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"ANNUAL TARGET","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"AVG CONTRACT VALUE(CURRENT AVG VALUE)","row":3,"col":2,"rowspan":1,"colspan":1},{"text":"NO. OF CONTRACTS REQUIRED","row":3,"col":3,"rowspan":1,"colspan":1},{"text":"TOTAL MEETINGS TO BE DONE PER MONTH","row":3,"col":4,"rowspan":1,"colspan":1},{"text":"DISCUSSION TO PROPOSAL CONVERSION RATIO(CURRENT RATIO)","row":3,"col":5,"rowspan":1,"colspan":1},{"text":"# PROPOSALS TO BE GENERATED PER MONTH","row":3,"col":6,"rowspan":1,"colspan":1},{"text":"PIPELINE VALUE PER MONTH","row":3,"col":7,"rowspan":1,"colspan":1},{"text":"PROPOSAL TO ORDERBOOK(CURRENT RATIO)","row":3,"col":8,"rowspan":1,"colspan":1},{"text":"# CONTRACTS GENERATED PER MONTH","row":3,"col":9,"rowspan":1,"colspan":1},{"text":"ORDER BOOK VALUE GENERATED PER MONTH","row":3,"col":10,"rowspan":1,"colspan":1},{"text":"AVG TARGET PER MONTH","row":3,"col":11,"rowspan":1,"colspan":1},{"text":"SHORTFALL / SURPLUS","row":3,"col":12,"rowspan":1,"colspan":1},{"text":"ANNUAL","row":4,"col":0,"rowspan":1,"colspan":13},{"text":"DATA FROM","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"TARGET SHEET","row":5,"col":1,"rowspan":1,"colspan":1},{"text":"APRIL TO JAN CONTRACT AVG","row":5,"col":2,"rowspan":1,"colspan":1},{"text":"STEP 1 / STEP 2","row":5,"col":3,"rowspan":1,"colspan":1},{"text":"ACCOUNT MANAGEMENT PLAN","row":5,"col":4,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / DISCUSSION %)","row":5,"col":5,"rowspan":1,"colspan":1},{"text":"STEP 4 * STEP 5","row":5,"col":6,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 2","row":5,"col":7,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / BUSINESS GENERATED %)","row":5,"col":8,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 8","row":5,"col":9,"rowspan":1,"colspan":1},{"text":"STEP 9 * STEP 2","row":5,"col":10,"rowspan":1,"colspan":1},{"text":"STEP 1 / 12","row":5,"col":11,"rowspan":1,"colspan":1},{"text":"STEP 10- STEP 11","row":5,"col":12,"rowspan":1,"colspan":1}]}	表头 6 行
+890	092	extract/string	AMBIG		命中 5 格
+891	092	extract/number	AMBIG		命中 2 格
+892	092	extract/number	OK	500000	r7c2
+893	092	extract/number	OK	32	r7c3
+894	092	extract/number	MISS_LOC		未定位 "2016-17 行 Shortfall/Surplus"
+895	092	extract/string	OK	84%	r10c8
+896	092	thinking/number	PATTERN		尾串 "乘积" 无算符
+897	092	thinking/number	PATTERN		无算符尾
+898	092	thinking/string	PATTERN		thinking/string 交人工或 agent
+899	093	structure/json	OK	{"row_count":2,"col_count":3,"cells":[{"text":"XXX","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Summary","row":0,"col":1,"rowspan":1,"colspan":2},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Description","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"Variable Names(units)","row":1,"col":2,"rowspan":1,"colspan":1}]}	表头 2 行
+900	093	extract/string	MISS_LOC		未定位 "左上角标题"
+901	093	extract/string	MISS_LOC		未定位 "右上角标题"
+902	093	extract/string	MISS_LOC		未定位 "说明文字"
+903	093	extract/string	MISS_LOC		未定位 "RECORDS 下 basic structure 的变量名"
+904	093	extract/string	MISS_LOC		未定位 "RECORDS 下 local structure perturbations 的变量名"
+905	093	extract/json_array	MISS_LOC		中间列的两个 Description
+906	093	thinking/number	PATTERN		尾串 "变量个数" 无算符
+907	093	thinking/number	PATTERN		尾串 "变量个数" 无算符
+908	093	thinking/string	PATTERN		thinking/string 交人工或 agent
+549	058	structure/json	OK	{"row_count":1,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"# Shots","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"DeepSeek-V3.2 Base","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Flash Base","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Pro Base","row":0,"col":5,"rowspan":1,"colspan":1}]}	表头 1 行
+550	058	extract/json_array	MISS_LOC		Architecture 行三个模型的值
+551	058	extract/string	OK	DeepSeek-V4-Pro Base	r0c5
+552	058	extract/json_array	MISS_LOC		AGIEval (EM) 的三列分数
+553	058	extract/number	MISS_LOC		未定位 "MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 的分数"
+554	058	extract/json_array	MISS_LOC		HumanEval (Pass@1) 的三列分数
+555	058	extract/number	MISS_LOC		未定位 "LongBench-V2 (EM) 中 DeepSeek-V4-Flash Base 的分数"
+556	058	thinking/number	PATTERN		无算符尾
+557	058	thinking/string	PATTERN		thinking/string 交人工或 agent
+558	058	thinking/number	PATTERN		无算符尾
+559	059	structure/json	OK	{"row_count":1,"col_count":8,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Opus-4.6 Max","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"GPT-5.4 xHigh","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Gemini-3.1-Pro High","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"K2.6 Thinking","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"GLM-5.1 Thinking","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"DS-V4-Pro Max","row":0,"col":7,"rowspan":1,"colspan":1}]}	表头 1 行
+560	059	extract/json_array	MISS_LOC		SimpleQA-Verified (Pass@1) 六个模型分数
+561	059	extract/number	MISS_LOC		未定位 "Codeforces (Rating) 中 DS-V4-Pro Max 的值"
+562	059	extract/number	MISS_LOC		未定位 "Apex Shortlist (Pass@1) 中 DS-V4-Pro Max 的值"
+563	059	extract/number	MISS_LOC		未定位 "Terminal Bench 2.0 (Acc) 中 GPT-5.4 xHigh 的值"
+564	059	extract/number	MISS_LOC		未定位 "GDPval-AA (Elo) 中 Opus-4.6 Max 的值"
+565	059	extract/number	MISS_LOC		未定位 "Toolathlon (Pass@1) 中 GLM-5.1 Thinking 的值"
+566	059	thinking/number	MISS_LOC		操作数 1/2
+567	059	thinking/number	PATTERN		尾串 "最高分" 无算符
+568	059	thinking/number	PATTERN		无算符尾

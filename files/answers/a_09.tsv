@@ -1,0 +1,51 @@
+id	answer	confidence	note
+419	中标项目表	low	044 Table1；图内无caption（上下均无标题/表号，外框完整），取tests.md hint名；若gold要求图内原文则取不到
+420	中文	high	044 Table1 全表简体中文，仅编号A3304810620000488001001与10.41%含字母数字
+421	7	high	044 Table1 col_count=7：标段（包）编号/标段（包）名称/中标单位/项目经理/中标价（下浮率/费率）/工期（天）/合同签订时间
+422	标段（包）编号	high	044 Table1 row0 col0
+423	合同签订时间	high	044 Table1 row0 col6（表头折行为「合同签订时」+「间」）
+424	A3304810620000488001001	high	044 Table1 r1c0 rowspan=3；图中因列宽折为「A330481062000048800」+「1001」，按换行合并无空格
+425	新昌县水利水电局2023-2024年度小额（水利）工程	high	044 Table1 r1c1 rowspan=3
+426	浙江前卫建设有限公司	high	044 Table1 r1c2（中标单位列三行之一，按表内顺序第1家）
+427	新昌县佳泰市政园林建设有限公司	high	044 Table1 r2c2（按表内顺序第2家；第3家为杭州华聚环境建设有限公司）
+428	["10.41%","合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定","王永平","2023年4月12日"]	low	中标价r1c4 rowspan3；工期r1c5虽题头为「天」实为文字说明；项目经理列三行不同（王永平/梁卫凤/胡浙明），单值字段取第1行；合同签订时间r1c6
+429	FinTabNet and PubTabNet results	low	045 Table1；图片本身无caption行，仅有FinTabNet/PubTabNet两个分组标题行，取tests.md hint（论文表题写法）
+430	英文	high	045 Table1 全表英文（方法名/列名/数据集缩写）+阿拉伯数字，无中文
+431	4	high	045 Table1 col_count=4：Methods/Training Dataset/S-TEDS/TEDS
+432	Methods	high	045 Table1 row1 col0 列名行最左
+433	TEDS	high	045 Table1 row1 col3 列名行最右
+434	98.63	high	045 Table1 FinTabNet组 r6 VAST 行 S-TEDS 列（c2）
+435	98.21	high	045 Table1 FinTabNet组 r6 VAST 行 TEDS 列（c3）
+436	90.10	high	045 Table1 PubTabNet组 r8 TabStructNet [31] 行 TEDS 列（c3）
+437	95.10	high	045 Table1 PubTabNet组 r9 FLAG-Net [20] 行 TEDS 列（c3）
+438	[96.31,97.50,"PTN",2]	low	VAST TEDS r20c3=96.31；TSRFormer S-TEDS r18c2=97.50；训练数据集类型取值有PTN/FTN/SciTSR三种，取出现最多的PTN（gold取哪一种不确定）；分组=FinTabNet+PubTabNet 共2
+439	上海工业园区88号	high	046 Table1 r5c5，字段名 r4c5「Pick-Up Locations 接送地点」
+440	中英双语	low	046 Table1 字段名均为「English 中文」并列（如Vehicle department 用车部门），gold措辞可能为中英文/中英混合
+441	6	high	046 Table1 col_count=6（按第0行最细一层：3个字段名+3个取值）；若按第4行4个字段名口径则为4
+442	Vehicle department 用车部门	high	046 Table1 r0c0 灰底字段名
+443	Number of passengers 乘车人数	high	046 Table1 r0c4 第0行最右字段名（其右一列为取值14人）
+444	合合信息	high	046 Table1 r0c1
+445	2020年5月20日	high	046 Table1 r0c3
+446	14人	high	046 Table1 r0c5
+447	上海静安区市北 · 云立方A座	high	046 Table1 r1c1 colspan=5
+448	["021-88888888","公务出行","沪M888888","合小安"]	low	Driver contact number取第4-5行司机信息块（与License plate/Driver's name同块）的contact number联系电话=021-88888888；另有第2行「Contact 联系人 合小合」旁18888888888，两口径歧义（human_verification旧稿取18888888888）；Car reason原文为「Car reason(用车事由): 公务出行」取冒号后值
+449	4	high	047 Table1 r3c1「1534914xxxx」末4位以x隐去 → 4位；若口径为「几个号码被加密」则为1
+450	中文	low	047 Table1（基本信息）以中文为主，夹E-mail等英文；若按整页含PS/CAD/Adobe计则可能标为中英混合
+451	9	high	047 Table1 col_count=9（姓名/雅资/性别/男/民族/汉/出生日期/1992.5 + 最右空白照片栏rowspan=4）；不计空白照片栏则8
+452	姓名	high	047 Table1 r0c0
+453	出生日期	high	047 Table1 r0c6 第0行最右有字字段名（其右为取值1992.5，再右为空白照片栏）
+454	雅资	high	047 Table1 r0c1
+455	男	high	047 Table1 r0c3
+456	1992.5	high	047 Table1 r0c7
+457	湖北	high	047 Table1 r1c5（字段名 r1c4 籍贯）
+458	["专科","三峡大学","1534914xxxx","园林设计师"]	high	047 Table1 学历r2c3、毕业院校r2c5、联系电话r3c1、求职意向r4c1（按表中顺序）
+459	资产负债表	low	048 Table1 图内无caption行，最上方仅表头「项目|期末余额|年初余额」；图片顶端y<5有一行被裁切文字残留不可辨读，按报表科目性质推定为资产负债表，gold也可能取「项目」或hint「资产负债表（资产部分）」
+460	中文	high	048 Table1 科目名全中文 + 阿拉伯数字金额，无英文
+461	3	high	048 Table1 col_count=3：项目/期末余额/年初余额
+462	项目	high	048 Table1 r0c0
+463	年初余额	high	048 Table1 r0c2
+464	5288011738.39	high	048 Table1 r2（货币资金）c1 期末余额
+465	2629981089.49	high	048 Table1 r2（货币资金）c2 年初余额
+466	389409537.65	high	048 Table1 r8（应收账款）c1 期末余额
+467	509510514.92	high	048 Table1 r9（预付款项）c2 年初余额
+468	[7059703916.00,4428852485.11,11211345599.37,344034065.45]	high	048 Table1 r21c1/r21c2/r29c1/r30c1；勾稽校验通过：流动资产各分项相加期末=7059703916.00、年初=4428852485.11，与合计行一致
