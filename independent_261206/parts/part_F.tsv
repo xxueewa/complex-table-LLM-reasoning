@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+459	"项目"	low	048 Table1 no caption visible; top-left header cell 项目
+460	"中文"	high	048 Table1 all Chinese item names + Arabic numerals
+461	3	high	048 Table1 col_count=3 (项目/期末余额/年初余额)
+462	"项目"	high	048 Table1 row0 col0
+463	"年初余额"	high	048 Table1 row0 col2
+464	5288011738.39	high	048 Table1 货币资金 row2 col1
+465	2629981089.49	high	048 Table1 货币资金 row2 col2
+466	389409537.65	high	048 Table1 应收账款 row8 col1
+467	509510514.92	high	048 Table1 预付款项 row9 col2
+468	[7059703916,4428852485.11,11211345599.37,344034065.45]	high	048 rows21 col1, 21 col2, 29 col1, 30 col1
+469	"商品名称"	high	049 Table1 row0 col0 label of first row
+470	"中文"	medium	049 mostly Chinese, English brand/size codes only
+471	4	medium	049 Table1 info block 4 cols (商品名称/耐克/产地1/value)
+472	"商品名称"	high	049 Table1 row0 col0
+473	"注意事项"	medium	049 Table1 row3 col2 rightmost field name
+474	"耐克"	high	049 Table1 商品品牌 row1 col1
+475	"聚酯纤维"	high	049 Table1 面料 row2 col1
+476	"中国 829510 -678"	high	049 Table1 产地1 row1 col3
+477	"印尼 829509 -678"	high	049 Table1 产地2 row2 col3
+478	["冷水机洗",77,95,"175-185"]	high	049 T1 row3 col1 冷水机洗; T2 衣长 XL col5=77; T2 胸围 M col3=95; T2 身高 XL=175-185
+479	"特殊关系确认、价格影响确认、支付特许权使用费确认、自报自缴"	low	051 Table3 row0 field labels of last table
+480	"中文"	high	051 Chinese-dominant, some English codes
+481	9	medium	051 Table2 detail grid header 项号..征免 = 9 cols
+482	"项号"	medium	051 Table2 row0 col0
+483	"征免"	medium	051 Table2 row0 col8
+484	"是（含图标，不含二维码）"	low	051 customs emblem icon at top-left, no QR code
+485	"是"	high	051 Table2 detail rows 项号1-5
+486	"否"	high	051 no total row in detail table
+487	"是"	high	051 landscape scan
+488	["否","是","是"]	medium	051 no tax-rate col (only 征免); has 出口日期/申报日期; has 申报单位（签章）
+489	["注塑机MA3200ⅡS/1700","注塑机MA860/260G"]	high	052 Table2 rows1-2 col2 商品名称及规格型号
+490	"中文"	high	052 Chinese-dominant, some English
+491	9	medium	052 Table2 header row 项号..征免 = 9 cols
+492	"项号"	medium	052 Table2 row0 col0
+493	"征免"	medium	052 Table2 row0 col8
+494	"是"	high	052 bottom 报关人员/证号/电话/海关批注及盖章
+495	"否"	high	052 only HS code 8477101090, no internal material code
+496	"是"	high	052 col 商品名称及规格型号
+497	"是"	high	052 数量及单位 col = 1 台
+498	["是","是","是","否"]	medium	052 has 单价/总价 columns, 2 detail rows; page portrait
+499	"Nutrition Facts"	high	053 Table1 row0 label title
+500	"英文"	high	053 all English label
+501	2	high	053 Table1 col_count=2
+502	"Serving Size"	medium	053 leftmost field name row1 col0
+503	"Amount Per Serving"	low	053 header above the right-side value column
+504	"About 1/4 cup (7g)"	high	053 row1 col1
+505	"About 4"	high	053 row2 col1
+506	25	high	053 Calories row4 col1
+507	"0g"	high	053 Total Fat row5 col1
+508	["0mg","6g","4g","0g"]	high	053 rows7,8,10,11 col1
+509	"Voeding / Nutrition"	high	054 title at top-left
+510	"荷兰语/法语双语"	medium	054 Dutch and French labels side by side
+511	4	high	054 Table1 col_count=4
+512	"Gemiddelde waarden per: Valeurs moyennes pour :"	high	054 Table1 row0 col0
+513	"% RI* % AR**"	high	054 Table1 row0 col3
+514	"255 kJ 60 kcal"	high	054 Energie row1 col1
+515	"319 kJ 75 kcal"	high	054 Energie row1 col2
+516	"0 g"	high	054 Vetten row2 col1
+517	"3,5 g"	high	054 Koolhydraten row4 col1
+518	["4,4 g","12 g","14 g","0,11 g"]	high	054 rows4 col2, 7 col1, 7 col2, 8 col1
+519	"套餐表"	high	055 page top center title
+520	"中文"	medium	055 Chinese with English/model codes
+521	13	high	055 Table1 header row 套餐..活动价 = 13 cols
+522	"套餐"	high	055 Table1 row0 col0
+523	"活动价"	high	055 Table1 row0 col12
+524	"官方标配(原封)"	medium	055 Table1 row1 col0 first 套餐 category
+525	"是"	high	055 red text on 定制 rows/SSD sizes
+526	"是"	high	055 8G DDR4 / 16G DDR4 / 仅限DDR4
+527	"是"	high	055 价格 and 活动价 columns
+528	[399,79999,"是",3]	low	055 min 活动价 399; max 79999; 注2 免费换新 = exchange rule; notes 注1-注3 = 3
+529	"6"	low	056 blue tags in 6 body modules (BP模块 x5 + Story|Pitch Deck); day-theme tags excluded
+530	"中文"	high	056 Chinese with English terms (AI, MVP)
+531	7	medium	056 Table1 = time column + Day1..Day6 = 7 cols
+532	"时间"	low	056 leftmost time-axis column header is blank in image
+533	"Day 6"	medium	056 Table1 row0 col6 (Day 6 / 路演与成果)
+534	6	high	056 Day 1..Day 6
+535	"是"	high	056 time axis 9:30-12:00 / 12:00-14:00 / 14:00-17:30 / 19:00-21:00 etc
+536	"是"	high	056 Day6 上午 项目路演
+537	"是"	high	056 MVP AI开发实战 / MVP开发推进
+538	["是","是","是","22:00"]	medium	056 自由调整 rows2/4; 评审记录 x3; 阶段复盘 row6; last slot 22:00
+539	"芯片公司这么挣钱，员工能拿到多少？"	high	057 big headline at top
+540	"中文"	high	057 Chinese with English source names
+541	5	high	057 company/year/CEO总薪酬/人均工资/人均奖金 = 5 cols
+542	"公司"	low	057 leftmost cell holds 澎湃·美数课 logo; column holds company names
+543	"人均奖金"	high	057 rightmost header label
+544	"万美元"	high	057 单位：万美元
+545	30.1	high	057 英伟达 2025 人均工资
+546	4986.6	high	057 英伟达 2025 CEO总薪酬
+547	1.8	high	057 阿斯麦 2025 人均奖金
+548	[3.6,47.7,39.3,5]	high	057 台积电2025奖金3.6; SK海力士2026E 47.7; 三星2026E 39.3; 5 companies

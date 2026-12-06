@@ -1,0 +1,722 @@
+[
+  {
+    "id": "749",
+    "doc": "078.png",
+    "question_type": "structure",
+    "question": "请恢复 78.png 中“Amazon consolidated statements of operations”的表头行结构。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "json"
+  },
+  {
+    "id": "750",
+    "doc": "078.png",
+    "question_type": "extract",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Net product sales。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "751",
+    "doc": "078.png",
+    "question_type": "extract",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net service sales。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "752",
+    "doc": "078.png",
+    "question_type": "extract",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2015 Total net sales。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "753",
+    "doc": "078.png",
+    "question_type": "extract",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Cost of sales。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "754",
+    "doc": "078.png",
+    "question_type": "extract",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net income。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "755",
+    "doc": "078.png",
+    "question_type": "extract",
+    "question": "请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Diluted earnings per share。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "756",
+    "doc": "078.png",
+    "question_type": "thinking",
+    "question": "请计算 2017 Total net sales 减 2017 Total operating expenses。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "757",
+    "doc": "078.png",
+    "question_type": "thinking",
+    "question": "请计算 2015-2017 三年 Net income 合计。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "758",
+    "doc": "078.png",
+    "question_type": "thinking",
+    "question": "请计算 2017 Net product sales 与 Net service sales 的差值。",
+    "table_hint": "Amazon consolidated statements of operations",
+    "answer_format": "number"
+  },
+  {
+    "id": "759",
+    "doc": "079.png",
+    "question_type": "structure",
+    "question": "请恢复 79.png 中“Amazon consolidated statements of cash flows”的表头行结构。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "json"
+  },
+  {
+    "id": "760",
+    "doc": "079.png",
+    "question_type": "extract",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2015 beginning cash and cash equivalents。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "761",
+    "doc": "079.png",
+    "question_type": "extract",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by operating activities。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "762",
+    "doc": "079.png",
+    "question_type": "extract",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2016 Purchases of marketable securities。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "763",
+    "doc": "079.png",
+    "question_type": "extract",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash used in investing activities。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "764",
+    "doc": "079.png",
+    "question_type": "extract",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by financing activities。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "765",
+    "doc": "079.png",
+    "question_type": "extract",
+    "question": "请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 ending cash and cash equivalents。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "766",
+    "doc": "079.png",
+    "question_type": "thinking",
+    "question": "请计算 2017 期末现金减期初现金。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "767",
+    "doc": "079.png",
+    "question_type": "thinking",
+    "question": "请计算 2015-2017 三年 Cash paid for income taxes 合计。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "768",
+    "doc": "079.png",
+    "question_type": "thinking",
+    "question": "请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。",
+    "table_hint": "Amazon consolidated statements of cash flows",
+    "answer_format": "number"
+  },
+  {
+    "id": "769",
+    "doc": "080.png",
+    "question_type": "thinking",
+    "question": "请恢复 80.png 中 Balance 表的 Cash 行，对应在 CashFlow 表的哪一行？",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "770",
+    "doc": "080.png",
+    "question_type": "extract",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2013 Closing Cash Balance。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "771",
+    "doc": "080.png",
+    "question_type": "extract",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2017 Revenue。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "772",
+    "doc": "080.png",
+    "question_type": "extract",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2012 Net Earnings。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "773",
+    "doc": "080.png",
+    "question_type": "extract",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2016 Total Assets。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "774",
+    "doc": "080.png",
+    "question_type": "extract",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2014 Cash from Operations。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "775",
+    "doc": "080.png",
+    "question_type": "extract",
+    "question": "请从 80.png 的“Historical Results financial statements”中提取：2017 Shareholder’s Equity。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "776",
+    "doc": "080.png",
+    "question_type": "thinking",
+    "question": "请计算 2017 Revenue 减 2017 COGS。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "777",
+    "doc": "080.png",
+    "question_type": "thinking",
+    "question": "请计算 2013 Closing Cash Balance 与 2012 Closing Cash Balance 的差值。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "778",
+    "doc": "080.png",
+    "question_type": "thinking",
+    "question": "请找出 2012-2017 年 Net Earnings 最高的年份。",
+    "table_hint": "Historical Results financial statements",
+    "answer_format": "string"
+  },
+  {
+    "id": "779",
+    "doc": "081.png",
+    "question_type": "structure",
+    "question": "请恢复 81.png 中“School board classes table”的表头行结构。",
+    "table_hint": "School board classes table",
+    "answer_format": "json"
+  },
+  {
+    "id": "780",
+    "doc": "081.png",
+    "question_type": "extract",
+    "question": "请从 81.png 的“School board classes table”中提取：ABC Public School 的 Board。",
+    "table_hint": "School board classes table",
+    "answer_format": "string"
+  },
+  {
+    "id": "781",
+    "doc": "081.png",
+    "question_type": "extract",
+    "question": "请从 81.png 的“School board classes table”中提取：ABC Public School XI 的 Strength。",
+    "table_hint": "School board classes table",
+    "answer_format": "number"
+  },
+  {
+    "id": "782",
+    "doc": "081.png",
+    "question_type": "extract",
+    "question": "请从 81.png 的“School board classes table”中提取：ABC Public School XII 的 Sports。",
+    "table_hint": "School board classes table",
+    "answer_format": "string"
+  },
+  {
+    "id": "783",
+    "doc": "081.png",
+    "question_type": "extract",
+    "question": "请从 81.png 的“School board classes table”中提取：XYZ Public School X 的 Strength。",
+    "table_hint": "School board classes table",
+    "answer_format": "number"
+  },
+  {
+    "id": "784",
+    "doc": "081.png",
+    "question_type": "extract",
+    "question": "请从 81.png 的“School board classes table”中提取：XYZ Public School XII 的 Strength。",
+    "table_hint": "School board classes table",
+    "answer_format": "number"
+  },
+  {
+    "id": "785",
+    "doc": "081.png",
+    "question_type": "extract",
+    "question": "请从 81.png 的“School board classes table”中提取：XYZ Public School XI 的 Sports。",
+    "table_hint": "School board classes table",
+    "answer_format": "string"
+  },
+  {
+    "id": "786",
+    "doc": "081.png",
+    "question_type": "thinking",
+    "question": "请计算 ABC Public School 两个班级的 Strength 合计。",
+    "table_hint": "School board classes table",
+    "answer_format": "number"
+  },
+  {
+    "id": "787",
+    "doc": "081.png",
+    "question_type": "thinking",
+    "question": "请计算 XYZ Public School 三个班级的 Strength 合计。",
+    "table_hint": "School board classes table",
+    "answer_format": "number"
+  },
+  {
+    "id": "788",
+    "doc": "081.png",
+    "question_type": "thinking",
+    "question": "请找出 Strength 最大的学校和班级。",
+    "table_hint": "School board classes table",
+    "answer_format": "string"
+  },
+  {
+    "id": "789",
+    "doc": "082.png",
+    "question_type": "structure",
+    "question": "请恢复 82.png 中“表1-2 分部分项工程量清单及计价表（号清单）”的表头行结构。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "json"
+  },
+  {
+    "id": "790",
+    "doc": "082.png",
+    "question_type": "extract",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：表格标题。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "string"
+  },
+  {
+    "id": "791",
+    "doc": "082.png",
+    "question_type": "extract",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：页码标识。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "string"
+  },
+  {
+    "id": "792",
+    "doc": "082.png",
+    "question_type": "extract",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的项目名称。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "string"
+  },
+  {
+    "id": "793",
+    "doc": "082.png",
+    "question_type": "extract",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的工程量。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "number"
+  },
+  {
+    "id": "794",
+    "doc": "082.png",
+    "question_type": "extract",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号28的项目名称。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "string"
+  },
+  {
+    "id": "795",
+    "doc": "082.png",
+    "question_type": "extract",
+    "question": "请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：污水小计行的合价。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "number"
+  },
+  {
+    "id": "796",
+    "doc": "082.png",
+    "question_type": "thinking",
+    "question": "请计算序号24、25、26、27 四行合价合计。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "number"
+  },
+  {
+    "id": "797",
+    "doc": "082.png",
+    "question_type": "thinking",
+    "question": "请计算污水小计行人工费与机械费之和。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "number"
+  },
+  {
+    "id": "798",
+    "doc": "082.png",
+    "question_type": "thinking",
+    "question": "请找出显示在名称列中作为分组小计的类别名称。",
+    "table_hint": "表1-2 分部分项工程量清单及计价表（号清单）",
+    "answer_format": "string"
+  },
+  {
+    "id": "799",
+    "doc": "083.png",
+    "question_type": "structure",
+    "question": "请恢复 83.png 中“The Error Rate on Different Forms”的表头行结构。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "json"
+  },
+  {
+    "id": "800",
+    "doc": "083.png",
+    "question_type": "extract",
+    "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Breast pathology 的 Total fields。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "801",
+    "doc": "083.png",
+    "question_type": "extract",
+    "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Clinical follow-up 的 Fields with errors。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "802",
+    "doc": "083.png",
+    "question_type": "extract",
+    "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Patient consent 的 %age。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "803",
+    "doc": "083.png",
+    "question_type": "extract",
+    "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Demographics 的 A。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "804",
+    "doc": "083.png",
+    "question_type": "extract",
+    "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Specimen accession 的 Fields with errors。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "805",
+    "doc": "083.png",
+    "question_type": "extract",
+    "question": "请从 83.png 的“The Error Rate on Different Forms”中提取：Total 行的 Total fields。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "806",
+    "doc": "083.png",
+    "question_type": "thinking",
+    "question": "请计算 High Risk Errors 三个子项的 Fields with errors 合计。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "807",
+    "doc": "083.png",
+    "question_type": "thinking",
+    "question": "请计算 Low Risk Errors 两个子项的 Total fields 合计。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "number"
+  },
+  {
+    "id": "808",
+    "doc": "083.png",
+    "question_type": "thinking",
+    "question": "请找出 %age 最高的表单名称。",
+    "table_hint": "The Error Rate on Different Forms",
+    "answer_format": "string"
+  },
+  {
+    "id": "809",
+    "doc": "084.png",
+    "question_type": "structure",
+    "question": "请恢复 84.png 中“Catalog of chemicals”的表头行结构。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "json"
+  },
+  {
+    "id": "810",
+    "doc": "084.png",
+    "question_type": "extract",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Ferric Nitrate 的 Vendor。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "string"
+  },
+  {
+    "id": "811",
+    "doc": "084.png",
+    "question_type": "extract",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：n-Pentane 的 Density。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "number"
+  },
+  {
+    "id": "812",
+    "doc": "084.png",
+    "question_type": "extract",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Glycol Ether PM 的 Pack size。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "number"
+  },
+  {
+    "id": "813",
+    "doc": "084.png",
+    "question_type": "extract",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Zinc Oxide USP 的 Vendor。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "string"
+  },
+  {
+    "id": "814",
+    "doc": "084.png",
+    "question_type": "extract",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Ortho-Dichlorobenzene 的 Viscosity。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "number"
+  },
+  {
+    "id": "815",
+    "doc": "084.png",
+    "question_type": "extract",
+    "question": "请从 84.png 的“Catalog of chemicals”中提取：Phosphoric Acid 85% 的 Last update。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "string"
+  },
+  {
+    "id": "816",
+    "doc": "084.png",
+    "question_type": "thinking",
+    "question": "请计算 Ferric Nitrate 的 Density 与 n-Pentane 的 Density 之和。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "number"
+  },
+  {
+    "id": "817",
+    "doc": "084.png",
+    "question_type": "thinking",
+    "question": "请找出可见行中 Resistance index 最高的化学品。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "string"
+  },
+  {
+    "id": "818",
+    "doc": "084.png",
+    "question_type": "thinking",
+    "question": "请计算 Ortho-Dichlorobenzene 的 Pack size 与 Ethoxylated Fatty Acid 的 Pack size 合计。",
+    "table_hint": "Catalog of chemicals",
+    "answer_format": "number"
+  },
+  {
+    "id": "819",
+    "doc": "085.png",
+    "question_type": "structure",
+    "question": "请恢复 85.png 中“Production and distribution”的表头行结构。",
+    "table_hint": "Production and distribution",
+    "answer_format": "json"
+  },
+  {
+    "id": "820",
+    "doc": "085.png",
+    "question_type": "extract",
+    "question": "请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Status。",
+    "table_hint": "Production and distribution",
+    "answer_format": "string"
+  },
+  {
+    "id": "821",
+    "doc": "085.png",
+    "question_type": "extract",
+    "question": "请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Planned。",
+    "table_hint": "Production and distribution",
+    "answer_format": "number"
+  },
+  {
+    "id": "822",
+    "doc": "085.png",
+    "question_type": "extract",
+    "question": "请从 85.png 的“Production and distribution”中提取：Ammonium Persulfate 的 Produced。",
+    "table_hint": "Production and distribution",
+    "answer_format": "number"
+  },
+  {
+    "id": "823",
+    "doc": "085.png",
+    "question_type": "extract",
+    "question": "请从 85.png 的“Production and distribution”中提取：Caustic Potash 的 Status。",
+    "table_hint": "Production and distribution",
+    "answer_format": "string"
+  },
+  {
+    "id": "824",
+    "doc": "085.png",
+    "question_type": "extract",
+    "question": "请从 85.png 的“Production and distribution”中提取：Formosa 汇总行 Sold Total。",
+    "table_hint": "Production and distribution",
+    "answer_format": "number"
+  },
+  {
+    "id": "825",
+    "doc": "085.png",
+    "question_type": "extract",
+    "question": "请从 85.png 的“Production and distribution”中提取：LG Chem. 汇总行 Status。",
+    "table_hint": "Production and distribution",
+    "answer_format": "string"
+  },
+  {
+    "id": "826",
+    "doc": "085.png",
+    "question_type": "thinking",
+    "question": "请计算 DowDuPont 汇总行 Produced 减 Planned。",
+    "table_hint": "Production and distribution",
+    "answer_format": "number"
+  },
+  {
+    "id": "827",
+    "doc": "085.png",
+    "question_type": "thinking",
+    "question": "请计算 Formosa 汇总行 Sold Europe 与 Sold Asia 合计。",
+    "table_hint": "Production and distribution",
+    "answer_format": "number"
+  },
+  {
+    "id": "828",
+    "doc": "085.png",
+    "question_type": "thinking",
+    "question": "请找出可见汇总行中 Planned 最大的生产商。",
+    "table_hint": "Production and distribution",
+    "answer_format": "string"
+  },
+  {
+    "id": "829",
+    "doc": "086.png",
+    "question_type": "structure",
+    "question": "请恢复 86.png 中“entry field value table”的表头行结构。",
+    "table_hint": "entry field value table",
+    "answer_format": "json"
+  },
+  {
+    "id": "830",
+    "doc": "086.png",
+    "question_type": "extract",
+    "question": "请从 86.png 的“entry field value table”中提取：第45行 first_name 的 value。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "831",
+    "doc": "086.png",
+    "question_type": "extract",
+    "question": "请从 86.png 的“entry field value table”中提取：第46行 last_name 的 value。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "832",
+    "doc": "086.png",
+    "question_type": "extract",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 email_id。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "833",
+    "doc": "086.png",
+    "question_type": "extract",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 country。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "834",
+    "doc": "086.png",
+    "question_type": "extract",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 first_name。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "835",
+    "doc": "086.png",
+    "question_type": "extract",
+    "question": "请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 phone_number。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "836",
+    "doc": "086.png",
+    "question_type": "thinking",
+    "question": "请把 entry_id=5 的 first_name 和 last_name 拼成全名。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  },
+  {
+    "id": "837",
+    "doc": "086.png",
+    "question_type": "thinking",
+    "question": "请计算截图中 entry_id=5 可见记录行数。",
+    "table_hint": "entry field value table",
+    "answer_format": "number"
+  },
+  {
+    "id": "838",
+    "doc": "086.png",
+    "question_type": "thinking",
+    "question": "请找出 entry_id=6 可见的 email_id。",
+    "table_hint": "entry field value table",
+    "answer_format": "string"
+  }
+]

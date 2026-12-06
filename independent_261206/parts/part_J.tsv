@@ -1,0 +1,51 @@
+id	answer_json	confidence	basis
+839	{"row_count":6,"col_count":13,"cells":[{"text":"Fruit","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Data1-Precision","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Data1-Recall","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Data1-F1","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Precision","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Recall","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Data2-Orig-F1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Precision","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Recall","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-F1","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Precision","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Recall","row":0,"col":11,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-F1","row":0,"col":12,"rowspan":1,"colspan":1}]}	high	087 Table1 header row0 only; full grid 6x13 (Fruit + 12 metric headers)
+840	0.91	high	087 Apple row, Data1-Recall column = 0.91
+841	0.86	high	087 Banana row, Data2-Orig-Precision column = 0.86
+842	0.28	high	087 Grapes row, Data2-Exp3-Recall column = 0.28
+843	0.87	high	087 Mango row, Data2-Orig-Precision column = 0.87
+844	0.18	high	087 Orange row, Data1-F1 column = 0.18
+845	0.87	high	087 Apple row, Data2-Exp4-F1 column = 0.87
+846	0.76	high	Apple Data1-Precision 0.61 + Data1-Recall 0.91 = 1.52; /2 = 0.76
+847	"Orange"	high	Data1-F1: Apple .71 Banana .36 Grapes .76 Mango .45 Orange .18 -> lowest Orange
+848	0.73	high	Banana Data2-Orig P .86 + R .81 + F1 .53 = 2.20; /3 = 0.733 -> 0.73
+849	{"row_count":10,"col_count":9,"cells":[{"text":"Games by Continent","row":0,"col":0,"rowspan":1,"colspan":9},{"text":"","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Place","row":1,"col":2,"rowspan":1,"colspan":3},{"text":"Dates","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"","row":1,"col":8,"rowspan":1,"colspan":1}]}	medium	088 Table1 header rows 0-1 (title row colspan 9 + Place/Dates group row); full grid 10x9
+850	"Oceania"	high	088 only Oceania row shows down double-arrow (expanded)
+851	"Melbourne"	high	088 Summer 16 data row, City cell = Melbourne
+852	"Australia"	high	088 Summer 16 data row, Country cell = Australia
+853	"22 November"	high	088 Summer 16 data row, From cell = 22 November
+854	"Sydney"	high	088 Summer 27 data row, City cell = Sydney
+855	"1 October"	high	088 Summer 27 data row, To cell = 1 October
+856	2	high	088 Oceania expanded block lists 2 data rows (Summer 16, Summer 27)
+857	44	high	Sydney Year 2000 - Melbourne Year 1956 = 44
+858	27	high	Later Year row is 2000 (Sydney) whose Number cell = 27
+859	10	medium	089 red fill blocks: numbered 1,8,15 + 7 blank red blocks = 10
+860	1	high	089 top-left red merged block (r0-2,c0) holds number 1
+861	3	high	089 yellow numbered blocks 3 (r2), 10 (r9), 17 (r17); uppermost = 3
+862	[9,10]	medium	089 yellow small blocks inside purple region: 9 (r8,c1) and 10 (r9,c1)
+863	18	high	089 bottom full-width green bar (r18) holds number 18
+864	8	high	089 middle red large block at r7-9,c3 holds number 8
+865	13	high	089 largest blue merged block (r12-16,c0-2, 5x3) holds number 13
+866	19	high	9 + 10 = 19
+867	33	high	4 + 11 + 18 = 33 (green blocks at r3, r10, r18)
+868	[1,4,5,6,7,11,12,13,17,18]	high	089 column 0 top-to-bottom: 1,4,5,6,7,11,12,13,17,18
+869	{"row_count":10,"col_count":6,"cells":[{"text":"A","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"B","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"C","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"D","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"F","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Row 1","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":2,"col":2,"rowspan":1,"colspan":2},{"text":"ColumnSpan=\"2\"","row":2,"col":4,"rowspan":1,"colspan":2},{"text":"Row 2","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"RowSpan=\"3\" ColumnSpan=\"2\"","row":3,"col":2,"rowspan":3,"colspan":2},{"text":"RowSpan=\"5\" ColumnSpan=\"2\"","row":3,"col":4,"rowspan":5,"colspan":2},{"text":"Row 3","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"","row":4,"col":1,"rowspan":1,"colspan":1},{"text":"Row 4","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"RowSpan=\"5\"","row":5,"col":1,"rowspan":5,"colspan":1},{"text":"Row 5","row":6,"col":0,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":6,"col":2,"rowspan":1,"colspan":2},{"text":"Row 6","row":7,"col":0,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":7,"col":2,"rowspan":1,"colspan":2},{"text":"Row 7","row":8,"col":0,"rowspan":1,"colspan":1},{"text":"","row":8,"col":2,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":8,"col":3,"rowspan":1,"colspan":2},{"text":"","row":8,"col":5,"rowspan":1,"colspan":1},{"text":"Row 8","row":9,"col":0,"rowspan":1,"colspan":1},{"text":"","row":9,"col":2,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":9,"col":3,"rowspan":1,"colspan":2},{"text":"","row":9,"col":5,"rowspan":1,"colspan":1}]}	medium	090 Table1 full grid 10x6; 36 cells with merges C2:D2,E2:F2,C3:D5,E3:F7,B5:B9,C6:D6,C7:D7,D8:E8,D9:E9
+870	"ColumnSpan=\"2\""	high	090 row labeled Row 1: green cells C2:D2 and E2:F2 read ColumnSpan="2"
+871	"RowSpan=\"3\" ColumnSpan=\"2\""	medium	090 sheet rows 3-5 yellow vertical merge C3:D5 text RowSpan="3" / ColumnSpan="2"
+872	"RowSpan=\"5\""	high	090 left column-B gold vertical merge B5:B9 (covers rows 6-8) text RowSpan="5"
+873	"ColumnSpan=\"2\""	medium	090 row labeled Row 7 is light blue; its merged cell D8:E8 reads ColumnSpan="2"
+874	"ColumnSpan=\"2\""	high	090 row labeled Row 8 is gray; its merged cell D9:E9 reads ColumnSpan="2"
+875	10	medium	090 grid rows 1-10 visible (row 10 as thin sliver); schema row_count = 10
+876	8	low	090 row-merged regions: RowSpan="3" covers 3 rows + RowSpan="5" covers 5 rows = 8
+877	"是"	high	090 C3:D5 and E3:F7 carry both RowSpan and ColumnSpan annotations
+878	4	high	090 Row 1 has 2 ColumnSpan="2" cells; Row 7 has 1 (D8:E8); Row 8 has 1 (D9:E9) = 4
+879	{"row_count":5,"col_count":9,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Predicted","row":0,"col":1,"rowspan":1,"colspan":8},{"text":"Count","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Overall Percent","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Row Percent","row":1,"col":5,"rowspan":1,"colspan":2},{"text":"Column Percent","row":1,"col":7,"rowspan":1,"colspan":2},{"text":"Actual","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":8,"rowspan":1,"colspan":1}]}	high	091 Table1 header rows 0-2 (Predicted, 4 metric groups, Actual + Fail/Pass); full grid 5x9
+880	34	high	091 Actual Fail row / Count Predicted Fail = 34
+881	9	high	091 Actual Fail row / Count Predicted Pass = 9
+882	6	high	091 Actual Pass row / Count Predicted Fail = 6
+883	35	high	091 Actual Pass row / Count Predicted Pass = 35
+884	85.4	high	091 Actual Pass row / Row Percent Pass = 85.4%
+885	85.0	high	091 Actual Fail row / Column Percent Fail = 85.0%
+886	84	high	34 + 9 + 6 + 35 = 84
+887	69	high	Correct predictions: 34 (Fail/Fail) + 35 (Pass/Pass) = 69
+888	"20.9%"	high	9 / (34+9) = 9/43 = 20.93% -> 20.9%

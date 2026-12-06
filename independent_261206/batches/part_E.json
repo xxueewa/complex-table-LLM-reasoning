@@ -1,0 +1,722 @@
+[
+  {
+    "id": "369",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "x3对应的因子名称是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "370",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "371",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "372",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "373",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "374",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "请提取“Temperature levels”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "375",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "请提取“pH levels”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "376",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "请提取“Initial dye concentration levels”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "377",
+    "doc": "038.png",
+    "question_type": "extract",
+    "question": "请提取“Mesh size levels”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "378",
+    "doc": "038.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：HCMRM total pore volume、HCMRM average particle size、编码列名、设计因素数量。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "379",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": " 随着收入从 $20-40K 增加到 $80K+，其对“自我评估当前健康状况”的正面影响（系数）呈现持续下降的趋势，是否正确",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "380",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "381",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "382",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "383",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "384",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "请提取“Age utility coefficient”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "385",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "请提取“Gender female coefficient”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "386",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "请提取“Income $60K to $80K coefficient”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "387",
+    "doc": "039.png",
+    "question_type": "extract",
+    "question": "“自我评估当前健康状况”的正面系数最高的收入群体是？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "388",
+    "doc": "039.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "389",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "current smoker 的 control n 对应的值是什么？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "390",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "391",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "392",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "393",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "394",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "请提取“Control N”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "395",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "请提取“Case N”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "396",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "请提取“Women control count”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "397",
+    "doc": "040.png",
+    "question_type": "extract",
+    "question": "请提取“Women case count”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "398",
+    "doc": "040.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "399",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "年轻人的 total contact area，A，B, C 哪组最大？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "400",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "401",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "402",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "403",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "404",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "请提取“Young total contact area A”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "405",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "请提取“Young total contact area B”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "406",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "请提取“Elderly total maximum force A”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "407",
+    "doc": "041.png",
+    "question_type": "extract",
+    "question": "请提取“Young total peak pressure A”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "408",
+    "doc": "041.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Elderly total peak pressure C、分组数量、面罩类别数量、指标区块数量。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "409",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "应用能力包括哪几种？",
+    "table_hint": "能力分类表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "410",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "能力分类表",
+    "answer_format": "string"
+  },
+  {
+    "id": "411",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "能力分类表",
+    "answer_format": "number"
+  },
+  {
+    "id": "412",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "能力分类表",
+    "answer_format": "string"
+  },
+  {
+    "id": "413",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "能力分类表",
+    "answer_format": "string"
+  },
+  {
+    "id": "414",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "请提取“一级分类数量”对应的值。",
+    "table_hint": "能力分类表",
+    "answer_format": "number"
+  },
+  {
+    "id": "415",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "请提取“产品能力下一级”对应的值。",
+    "table_hint": "能力分类表",
+    "answer_format": "string"
+  },
+  {
+    "id": "416",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "请提取“应用能力下一级之一”对应的值。",
+    "table_hint": "能力分类表",
+    "answer_format": "string"
+  },
+  {
+    "id": "417",
+    "doc": "043.jpg",
+    "question_type": "extract",
+    "question": "请提取“生态能力下一级”对应的值。",
+    "table_hint": "能力分类表",
+    "answer_format": "string"
+  },
+  {
+    "id": "418",
+    "doc": "043.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：工具平台能力二级之一、开发性二级说明之二、应用广度二级说明。",
+    "table_hint": "能力分类表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "419",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "420",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "421",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "中标项目表",
+    "answer_format": "number"
+  },
+  {
+    "id": "422",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "423",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "424",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "请提取“标段编号”对应的值。",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "425",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "请提取“标段名称”对应的值。",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "426",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "请提取“中标单位之一”对应的值。",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "427",
+    "doc": "044.jpg",
+    "question_type": "extract",
+    "question": "请提取“中标单位之二”对应的值。",
+    "table_hint": "中标项目表",
+    "answer_format": "string"
+  },
+  {
+    "id": "428",
+    "doc": "044.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：中标价、工期、项目经理、合同签订时间。",
+    "table_hint": "中标项目表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "429",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "string"
+  },
+  {
+    "id": "430",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "string"
+  },
+  {
+    "id": "431",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "number"
+  },
+  {
+    "id": "432",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "string"
+  },
+  {
+    "id": "433",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "string"
+  },
+  {
+    "id": "434",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "请提取“FinTabNet VAST S-TEDS”对应的值。",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "number"
+  },
+  {
+    "id": "435",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "请提取“FinTabNet VAST TEDS”对应的值。",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "number"
+  },
+  {
+    "id": "436",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "请提取“PubTabNet TabStructNet TEDS”对应的值。",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "number"
+  },
+  {
+    "id": "437",
+    "doc": "045.jpg",
+    "question_type": "extract",
+    "question": "请提取“PubTabNet FLAG-Net TEDS”对应的值。",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "number"
+  },
+  {
+    "id": "438",
+    "doc": "045.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。",
+    "table_hint": "FinTabNet and PubTabNet results",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "439",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "接送地点是哪里？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "440",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "441",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "442",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "443",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "444",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "请提取“Vehicle department”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "445",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "请提取“Transport time”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "446",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "请提取“Number of passengers”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "447",
+    "doc": "046.jpg",
+    "question_type": "extract",
+    "question": "请提取“Destination”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "448",
+    "doc": "046.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Driver contact number、Car reason、License plate number、Driver name。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "449",
+    "doc": "047.jpg",
+    "question_type": "thinking",
+    "question": "联系电话有几位是加密的？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "450",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "451",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "452",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "453",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "454",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "请提取“姓名”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "455",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "请提取“性别”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "456",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "请提取“出生日期”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "457",
+    "doc": "047.jpg",
+    "question_type": "extract",
+    "question": "请提取“籍贯”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "458",
+    "doc": "047.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：学历、毕业院校、联系电话、求职意向。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  }
+]

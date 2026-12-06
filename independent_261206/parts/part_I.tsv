@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+749	{"row_count":27,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	high	Table: Amazon consolidated statements of operations; header rows 0-1 (blank+Year Ended colspan3; 2015-2017), full 27x4
+750	118573	high	Net product sales row2 col3 (2017)
+751	41322	high	Net service sales row3 col2 (2016)
+752	107006	high	Total net sales row4 col1 (2015)
+753	111934	high	Cost of sales row6 col3 (2017)
+754	2371	high	Net income row21 col2 (2016)
+755	6.15	high	Diluted EPS row23 col3 (2017)
+756	4106	high	177866 - 173760 = 4106
+757	6000	high	596 + 2371 + 3033 = 6000
+758	59280	high	118573 - 59293 = 59280
+759	{"row_count":40,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	high	Table: Amazon consolidated statements of cash flows; header rows 0-1, full 40x4
+760	14557	high	CASH ... BEGINNING OF PERIOD row2 col1 (2015)
+761	18434	high	Net cash provided by operating activities row17 col3 (2017)
+762	-7756	high	Purchases of marketable securities row23 col2 (2016) = (7756)
+763	-27819	high	Net cash used in investing activities row24 col3 (2017) = (27819)
+764	9860	high	Net cash provided by financing activities row30 col3 (2017)
+765	20522	high	CASH ... END OF PERIOD row33 col3 (2017)
+766	1188	high	20522 - 19334 = 1188
+767	1642	high	273 + 412 + 957 = 1642
+768	23765	medium	9988 - (-13777) = 23765 using signed cell values
+769	45	low	Balance Cash values equal Cash Flow Closing Cash Balance row index 45 (0-based)
+770	181210	high	Closing Cash Balance row45 col2 (2013)
+771	158311	high	Revenue row2 col6 (2017)
+772	2474	high	Net Earnings row13 col1 (2012)
+773	295951	high	Total Assets row20 col5 (2016)
+774	37505	high	Cash from Operations row35 col3 (2014)
+775	293627	high	Shareholder's Equity total row28 col6 (2017)
+776	99736	high	158311 - 58575 = 99736
+777	13239	high	181210 - 167971 = 13239
+778	"2017"	high	Net Earnings 33346 highest in 2017
+779	{"row_count":7,"col_count":5,"cells":[{"text":"SCHOOL","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"BOARD","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"CLASSES","row":0,"col":2,"rowspan":1,"colspan":3},{"text":"CLASS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"STRENGTH","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"SPORTS","row":1,"col":4,"rowspan":1,"colspan":1}]}	high	Table: School board classes table; header rows 0-1 (SCHOOL/BOARD rowspan2, CLASSES colspan3 + CLASS/STRENGTH/SPORTS), full 7x5
+780	"CBSE"	high	ABC Public School BOARD cell
+781	65	high	ABC XI STRENGTH
+782	"Sports facility is not available for this class"	medium	ABC XII SPORTS cell text
+783	45	high	XYZ X STRENGTH
+784	82	high	XYZ XII STRENGTH
+785	"Sports facility is available for this class"	medium	XYZ XI SPORTS cell text
+786	105	high	65 + 40 = 105
+787	165	high	45 + 38 + 82 = 165
+788	"XYZ Public School XII"	medium	Max strength 82 at XYZ XII
+789	{"row_count":8,"col_count":12,"cells":[{"text":"序号","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"项目编码","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"项目名称","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"项目特征描述","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"计量单位","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"工程量","row":0,"col":5,"rowspan":2,"colspan":1},{"text":"综合单价(元)","row":0,"col":6,"rowspan":2,"colspan":1},{"text":"合价(元)","row":0,"col":7,"rowspan":2,"colspan":1},{"text":"其中","row":0,"col":8,"rowspan":1,"colspan":3},{"text":"备注","row":0,"col":11,"rowspan":2,"colspan":1},{"text":"人工费","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"机械费","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"管理费","row":1,"col":10,"rowspan":1,"colspan":1}]}	high	Table 表1-2; header rows 0-1 incl 其中 colspan3 + 人工费/机械费/管理费, full 8x12
+790	"表1-2 分部分项工程量清单及计价表（号清单）"	medium	Table title above header row
+791	"第 7 页 共 10 页"	medium	Page marker top-right of table
+792	"现浇构件钢筋"	high	Row 24 项目名称
+793	2.238	high	Row 24 工程量
+794	"塑料管"	high	Row 28 项目名称
+795	82809	high	污水 subtotal row 合价
+796	12786	high	10260 + 619 + 1329 + 578 = 12786
+797	16196	high	12403 + 3793 = 16196
+798	"污水"	high	Group subtotal label in 项目名称 column
+799	{"row_count":10,"col_count":7,"cells":[{"text":"Form name","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"A","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"B","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total fields (X = A × B)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Fields with errors (Y)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Error rate* (Y/X) × 100 (%)","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"X/Y","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"%age","row":1,"col":6,"rowspan":1,"colspan":1}]}	high	Table The Error Rate on Different Forms; header rows 0-1 incl Error rate colspan2, full 10x7
+800	35184	high	Breast pathology Total fields
+801	2	high	Clinical follow-up Fields with errors
+802	0.26	high	Patient consent %age
+803	20	high	Demographics A
+804	63	high	Specimen accession Fields with errors
+805	81714	high	Total row Total fields
+806	201	high	188 + 2 + 11 = 201
+807	25636	high	6960 + 18676 = 25636
+808	"Breast pathology"	high	Max %age 0.53
+809	{"row_count":16,"col_count":12,"cells":[{"text":"Chemical name","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"International number","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Vendor","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Resistance index","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Density g/m³","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Viscosity m²/s","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Freezing point °C","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Packaging","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Pack size","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Unit","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Price $","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Last update","row":0,"col":11,"rowspan":1,"colspan":1}]}	medium	Table Catalog of chemicals; 1 header row with units merged into names, full 16x12
+810	"Formosa"	high	Ferric Nitrate Vendor
+811	4535.26	high	n-Pentane Density
+812	250	medium	Glycol Ether PM Pack size 250.00
+813	"LG Chem."	high	Zinc Oxide USP Vendor
+814	95.91	high	Ortho-Dichlorobenzene Viscosity
+815	"April 25, 2017"	high	Phosphoric Acid 85% Last update
+816	4899.3	high	364.04 + 4535.26 = 4899.30
+817	"Stearalkonium Chloride"	low	Max Resistance index 0.9658 tied with Guar Gum; first occurrence taken
+818	205	high	105.00 + 100.00 = 205
+819	{"row_count":17,"col_count":9,"cells":[{"text":"Chemicals by producer","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Status","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Planned MT","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Produced MT","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Ordered MT","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Sold, Europe M$","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Sold, Asia M$","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Sold, Americas M$","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Sold, Total M$","row":0,"col":8,"rowspan":1,"colspan":1}]}	medium	Table Production and distribution; 1 header row with units (MT/M$) merged, full 17x9
+820	"Warning"	high	DowDuPont summary row Status
+821	244.97	high	DowDuPont summary row Planned
+822	61.67	high	Ammonium Persulfate Produced
+823	"Warning"	high	Caustic Potash Status
+824	11026.43	high	Formosa summary row Sold, Total
+825	"Risk"	high	LG Chem. summary row Status
+826	36.49	high	281.46 - 244.97 = 36.49
+827	33761.56	high	15712.75 + 18048.81 = 33761.56
+828	"DowDuPont"	high	Summary Planned max: 244.97 vs 212.62 vs 191.89
+829	{"row_count":17,"col_count":5,"cells":[{"text":"id","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"entry_id","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"field_id","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"slug","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"value","row":0,"col":4,"rowspan":1,"colspan":1}]}	high	Table entry field value table; 1 header row id/entry_id/field_id/slug/value, full 17x5
+830	"Sandeep"	high	id 45 first_name value
+831	"Singh"	high	id 46 last_name value
+832	"kamboj@yahoo.com"	high	entry_id 5 email_id
+833	"India"	high	entry_id 5 country
+834	"Nitin"	high	entry_id 6 first_name
+835	"343242423432"	high	entry_id 6 phone_number
+836	"Sandeep Singh"	high	Sandeep + Singh
+837	11	high	entry_id 5 rows id 45-55 = 11
+838	"example@gmail.com"	high	entry_id 6 email_id

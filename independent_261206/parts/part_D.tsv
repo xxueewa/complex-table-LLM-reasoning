@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+279	3	high	029 Table1 col_count=3 (Fag/Antall endelig valg/Antall grupper)
+280	"挪威语"	high	029 all cells in Norwegian (Fag, Antall endelig valg, Matematikk R1...)
+281	3	high	029 Table1 grid 13x3, max col=2 -> 3 columns
+282	"Fag"	high	029 Table1 row0 col0 = Fag
+283	"Antall grupper"	high	029 Table1 row0 col2 = Antall grupper
+284	33	high	029 Table1 Matematikk R1 -> Antall endelig valg 33
+285	60	high	029 Table1 Rettslaere 1 -> 60
+286	61	high	029 Table1 Sosiologi og sosialentr. -> 61
+287	10	high	029 Table2 Matematikk R2 -> 10
+288	[0, 11, 21, "Sosiologi og sosialentr."]	high	029 Table2 Fransk niva 3=0, Spansk 1+2=11, Tysk 1+2*=21; max 61 = Sosiologi og sosialentr.
+289	"Povinnosti výrobcu"	high	030 Table1 row0 col0 header = Povinnosti vyrobcu
+290	"斯洛伐克语"	high	030 text is Slovak (Povinnosti vyrobcu, Prisluchajuci pravny predpis)
+291	3	high	030 Table1 grid 9x3, max col=2 -> 3 columns
+292	"Povinnosti výrobcu"	high	030 Table1 row0 col0 = Povinnosti vyrobcu
+293	"Komentár"	high	030 Table1 row0 col2 = Komentar
+294	8	medium	030 numbered obligations 1.-8. = 8 data rows (9 with header)
+295	"vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok"	medium	030 obligation 1 leading phrase (vratit doplatok...)
+296	"predložiť PDS potvrdenie o pôvode vyrobenej elektriny za predchádzajúci kalendárny rok"	medium	030 obligation 2 leading phrase
+297	"najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky"	medium	030 obligation 3 deadline text
+298	["15. apríla", "15. augustu", "31.12.", "Prislúchajúci právny predpis"]	medium	030 obligations 5/6/8 dates and column1 header
+299	"Grupo Especial – Carnaval 2016.2 - Sábado"	high	031 Table1 row0 colspan3 title row
+300	"葡萄牙语"	high	031 Portuguese (Agremiacao, Nota, Notas por Extenso)
+301	3	high	031 Table1 grid 8x3, max col=2 -> 3 columns
+302	"Agremiação"	high	031 Table1 row1 col0 = Agremiacao
+303	"Notas por Extenso"	high	031 Table1 row1 col2 = Notas por Extenso
+304	9.3	high	031 Imperio da Formiga Nota = 9,3 -> 9.3
+305	9.4	high	031 Goianos da Folia Nota = 9,4 -> 9.4
+306	10	high	031 Polinonios da Vila Nota = 10
+307	10	high	031 Ninho do Yata Nota = 10
+308	[10, 3, 10, 9.3]	high	031 Borboleta=10; three nota-10 teams (Polinonios, Ninho, Borboleta); max 10; min 9,3
+309	"Excel测试成绩单"	high	032 title above table
+310	"简体中文"	high	032 headers 编号/姓名/性别/年级/分数
+311	5	high	032 grid 12x5, max col=4 -> 5 columns
+312	"编号"	high	032 row0 col0 = 编号
+313	"分数"	high	032 row0 col4 = 分数
+314	"江凤"	medium	032 highest score 93 -> first-place student 江凤 (row7)
+315	91	high	032 first data row 张明 score = 91
+316	93	high	032 scores max = 93
+317	"江凤"	high	032 row7 江凤 score 93
+318	[70, "黄小云", 82, 11]	high	032 min 70 黄小云 (计应11班); 计应10班 许飞 82; 11 data rows
+319	116.03	high	033 面积 row: 房屋建筑面积116.03㎡
+320	"简体中文"	high	033 all fields Chinese (权利人/共有情况/权利类型)
+321	2	high	033 grid 10x2 -> 2 columns (field name | value)
+322	"权利人"	high	033 row0 col0 = 权利人
+323	"权利其他状况"	high	033 row9 col0 = 权利其他状况 (bottom row)
+324	"共同共有"	high	033 共有情况 value
+325	"国有建设用地使用权/房屋所有权"	high	033 权利类型 value
+326	"出让/商品房"	high	033 权利性质 value
+327	"城镇住宅用地/成套住宅"	high	033 用途 value
+328	[46768.6, 116.03, "2077年08月31日止", "纵向"]	medium	033 面积 row splits into 46768.6 / 116.03; 使用期限; table is vertical 2-column
+329	"员工信息表"	high	034 page title 员工信息表 (hint wording differs)
+330	"简体中文"	high	034 mostly Chinese, some English/pinyin
+331	5	high	034 Table1 grid 8x5 (col4 = photo) -> 5 columns
+332	"姓名"	high	034 Table1 row0 col0 = 姓名
+333	"姓名拼音"	medium	034 Table1 last named field 姓名拼音 (row0 col2); col4 is photo
+334	"王嵩"	high	034 姓名 value
+335	"WS WANG SONG"	high	034 姓名拼音 value
+336	"男"	high	034 性别 value
+337	"2000-04-03"	high	034 出生日期 value
+338	["13902167523", "wangsong@wuyuan.com", "重庆因瀚信息技术有限公司", 5]	high	034 联系方式 table 手机/电子邮件; 任职信息 入职公司/职级
+339	"Quarkdown"	high	035 ✅ count: Quarkdown 7 > Typst/AsciiDoc 5 > MDX 4 > LaTeX 3
+340	"英语"	high	035 English headers/features
+341	6	high	035 grid 10x6 (feature col + 5 tools) -> 6 columns
+342	""	low	035 top-left header cell is blank in image
+343	"MDX"	high	035 row0 col5 = MDX
+344	4	high	035 Concise and readable row: ✅ for Quarkdown/Typst/AsciiDoc/MDX = 4
+345	"AsciiDoc、MDX"	high	035 Full document control row: ❌ at AsciiDoc and MDX
+346	"Partial"	high	035 Scripting row, LaTeX column = Partial
+347	"Experimental"	high	035 Static site export row, Typst column = Experimental
+348	["Third-party", "HTML, PDF, TXT", "HTML, PDF, ePub", "HTML"]	high	035 MDX Book/article export=Third-party; Targets row Quarkdown/AsciiDoc/MDX
+349	"宁波"	medium	036 出境关别 NINGBO -> 宁波
+350	"简体中文"	high	036 Chinese customs form with some English codes
+351	8	high	036 header area widest row (包装种类..杂费) = 8 columns
+352	"境内发货人"	high	036 row0 col0 = 境内发货人
+353	"备案号"	high	036 row0 rightmost cell = 备案号
+354	"1PCT 121.75 1.2"	medium	036 handwritten note under 商品明细: 1PCT | 121.75 | 1.2
+355	"是"	high	036 contains handwriting under item detail area
+356	"否"	high	036 all header rows are single-level
+357	"8539500000"	high	036 item row 商品编号 = 8539500000
+358	["是", "是", "否", "是"]	high	036 landscape scan; 单价/总价 columns exist; no 订单号 field (only 合同协议号); has item detail rows
+359	"课程表"	high	037 title above table
+360	"简体中文"	high	037 Chinese headers/contents
+361	7	high	037 grid 14x7 -> 7 columns
+362	"上午"	high	037 row0 col0 = 上午
+363	"星期五"	high	037 row0 col6 = 星期五
+364	"班会"	high	037 第一节 row, 星期一 col = 班会
+365	"语文"	high	037 第一节 row, 星期二 col = 语文
+366	"数学"	high	037 第一节 row, 星期五 col = 数学
+367	"体育"	high	037 第三节 row, 星期一 col = 体育
+368	["数学", "音乐", 5, 2]	high	037 周三第三节=数学; 周四第六节=音乐; 上午 5 节 (第一至第五); 下午 2 节 (第六、第七)

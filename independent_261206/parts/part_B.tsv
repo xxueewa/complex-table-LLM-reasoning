@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+99	"Course Outline"	high	011主区域标题（表格上方居中）
+100	"中文 + 英文"	high	011字段名与值均为中英双语对照
+101	6	high	011可见主表6列（字段名/值交替，首行跨6列）
+102	"课程代码（Course Code）"	high	011首字段行列名(行1列0)
+103	"学分（Credits）"	high	011首字段行最右字段名(行1列4)
+104	"trial"	high	011行1列1取值
+105	3	high	011学分（Credits）值=3
+106	"生物信息学算法原理 / Algorithms in computational biology"	medium	011课程名称单元格中文行+英文行
+107	"培养计划课程"	high	011课程性质值
+108	["双语/全英文（Chinese or English）", "生命科学技术学院（School of Life Sciences and Biotechnology）", "概率统计（Probability and Statistics）", "韦朝春"]	high	011行6/7/8/9取值列
+109	"Co-Scholastic Achievement"	high	012区域标题(B) Co-Scholastic Achievement
+110	"英文"	high	012全英文
+111	3	high	012 Co-Scholastic表3列
+112	"序号"	low	012首列无表头，为1-9序号列
+113	"证书要求"	low	012末列取值均为Attach copy of certificate
+114	"Representing National/SGFI in Sports and Games"	high	012表1行0列1
+115	"Attach copy of certificate"	high	012表1末列(全部行)
+116	"NCC 'C' / 'B' / 'A' Certificate"	high	012表1行3列1
+117	"Certificate of performance awarded by Govt. Institution in Art/Music/Literature at \"National level\""	low	012表1行6列1（文化活动国家级；另有州级行7）
+118	[3, ["Chemistry", "Biology", "Zoology"], ["History", "Geography"], "是"]	medium	012数学表3学年；科学Chem/Bio/Zoo；社科History/Geography；两级表头
+119	"Air conditioner specification"	medium	013表标题（页首为阿拉伯语标题）
+120	"英文 + 阿拉伯语"	medium	013正文英文+阿拉伯语标题
+121	8	medium	013主表逻辑列数(表头信息行7字段+Air condition跨2列对齐=8)
+122	"Item No"	high	013表头行最左字段
+123	"Each"	high	013表头行最右字段
+124	"Air condition 2 ton"	high	013 Item Name值
+125	"Each"	high	013 Qty栏单位=Each
+126	"不可以"	high	013室外机制冷范围18C°-55C°，17度不在范围
+127	"Rotary"	high	013 Compressor type值
+128	["AC≥ (220)V/(50)Hz", "Available", "未提及", "Compressor (5) Year. Other parts: ≥ (2) Year"]	medium	013 Rated voltage/Filter/无颜色字段/Warranty
+129	"Lot No.1 sewing and ironing machines"	medium	014页首Lot No.1（上方另有阿拉伯语章节标题）
+130	"阿拉伯语 + 英文"	medium	014阿拉伯语标题+英文正文
+131	2	high	014主表1.1为两列(字段名|取值)
+132	"Stitch type"	high	014 1.1表首字段名
+133	"Lock stitch"	low	014右列无独立表头，首行取值Lock stitch
+134	200	high	014 1.1 Straight sewing machine Qty 200
+135	150	high	014 1.2 Zig-Zag Qty 150
+136	50	high	014 1.3 Hair steamer Qty 50
+137	100	high	014 1.4 Manual steam press iron Qty 100
+138	["Drop feed", "≥ 5 mm", "2 year", "≥ 2500 spm"]	high	014 Type of drop/Stitch length/Warranty/1.2 Straight stitch spm
+139	"Circular Coil and Electric Fan"	medium	015主区域含Circular Coil/Conical Conductor/Electric Fan三个Item
+140	"英文"	high	015全英文
+141	2	high	015主表(1.1 Circular Coil)两列
+142	"No. Of Turns"	medium	015正文首个字段名
+143	"(70) or more."	low	015右列为取值列无表头，首值(70) or more.
+144	"Circular Coil"	high	015 Item 1.1 Item Name
+145	"Conical Conductor"	high	015 Item 1.2 Item Name
+146	12	high	015 Circular Coil Input: Up to 12 volts
+147	"不对"	high	015 Turns Material = Copper（铝在Conical Conductor）
+148	["未提及", 37, "是", "是"]	medium	015图中无风扇颜色；页脚Page 37 of 81；两表均含Component & Specification
+149	"Photoelectric and Leads Set"	medium	016主区域含Item1.21 Photoelectric与1.22 Leads Set
+150	"英文"	high	016全英文
+151	2	high	016各Item表均为两列
+152	"Socket"	low	016页内主表最左上表头
+153	"(4) mm socket with working values."	low	016最右列无表头，首值(4) mm socket with working values.
+154	"Photoelectric effect apparatus with solar cell"	high	016 Item 1.21 Item Name
+155	"Leads Set (Banana)"	high	016 Item 1.22 Item Name
+156	"Banana plugs; Flexible leads; Double (PVC) covered"	high	016 Leads Set区三行
+157	"Copper"	high	016 Material行=Copper.
+158	["set of (9) pieces", "11EU/2016 R1  Page 45 of 81", "是", "否"]	medium	016 set of (9) pieces；页脚左11EU/2016 R1右Page 45 of 81；Item名红色斜体；无示意图
+159	"Overall Rankings by District"	high	017页顶大标题
+160	"英文"	high	017全英文
+161	5	high	017列标题Ranking/Pts/School/District/CC?
+162	"Ranking"	high	017最左列表头
+163	"CC?"	high	017最右列表头
+164	"Cal State Fullerton"	high	017 District1排名1行
+165	"University of Nevada Las Vegas"	high	017 District1排名2行
+166	"CSU Chico"	high	017 District1排名3行
+167	"Weber State University"	high	017 District2排名1行
+168	["Idaho State University", 313, 250, "Fall 2012 NDT Ranking Report  Page 13"]	medium	017 District2排名2；D1第一名313；D2第一名250；页脚左Fall 2012 NDT Ranking Report右Page 13
+169	"Datos de consumo estimado"	medium	018条文标题ART. 03.- DATOS DE CONSUMO ESTIMADOS
+170	"西班牙语"	high	018为西班牙语文档
+171	3	high	018消耗表Partida/Servicio/Consumo共3列
+172	"Partida"	high	018最左列表头
+173	"Consumo"	high	018最右列表头
+174	10200	high	018 Teatro Principal 10.200 litros（黄底行）
+175	16000	high	018 Casa Consistorial 16.000
+176	10000	high	018 Nuevas oficinas 10.000
+177	2	high	018 Servicios generales含Casa Consistorial与Nuevas oficinas两项
+178	["Teatro Principal", "Servicios generales", 5, "PCT gasóleo C"]	medium	018黄底=334.06 Teatro Principal；蓝底=920.03 Servicios generales；页脚Página 5 de 14；左页脚PCT gasóleo C
+179	"Santykinis ir maksimalusis vandens srautas"	medium	019章节标题2.1. Santechnikos įtaisai（水流限值表）
+180	"立陶宛语"	high	019为立陶宛语
+181	3	high	019主表Nr./Gaminių pogrupis/Vandens srautas共3列
+182	"Nr."	high	019最左列表头
+183	"Vandens srautas [l/min.]"	high	019最右列表头
+184	"Virtuvės čiaupai"	high	019 1.1表第一行品类
+185	8	high	019 1.1表8,0 l/min
+186	"Virtuvės kriauklės čiaupai"	high	019 1.2表第一行品类
+187	2	high	019 1.2表2,0 l/min
+188	["Virtuvės kriauklės čiaupai", 6, "l/min.", 3]	medium	019 1.3表首行品类及6,0；单位l/min.；共3张表

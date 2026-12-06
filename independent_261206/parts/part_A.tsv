@@ -1,0 +1,100 @@
+id	answer_json	confidence	basis
+1	{"row_count":11,"col_count":4,"cells":[{"text":"公司名称","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"工具名称","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"国别","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"功能","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"OpenAI","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"AgentKit","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"美国","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"OpenAI","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Agent SDK","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"美国","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"OpenAI","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"Responses API","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"美国","row":3,"col":2,"rowspan":1,"colspan":1},{"text":"CrewAI","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"CrewAI","row":4,"col":1,"rowspan":1,"colspan":1},{"text":"美国","row":4,"col":2,"rowspan":1,"colspan":1},{"text":"LangChain","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"LangChain","row":5,"col":1,"rowspan":1,"colspan":1},{"text":"美国","row":5,"col":2,"rowspan":1,"colspan":1},{"text":"微软","row":6,"col":0,"rowspan":1,"colspan":1},{"text":"AutoGen","row":6,"col":1,"rowspan":1,"colspan":1},{"text":"美国","row":6,"col":2,"rowspan":1,"colspan":1},{"text":"字节跳动","row":7,"col":0,"rowspan":1,"colspan":1},{"text":"扣子","row":7,"col":1,"rowspan":1,"colspan":1},{"text":"中国","row":7,"col":2,"rowspan":1,"colspan":1},{"text":"百度","row":8,"col":0,"rowspan":1,"colspan":1},{"text":"AgentBuilder","row":8,"col":1,"rowspan":1,"colspan":1},{"text":"中国","row":8,"col":2,"rowspan":1,"colspan":1},{"text":"腾讯","row":9,"col":0,"rowspan":1,"colspan":1},{"text":"元器智能体平台","row":9,"col":1,"rowspan":1,"colspan":1},{"text":"中国","row":9,"col":2,"rowspan":1,"colspan":1},{"text":"华为","row":10,"col":0,"rowspan":1,"colspan":1},{"text":"Versatile-AI","row":10,"col":1,"rowspan":1,"colspan":1},{"text":"中国","row":10,"col":2,"rowspan":1,"colspan":1}]}	medium	001表1 11x4 无合并; 取第0行全4格+第1-10行前3列
+2	"全场景低代码开发平台，支持拖拽式工作流设计。"	high	001表1 扣子行功能列
+3	6	high	001表1 国别=美国 行1-6共6行
+4	3	high	001表1 公司=OpenAI 行1-3共3行
+5	[188661393.95,"","",46023324.74]	medium	002表1 上期期末余额: 应收账款188661393.95 应收票据空 应收款项融资空 其他应收款46023324.74
+6	18945194.71	high	002表1 row20 长期股权投资 期末余额
+7	[95250987.68,881323.23,15401527.35,10540766.93]	medium	002表2 非流动负债有金额项: 长期借款/租赁负债/递延收益/递延所得税负债
+8	[17663778.06,24132677.69,908086512.3,26653628.18,3907669.91,105814633.66,135604327.01,3531360.81,25088416.69,161613200]	medium	002表1 非流动资产有金额项的上期期末余额共10项
+9	[2794275324.1,2918275906.82]	high	002表1 资产总计 期末/上期期末
+10	13	high	002表1 流动资产项 rows2-14 共13项(不含合计)
+11	18	high	002表1 非流动资产项 rows17-34 共18项(不含合计)
+12	13	high	002表2 流动负债项 rows2-14 共13项(不含合计)
+13	200037797.59	high	168038519.79+0+0+31999277.80=200037797.59
+14	["优先股","永续债"]	high	002表2 应付债券下 其中：优先股/永续债
+15	[135088205.15]	medium	股东权益合计1875575636.71-归母1740487431.56=少数股东权益135088205.15
+16	942209081.95	high	003表1 row2 营业成本 本期金额
+17	[-5323072.7,-9220946.25]	high	003表1 row16 信用减值损失 本期/上期
+18	[40864603.3,41567841.56]	high	003表1 row5 管理费用 本期/上期
+19	["营业收入"]	low	003表1 营业总收入为单行无明细行 按惯例即营业收入
+20	223689870.83	medium	净利润236222873.52-投资收益12533002.69=223689870.83
+21	[407166999.88,407166999.88,452817690.44]	high	005表1 未分配利润 col10 行4/行9/行32
+22	["专项储备","未分配利润","少数股东权益"]	medium	005表1 本年增减变动行 非空项
+23	["本期提取","本期使用"]	high	005表1（五）专项储备 子行
+24	["股本","其他权益工具","资本公积","减：库存股","其他综合收益","专项储备","盈余公积","未分配利润"]	high	005表1 表头 归属于母公司股东权益 下的8个列
+25	{"row_count":10,"col_count":3,"cells":[{"text":"账龄","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"期末余额","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"期初余额","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"1年以内","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"1-2年","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"2-3年","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"3-4年","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"4-5年","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"5年以上","row":6,"col":0,"rowspan":1,"colspan":1},{"text":"小计","row":7,"col":0,"rowspan":1,"colspan":1},{"text":"减：坏账准备","row":8,"col":0,"rowspan":1,"colspan":1},{"text":"合计","row":9,"col":0,"rowspan":1,"colspan":1}]}	high	006表2 应收账款账龄表 10x3 取第0行+第0列
+26	[160112139.83,180032578.58]	high	006表2 row1 1年以内 期末/期初
+27	[13470966.56,17184279.22]	high	006表2 row6 5年以上 期末/期初
+28	-19920438.75	high	160112139.83-180032578.58=-19920438.75
+29	-3713312.66	high	13470966.56-17184279.22=-3713312.66
+30	-18037722.89	medium	2年以内=1年以内+1-2年: 175083428.50-193121151.39=-18037722.89
+31	-18099563.84	medium	3年以内=1年内+1-2年+2-3年: 180403845.24-198503409.08=-18099563.84
+32	{"row_count":7,"col_count":6,"cells":[{"text":"类别","row":0,"col":0,"rowspan":3,"colspan":1},{"text":"期末余额","row":0,"col":1,"rowspan":1,"colspan":5},{"text":"账面余额","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"坏账准备","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"账面价值","row":1,"col":5,"rowspan":2,"colspan":1},{"text":"单项计提坏账准备的应收账款","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"按组合计提坏账准备的应收账款","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"其中：信用风险特征组合","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"合计","row":6,"col":0,"rowspan":1,"colspan":1}]}	medium	006表3 坏账表(期末) 7x6 取前2行+第0列 类别rowspan3 期末余额colspan5
+33	[7586126.44,59.03]	high	006表3 row3 单项计提 坏账准备金额/计提比例
+34	32239502.3	high	006表3 合计行 坏账准备金额
+35	[7586126.44,24653375.86]	high	006表3 期末 坏账准备: 单项/按组合
+36	[4881245.42,100]	high	006表4 row3 期初单项 坏账准备/计提比例100.00
+37	30650191.7	high	006表4 合计行 坏账准备金额
+38	[4881245.42,25768946.28]	high	006表4 期初 坏账准备: 单项/按组合
+39	2704881.02	high	7586126.44-4881245.42=2704881.02
+40	2704881.02	high	同39 7586126.44-4881245.42=2704881.02
+41	-1115570.42	medium	24653375.86-25768946.28=-1115570.42
+42	["单项计提坏账准备的应收账款","按组合计提坏账准备的应收账款"]	high	006表3 类别列的2个分类
+43	{"row_count":7,"col_count":5,"cells":[{"text":"单位名称","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"期末余额","row":0,"col":1,"rowspan":1,"colspan":4},{"text":"账面余额","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"坏账准备","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"计提比例（%）","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"计提理由","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"新疆蓝海新能源有限公司","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"新疆海联三邦投资有限公司","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"昌吉市御足堂康体有限公司","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"昌吉市金海快捷宾馆","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"合计","row":6,"col":0,"rowspan":1,"colspan":1}]}	high	006表5 单项计提表 7x5 取前2行+第0列
+44	["新疆蓝海新能源有限公司","新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]	high	006表5 单位名称列 rows2-5
+45	1987509.8	high	006表5 row3 坏账准备
+46	7586126.44	high	006表5 合计行 坏账准备
+47	"新疆蓝海新能源有限公司"	high	006表5 坏账准备5264881.02最大
+48	57.94	medium	(5264881.02+1987509.80)/(10529762.03+1987509.80)=7252390.82/12517271.83=57.94%
+49	2321245.42	high	预计无法收回3家账面余额: 1987509.80+38095.24+295640.38=2321245.42
+50	["新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]	high	006表5 计提理由=预计无法收回的行
+51	{"row_count":29,"col_count":7,"cells":[{"text":"项目","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"房屋及建筑物","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"管网设备","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"机器设备","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"运输工具","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"办公电子及其他设备","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"合计","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"一、账面原值","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"1. 期初余额","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"2. 本期增加金额","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"购置","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"在建工程转入","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"其他","row":6,"col":0,"rowspan":1,"colspan":1},{"text":"3. 本期减少金额","row":7,"col":0,"rowspan":1,"colspan":1},{"text":"处置或报废","row":8,"col":0,"rowspan":1,"colspan":1},{"text":"其他","row":9,"col":0,"rowspan":1,"colspan":1},{"text":"4. 期末余额","row":10,"col":0,"rowspan":1,"colspan":1},{"text":"二、累计折旧","row":11,"col":0,"rowspan":1,"colspan":1},{"text":"1. 期初余额","row":12,"col":0,"rowspan":1,"colspan":1},{"text":"2. 本期增加金额","row":13,"col":0,"rowspan":1,"colspan":1},{"text":"本期计提","row":14,"col":0,"rowspan":1,"colspan":1},{"text":"3. 本期减少金额","row":15,"col":0,"rowspan":1,"colspan":1},{"text":"处置或报废","row":16,"col":0,"rowspan":1,"colspan":1},{"text":"4. 期末余额","row":17,"col":0,"rowspan":1,"colspan":1},{"text":"三、减值准备","row":18,"col":0,"rowspan":1,"colspan":1},{"text":"1. 期初余额","row":19,"col":0,"rowspan":1,"colspan":1},{"text":"2. 本期增加金额","row":20,"col":0,"rowspan":1,"colspan":1},{"text":"重分类","row":21,"col":0,"rowspan":1,"colspan":1},{"text":"本期计提","row":22,"col":0,"rowspan":1,"colspan":1},{"text":"3. 本期减少金额","row":23,"col":0,"rowspan":1,"colspan":1},{"text":"处置或报废","row":24,"col":0,"rowspan":1,"colspan":1},{"text":"4. 期末余额","row":25,"col":0,"rowspan":1,"colspan":1},{"text":"四、账面价值","row":26,"col":0,"rowspan":1,"colspan":1},{"text":"1. 期末账面价值","row":27,"col":0,"rowspan":1,"colspan":1},{"text":"2. 期初账面价值","row":28,"col":0,"rowspan":1,"colspan":1}]}	high	007表3 固定资产情况 29x7 取第0行7格+第0列28格
+52	79954740.25	high	908086512.30-828131772.05=79954740.25
+53	386382973.78	high	161545571.17+224837402.61=386382973.78
+54	"管网设备"	high	007表3 期末账面价值 管网设备429265075.91最大
+55	120704863.24	high	007表3 累计折旧-本期计提-合计
+56	5	high	007表3 资产类别: 房屋及建筑物/管网设备/机器设备/运输工具/办公电子及其他设备
+57	[311640136.81,1502429632.12,802815549.18,33551089.51,24711347.91]	high	007表3 row10 账面原值期末余额 5个类别(不含合计)
+58	["","",81371.67,1876349.13,1767848.19]	medium	007表3 购置行: 房屋/管网空 机器81371.67 运输1876349.13 办公1767848.19
+59	["","",1876349.13]	medium	007表3 购置行: 房屋及建筑物空 管网设备空 运输工具1876349.13
+60	["新疆东方环宇投资（集团）有限公司","昌吉环宅世纪城房地产开发有限公司","昌吉市德声房地产经纪有限公司"]	high	008表2 出租方名称列 rows2-4
+61	["房屋"]	high	008表2 租赁资产种类列全部为房屋
+62	92197.53	high	008表2 合计行 承担的租赁负债利息支出本期发生额
+63	[5130725.03,6087088.05]	high	008表3 关键管理人员薪酬 本期/上期
+64	956363.02	high	6087088.05-5130725.03=956363.02
+65	3	high	008表2 出租方3家(不含合计)
+66	"昌吉市德声房地产经纪有限公司"	high	008表2 支付的租金本期864930.64最大
+67	140330.21	high	008表4 昌吉高新明德 期末账面余额
+68	28066.04	high	008表4 昌吉高新明德 期末坏账准备
+69	2	high	008表4 项目名称: 应收账款/其他应收款
+70	105000	high	其他应收款 100000.00+5000.00=105000
+71	"晚间休息"	medium	010表1 最后一行22:00 晚间休息
+72	"机会发现"	high	010表1 Day1 主题徽标
+73	"产品开发推进"	high	010表1 Day4 9:30-12:00 卡片标题
+74	30	high	21:30-22:00 阶段复盘+明确次日目标=30分钟
+75	["发布成果与成长","家长结营交接"]	high	010表1 Day6 14:00-17:30 上下两卡
+76	"产品原型v1.0"	high	010表1 Day3 19:00-21:00 MVP开发推进 绿色标签
+77	"Day 6"	high	010表1 项目路演位于Day6 9:30-12:00
+78	120	high	12:00-14:00 自由调整+午餐=120分钟
+79	0.5	high	21:30-22:00=30分钟=0.5小时
+80	"晚间休息"	high	010表1 22:00整行 晚间休息
+81	4	high	Day2卡片: 商业探索/用户与问题拆解/产品方案设计/导师评审项目方向
+82	["Day 2","Day 4","Day 5"]	high	评审记录标签位于Day2晚/Day4晚/Day5晚
+83	["Day 1","Day 3","Day 4","Day 5","Day 6"]	high	绿色成果标签: Day1/Day3/Day4/Day5/Day6
+84	6	high	010表1 Day1-Day6
+85	"迭代与表达"	high	010表1 Day5 主题徽标
+86	"路演与成果"	high	010表1 Day6 主题徽标
+87	"AI应用商业探索"	high	010表1 Day2 9:30-12:00 卡片标题
+88	"BP模块：Business"	medium	010表1 Day5 9:30-12:00 蓝色BP模块标签
+89	["用户验证实验","基于数据分析"]	high	010表1 Day4 14:00-17:30 上下两卡
+90	["发布成果与成长","家长结营交接"]	high	010表1 Day6 14:00-17:30 上下两卡
+91	120	high	12:00到14:00=120分钟
+92	90	high	17:30到19:00=90分钟
+93	["Day 2","Day 4","Day 5"]	high	19:00-21:00 评审记录: Day2/Day4/Day5
+94	["Day 1","Day 3","Day 4","Day 5","Day 6"]	high	14:00-17:30 绿色成果标签: Day1/Day3/Day4/Day5/Day6
+95	"开发方案+技术路径"	high	010表1 Day3 MVP AI开发实战 紫色标签
+96	"成果：产品原型v2.0"	high	010表1 Day4 9:30-12:00 绿色成果标签
+97	4	high	Day2任务卡片4个
+98	["Day 2","Day 3","Day 5"]	high	9:30-12:00 BP模块标签: Day2 Problem/Day3 Product/Day5 Business
+569	{"row_count":6,"col_count":9,"cells":[{"text":"Difficulty","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Category","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Agent Win","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"RAG Win","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Agent%","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"RAG%","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":0,"col":8,"rowspan":1,"colspan":1}]}	high	060表1(Table9) 6x9 仅表头行9格 无合并

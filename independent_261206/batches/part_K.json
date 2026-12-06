@@ -1,0 +1,322 @@
+[
+  {
+    "id": "549",
+    "doc": "58.pdf",
+    "question_type": "structure",
+    "question": "请恢复 58.pdf 中“Table 1 DeepSeek 基座模型对比”的表头行结构。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "json"
+  },
+  {
+    "id": "550",
+    "doc": "58.pdf",
+    "question_type": "extract",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：Architecture 行三个模型的值。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "551",
+    "doc": "58.pdf",
+    "question_type": "extract",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：DeepSeek-V4-Pro Base 的 # Total Params。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "string"
+  },
+  {
+    "id": "552",
+    "doc": "58.pdf",
+    "question_type": "extract",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：AGIEval (EM) 的三列分数。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "553",
+    "doc": "58.pdf",
+    "question_type": "extract",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 的分数。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "554",
+    "doc": "58.pdf",
+    "question_type": "extract",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "555",
+    "doc": "58.pdf",
+    "question_type": "extract",
+    "question": "请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：LongBench-V2 (EM) 中 DeepSeek-V4-Flash Base 的分数。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "556",
+    "doc": "58.pdf",
+    "question_type": "thinking",
+    "question": "请计算 MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 比 DeepSeek-V3.2 Base 高多少分。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "557",
+    "doc": "58.pdf",
+    "question_type": "thinking",
+    "question": "请判断 AGIEval (EM) 三个模型中分数最高的模型名称。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "string"
+  },
+  {
+    "id": "558",
+    "doc": "58.pdf",
+    "question_type": "thinking",
+    "question": "请计算 World Knowl. 下 C-Eval 与 CMMLU 两项中 DeepSeek-V4-Pro Base 分数之和。",
+    "table_hint": "Table 1 DeepSeek 基座模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "559",
+    "doc": "59.pdf",
+    "question_type": "structure",
+    "question": "请恢复 59.pdf 中“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”的表头行结构。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "json"
+  },
+  {
+    "id": "560",
+    "doc": "59.pdf",
+    "question_type": "extract",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：SimpleQA-Verified (Pass@1) 六个模型分数。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "561",
+    "doc": "59.pdf",
+    "question_type": "extract",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Codeforces (Rating) 中 DS-V4-Pro Max 的值。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "562",
+    "doc": "59.pdf",
+    "question_type": "extract",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Apex Shortlist (Pass@1) 中 DS-V4-Pro Max 的值。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "563",
+    "doc": "59.pdf",
+    "question_type": "extract",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Terminal Bench 2.0 (Acc) 中 GPT-5.4 xHigh 的值。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "564",
+    "doc": "59.pdf",
+    "question_type": "extract",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：GDPval-AA (Elo) 中 Opus-4.6 Max 的值。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "565",
+    "doc": "59.pdf",
+    "question_type": "extract",
+    "question": "请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Toolathlon (Pass@1) 中 GLM-5.1 Thinking 的值。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "566",
+    "doc": "59.pdf",
+    "question_type": "thinking",
+    "question": "请计算 GPQA Diamond 中 Gemini-3.1-Pro High 与 DS-V4-Pro Max 的分差。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "567",
+    "doc": "59.pdf",
+    "question_type": "thinking",
+    "question": "请找出 Apex (Pass@1) 六个模型中的最高分。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "568",
+    "doc": "59.pdf",
+    "question_type": "thinking",
+    "question": "请计算 BrowseComp (Pass@1) 中 Gemini-3.1-Pro High、K2.6 Thinking、GLM-5.1 Thinking 三者平均分，保留两位小数。",
+    "table_hint": "Table 6 DeepSeek-V4-Pro-Max 与其他模型对比",
+    "answer_format": "number"
+  },
+  {
+    "id": "889",
+    "doc": "092.jpg",
+    "question_type": "structure",
+    "question": "请恢复 92.jpg 中“Funnel management plan conversion rates”的表头行结构。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "json"
+  },
+  {
+    "id": "890",
+    "doc": "092.jpg",
+    "question_type": "extract",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Account Manager。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "string"
+  },
+  {
+    "id": "891",
+    "doc": "092.jpg",
+    "question_type": "extract",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Annual Target。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "number"
+  },
+  {
+    "id": "892",
+    "doc": "092.jpg",
+    "question_type": "extract",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Avg Contract Value。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "number"
+  },
+  {
+    "id": "893",
+    "doc": "092.jpg",
+    "question_type": "extract",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Contracts Required。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "number"
+  },
+  {
+    "id": "894",
+    "doc": "092.jpg",
+    "question_type": "extract",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Shortfall/Surplus。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "number"
+  },
+  {
+    "id": "895",
+    "doc": "092.jpg",
+    "question_type": "extract",
+    "question": "请从 92.jpg 的“Funnel management plan conversion rates”中提取：Individual Best Average 的 Proposal to Orderbook Ratio。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "string"
+  },
+  {
+    "id": "896",
+    "doc": "092.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Rework 行 Contracts Generated per Month 与 Avg Target per Month 的乘积。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "number"
+  },
+  {
+    "id": "897",
+    "doc": "092.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Rework 行 Shortfall/Surplus 减 2016-17 行 Shortfall/Surplus。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "number"
+  },
+  {
+    "id": "898",
+    "doc": "092.jpg",
+    "question_type": "thinking",
+    "question": "请判断 Rework 行是否达到正向 surplus。",
+    "table_hint": "Funnel management plan conversion rates",
+    "answer_format": "string"
+  },
+  {
+    "id": "899",
+    "doc": "093.jpg",
+    "question_type": "structure",
+    "question": "请恢复 93.jpg 中“ASCII Summary records table”的表头行结构。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "json"
+  },
+  {
+    "id": "900",
+    "doc": "093.jpg",
+    "question_type": "extract",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：左上角标题。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "string"
+  },
+  {
+    "id": "901",
+    "doc": "093.jpg",
+    "question_type": "extract",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：右上角标题。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "string"
+  },
+  {
+    "id": "902",
+    "doc": "093.jpg",
+    "question_type": "extract",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：说明文字。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "string"
+  },
+  {
+    "id": "903",
+    "doc": "093.jpg",
+    "question_type": "extract",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 basic structure 的变量名。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "string"
+  },
+  {
+    "id": "904",
+    "doc": "093.jpg",
+    "question_type": "extract",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 local structure perturbations 的变量名。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "string"
+  },
+  {
+    "id": "905",
+    "doc": "093.jpg",
+    "question_type": "extract",
+    "question": "请从 93.jpg 的“ASCII Summary records table”中提取：中间列的两个 Description。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "906",
+    "doc": "093.jpg",
+    "question_type": "thinking",
+    "question": "请计算 basic structure 变量名列表中的变量个数。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "number"
+  },
+  {
+    "id": "907",
+    "doc": "093.jpg",
+    "question_type": "thinking",
+    "question": "请计算 local structure perturbations 变量名列表中的变量个数。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "number"
+  },
+  {
+    "id": "908",
+    "doc": "093.jpg",
+    "question_type": "thinking",
+    "question": "请判断该表是否使用 ASCII 线框而非普通表格线。",
+    "table_hint": "ASCII Summary records table",
+    "answer_format": "string"
+  }
+]

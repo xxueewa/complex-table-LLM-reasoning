@@ -1,0 +1,171 @@
+id	doc	fmt	hint	answer	kind	hintScore	hintCell	table	exact	num	loose	sub	arrTotal	arrMatched	allExact	allNum	allLoose	allSub	numEmbedded	question
+104	011.jpg	string	课程代码/Course Code	trial	字段直取(严格对齐)	55	课程代码(Course Code)	Course Outline	1	0	1	1	0	0	1	0	1	1	false	请提取“课程代码/Course Code”对应的值。
+105	011.jpg	number	学分/Credits	3	字段直取(严格对齐)	55	学分(Credits)	Course Outline	1	1	1	0	0	0	1	1	1	0	false	请提取“学分/Credits”对应的值。
+106	011.jpg	string	课程名称/Course Name	生物信息学算法原理/Algorithms in computational biology	多字段拼接直取	55	课程名称(Course Name)	Course Outline	0	0	0	0	0	0	0	0	0	0	false	请提取“课程名称/Course Name”对应的值。
+107	011.jpg	string	课程类型/Course Type	培养计划课程	字段直取(严格对齐)	42	课程性质(Course Type)	Course Outline	1	0	1	1	0	0	1	0	1	1	false	请提取“课程类型/Course Type”对应的值。
+114	012.jpg	string	第一个体育项目	Representing National/SGFI in Sports and Games	表内单元格直取(跨表/弱锚点)	0		Co-Scholastic Achievement	1	0	1	1	0	0	1	0	1	1	false	请提取“第一个体育项目”对应的值。
+115	012.jpg	string	证书要求	Attach copy of certificate	表内单元格直取(跨表/弱锚点)	0		Co-Scholastic Achievement	9	0	9	9	0	0	9	0	9	9	false	请提取“证书要求”对应的值。
+116	012.jpg	string	NCC 项目	NCC 'C' / 'B' / 'A' Certificate	字段直取(严格对齐)	11	NCC 'C' / 'B' / 'A' Certificate	Co-Scholastic Achievement	1	0	1	1	0	0	1	0	1	1	false	请提取“NCC 项目”对应的值。
+117	012.jpg	string	包含的文化活动	Art/Music/Literature	字段内嵌/截断直取	0		Co-Scholastic Achievement	0	0	0	2	0	0	0	0	0	2	false	请提取“包含的文化活动”对应的值。
+124	013.jpg	string	设备名称	Air condition 2 ton	表内单元格直取(跨表/弱锚点)	0		Air conditioner specification(Item No 2.1 — Air condition 2 ton)	1	0	1	1	0	0	1	0	1	1	false	请提取“设备名称”对应的值。
+125	013.jpg	string	数量单位	Each	表内单元格直取(跨表/弱锚点)	0		Air conditioner specification(Item No 2.1 — Air condition 2 ton)	1	0	1	1	0	0	1	0	1	1	false	请提取“数量单位”对应的值。
+127	013.jpg	string	压缩机类型	Rotary	表内单元格直取(跨表/弱锚点)	0		Air conditioner specification(Item No 2.1 — Air condition 2 ton)	1	0	1	1	0	0	1	0	1	1	false	请提取“压缩机类型”对应的值。
+134	014.jpg	number	直缝纫机数量	200	字段内嵌/截断直取	0		1.1 Straight sewing machine(Qty 200 Each)	0	0	0	1	0	0	0	0	0	1	true	请提取“直缝纫机数量”对应的值。
+135	014.jpg	number	之字形缝纫机数量	150	字段内嵌/截断直取	0		1.1 Straight sewing machine(Qty 200 Each)	0	0	0	0	0	0	0	0	0	1	true	请提取“之字形缝纫机数量”对应的值。
+136	014.jpg	number	蒸汽烫发机数量	50	字段内嵌/截断直取	0		1.1 Straight sewing machine(Qty 200 Each)	0	0	0	1	0	0	0	0	0	4	true	请提取“蒸汽烫发机数量”对应的值。
+137	014.jpg	number	手动蒸汽压力熨烫机数量	100	字段内嵌/截断直取	0		1.1 Straight sewing machine(Qty 200 Each)	0	0	0	0	0	0	0	0	0	1	true	请提取“手动蒸汽压力熨烫机数量”对应的值。
+144	015.jpg	string	第一个物品名称	Circular Coil	字段内嵌/截断直取	0		Item No 1.1 — Circular Coil(Component & Specification)	0	0	0	1	0	0	0	0	0	1	false	请提取“第一个物品名称”对应的值。
+145	015.jpg	string	第二个物品名称	Conical Conductor	字段内嵌/截断直取	0		Item No 1.1 — Circular Coil(Component & Specification)	0	0	0	0	0	0	0	0	0	1	false	请提取“第二个物品名称”对应的值。
+154	016.jpg	string	可见物品之一	Photoelectric effect apparatus with solar cell	字段内嵌/截断直取	0		Socket — Values — Capacitors(接上页的续表)	0	0	0	0	0	0	0	0	0	1	false	请提取“可见物品之一”对应的值。
+155	016.jpg	string	可见物品之二	Leads Set (Banana)	字段内嵌/截断直取	0		Socket — Values — Capacitors(接上页的续表)	0	0	0	0	0	0	0	0	0	2	false	请提取“可见物品之二”对应的值。
+156	016.jpg	string	Leads Set 组成	["Banana plugs.","Flexible leads.","Double (PVC) covered."]	多值组合直取	69	Leads Set	Item No 1.22 — Leads Set (Banana)	0	0	0	3	3	3	0	0	0	3	false	请提取“Leads Set 组成”对应的值。
+157	016.jpg	string	Leads Set 材质	Copper.	表内单元格直取(跨表/弱锚点)	69	Leads Set	Item No 1.22 — Leads Set (Banana)	1	0	1	1	0	0	1	0	1	1	false	请提取“Leads Set 材质”对应的值。
+164	017.jpg	string	District 1 第一名学校	Cal State Fullerton	表内单元格直取(跨表/弱锚点)	70	District 1	District 1	1	0	1	1	0	0	1	0	1	1	false	请提取“District 1 第一名学校”对应的值。
+165	017.jpg	string	District 1 第二名学校	University of Nevada Las Vegas	表内单元格直取(跨表/弱锚点)	70	District 1	District 1	1	0	1	1	0	0	1	0	1	1	false	请提取“District 1 第二名学校”对应的值。
+166	017.jpg	string	District 1 第三名学校	CSU Chico	表内单元格直取(跨表/弱锚点)	70	District 1	District 1	1	0	1	1	0	0	1	0	1	1	false	请提取“District 1 第三名学校”对应的值。
+167	017.jpg	string	District 2 第一名学校	Weber State University	表内单元格直取(跨表/弱锚点)	70	District 2	District 2	1	0	1	1	0	0	1	0	1	1	false	请提取“District 2 第一名学校”对应的值。
+174	018.jpg	number	Teatro principal 消耗	10200	表内单元格直取(跨表/弱锚点)	76	Teatro principal	TEATRO MUNICIPAL — 蓄水池容量	0	0	0	0	0	0	1	1	1	1	true	请提取“Teatro principal 消耗”对应的值。
+175	018.jpg	number	Casa Consistorial 消耗	16000	字段直取(严格对齐)	77	Casa Consistorial	ART. 03.- DATOS DE CONSUMO ESTIMADOS(年度燃料消耗估算)	1	1	1	1	0	0	1	1	1	1	true	请提取“Casa Consistorial 消耗”对应的值。
+176	018.jpg	number	Nuevas oficinas 消耗	10000	字段直取(严格对齐)	75	Nuevas oficinas	SERVICIOS GENERALES — 蓄水池容量	1	1	1	1	0	0	3	3	3	3	true	请提取“Nuevas oficinas 消耗”对应的值。
+177	018.jpg	number	Servicios generales 合计项数量	2	计数类推理	79	Servicios generales	ART. 03.- DATOS DE CONSUMO ESTIMADOS(年度燃料消耗估算)	0	0	0	0	0	0	0	0	0	0	false	请提取“Servicios generales 合计项数量”对应的值。
+184	019.jpg	string	1.1 表第一个 gaminių pogrupis	Virtuvės čiaupai	字段直取(严格对齐)	62	1.	第 1 点 — 最大可获得水流量(左栏,题中称「1.1 表」)	1	0	1	1	0	0	1	0	1	1	false	请提取“1.1 表第一个 gaminių pogrupis”对应的值。
+185	019.jpg	number	1.1 表第一个水流值	8	字段直取(严格对齐)	62	1.	第 1 点 — 最大可获得水流量(左栏,题中称「1.1 表」)	0	1	0	0	0	0	0	4	0	0	false	请提取“1.1 表第一个水流值”对应的值。
+186	019.jpg	string	1.2 表第一个 gaminių pogrupis	Virtuvės kriauklės čiaupai	表内单元格直取(跨表/弱锚点)	62	1.	第 1 点 — 最大可获得水流量(左栏,题中称「1.1 表」)	0	0	0	0	0	0	2	0	2	2	false	请提取“1.2 表第一个 gaminių pogrupis”对应的值。
+187	019.jpg	number	1.2 表第一个水流值	2	字段直取(严格对齐)	62	1.	第 1 点 — 最大可获得水流量(左栏,题中称「1.1 表」)	0	0	1	0	0	0	0	2	3	0	false	请提取“1.2 表第一个水流值”对应的值。
+194	020.png	number	2011-12 Total for Program 1.1	22429	字段直取(严格对齐)	80	Total for Program 1.1	Program 1.1: Food regulatory activity and services to the Minister and Parliament	2	2	2	2	0	0	2	2	2	2	true	请提取“2011-12 Total for Program 1.1”对应的值。
+195	020.png	number	2012-13 Total expenses for Outcome 1	21572	字段直取(严格对齐)	80	Total expenses for Outcome 1	Program 1.1: Food regulatory activity and services to the Minister and Parliament	2	2	2	2	0	0	2	2	2	2	true	请提取“2012-13 Total expenses for Outcome 1”对应的值。
+196	020.png	number	2013-14 Operating deficit (surplus)	0	推理/判断/未找到	80	Operating deficit (surplus)	Program 1.1: Food regulatory activity and services to the Minister and Parliament	0	0	0	0	0	0	0	0	0	0	false	请提取“2013-14 Operating deficit (surplus)”对应的值。
+197	020.png	number	2015-16 Expenses from own-source income	2169	表内单元格直取(跨表/弱锚点)	26	Total expenses for Outcome 1	Program 1.1: Food regulatory activity and services to the Minister and Parliament	3	3	3	3	0	0	3	3	3	3	true	请提取“2015-16 Expenses from own-source income”对应的值。
+204	021.jpg	string	ASTM A216-16 WCB C%	≤0.3	字段直取(严格对齐)	76	ASTM A216-16 WCB	Material composition limits	1	0	1	1	0	0	1	0	1	1	false	请提取“ASTM A216-16 WCB C%”对应的值。
+205	021.jpg	string	ASTM A216-16 WCB Si%	≤0.6	字段直取(严格对齐)	76	ASTM A216-16 WCB	Material composition limits	1	0	1	1	0	0	1	0	1	1	false	请提取“ASTM A216-16 WCB Si%”对应的值。
+206	021.jpg	string	ASTM A182-16 F316 C%	≤0.08	字段直取(严格对齐)	77	ASTM A182-16 F316	Material composition limits	1	0	1	1	0	0	1	0	1	1	false	请提取“ASTM A182-16 F316 C%”对应的值。
+207	021.jpg	string	ASTM A193-16 B7M C%	0.38-0.48	字段直取(严格对齐)	76	ASTM A193-16 B7M	Material composition limits	1	0	1	1	0	0	1	0	1	1	false	请提取“ASTM A193-16 B7M C%”对应的值。
+214	022.png	number	2011-12 Total assets	12884	字段直取(严格对齐)	72	Total assets	Statement of financial position	1	1	1	1	0	0	1	1	1	1	true	请提取“2011-12 Total assets”对应的值。
+215	022.png	number	2012-13 Total assets	13178	字段直取(严格对齐)	72	Total assets	Statement of financial position	4	4	4	4	0	0	4	4	4	4	true	请提取“2012-13 Total assets”对应的值。
+216	022.png	number	2013-14 Total liabilities	7615	字段直取(严格对齐)	77	Total liabilities	Statement of financial position	4	4	4	4	0	0	4	4	4	4	true	请提取“2013-14 Total liabilities”对应的值。
+217	022.png	number	2015-16 Total equity	5563	表内单元格直取(跨表/弱锚点)	72	Total equity	Statement of financial position	10	10	10	10	0	0	10	10	10	10	true	请提取“2015-16 Total equity”对应的值。
+224	023.png	number	Total Children	4992	表内单元格直取(跨表/弱锚点)	68	Children	Malaria indicators by area	1	1	1	1	0	0	1	1	1	1	true	请提取“Total Children”对应的值。
+225	023.png	number	Total Visits	20827	表内单元格直取(跨表/弱锚点)	66	Visits	Malaria indicators by area	1	1	1	1	0	0	1	1	1	1	true	请提取“Total Visits”对应的值。
+226	023.png	number	Total Malaria visit ITN user	5045	字段内嵌/截断直取	65	Total	Malaria indicators by area	0	0	0	1	0	0	0	0	0	1	true	请提取“Total Malaria visit ITN user”对应的值。
+227	023.png	number	Total Non-malaria visit ITN user	10189	字段内嵌/截断直取	65	Total	Malaria indicators by area	0	0	0	1	0	0	0	0	0	1	true	请提取“Total Non-malaria visit ITN user”对应的值。
+234	024.png	number	Sample Size residential inland	236	字段直取(严格对齐)	28	Sample Size (multiple response)	Services Performed	1	1	1	1	0	0	1	1	1	1	true	请提取“Sample Size residential inland”对应的值。
+235	024.png	number	Sample Size small commercial mild	65	字段直取(严格对齐)	30	Small Commercial Customers	Services Performed	1	1	1	1	0	0	1	1	1	1	true	请提取“Sample Size small commercial mild”对应的值。
+236	024.png	string	Routine tune up residential total	51%	字段直取(严格对齐)	29	Routine tune up and maintenance	Services Performed	1	1	1	1	0	0	1	1	1	1	true	请提取“Routine tune up residential total”对应的值。
+237	024.png	number	Routine tune up small commercial mild	61	表内单元格直取(跨表/弱锚点)	29	Small Commercial Customers	Services Performed	1	2	1	2	0	0	1	2	1	2	true	请提取 "Routine tune up small commercial mild”对应的值。
+254	026.png	number	Total Baseline 4Q2016	11	表内单元格直取(跨表/弱锚点)	75	Baseline 4Q2016	用药差错事件跟踪表(按季度统计各类用药差错数量)	1	1	1	1	0	0	1	1	1	1	true	请提取“Total Baseline 4Q2016”对应的值。
+255	026.png	number	Total 1Q2017	30	表内单元格直取(跨表/弱锚点)	66	1Q2017	用药差错事件跟踪表(按季度统计各类用药差错数量)	1	1	1	1	0	0	1	1	1	1	true	请提取“Total 1Q2017”对应的值。
+256	026.png	number	Total 2Q2017	12	表内单元格直取(跨表/弱锚点)	66	2Q2017	用药差错事件跟踪表(按季度统计各类用药差错数量)	1	1	1	1	0	0	1	1	1	1	true	请提取“Total 2Q2017”对应的值。
+257	026.png	number	Total 3Q2017	8	表内单元格直取(跨表/弱锚点)	66	3Q2017	用药差错事件跟踪表(按季度统计各类用药差错数量)	2	2	2	0	0	0	2	2	2	0	false	请提取“Total 3Q2017”对应的值。
+264	027.webp	number	GLM-OCR OmniDocBench v1.5	94.6	字段直取(严格对齐)	77	OmniDocBench v1.5	OCR benchmark table	1	1	1	1	0	0	1	1	1	1	true	请提取“GLM-OCR OmniDocBench v1.5”对应的值。
+265	027.webp	number	GLM-OCR OCRBench (Text)	94	字段直取(严格对齐)	75	OCRBench (Text)	OCR benchmark table	0	1	0	0	0	0	0	1	0	0	false	请提取“GLM-OCR OCRBench (Text)”对应的值。
+266	027.webp	number	GLM-OCR UniMERNet	96.5	字段直取(严格对齐)	69	UniMERNet	OCR benchmark table	1	1	1	1	0	0	1	1	1	1	true	请提取“GLM-OCR UniMERNet”对应的值。
+267	027.webp	number	GLM-OCR PubTabNet	85.2	字段直取(严格对齐)	69	PubTabNet	OCR benchmark table	1	1	1	1	0	0	1	1	1	1	true	请提取“GLM-OCR PubTabNet”对应的值。
+274	028.jpg	string	院系	计算机网络工程	表外字段直取(文档元数据)	0		学期课程表	0	0	0	0	0	0	0	0	0	0	false	请提取“院系”对应的值。
+275	028.jpg	string	专业	计算机网络技术	表外字段直取(文档元数据)	0		学期课程表	0	0	0	0	0	0	0	0	0	0	false	请提取“专业”对应的值。
+276	028.jpg	string	班级	XX网络1班	表外字段直取(文档元数据)	0		学期课程表	0	0	0	0	0	0	0	0	0	0	false	请提取“班级”对应的值。
+277	028.jpg	string	星期一第一二节	windows网络服务搭建配置与管理(1-15周)	字段直取(严格对齐)	63	星期一	学期课程表	4	0	4	4	0	0	4	0	4	4	false	请提取“星期一第一二节”对应的值。
+284	029.png	number	Matematikk R1 endelig valg	33	字段直取(严格对齐)	73	Matematikk R1	第一张表(Fag – Antall endelig valg – Antall grupper,R1/S1/2P/1 级科目)	1	1	1	1	0	0	1	1	1	1	true	请提取“Matematikk R1 endelig valg”对应的值。
+285	029.png	number	Rettslære 1 endelig valg	60	字段直取(严格对齐)	71	Rettslære 1	第一张表(Fag – Antall endelig valg – Antall grupper,R1/S1/2P/1 级科目)	1	1	1	1	0	0	1	1	1	1	true	请提取“Rettslære 1 endelig valg”对应的值。
+286	029.png	number	Sosiologi og sosialentr. endelig valg	61	字段直取(严格对齐)	80	Sosiologi og sosialentr.	第一张表(Fag – Antall endelig valg – Antall grupper,R1/S1/2P/1 级科目)	1	1	1	1	0	0	1	1	1	1	true	请提取“Sosiologi og sosialentr. endelig valg”对应的值。
+287	029.png	number	Matematikk R2 endelig valg	10	字段直取(严格对齐)	73	Matematikk R2	第二张表(重复表头 Antall endelig valg / Antall grupper,R2/S2/2 级及语言科目)	1	1	1	1	0	0	1	1	1	1	true	请提取“Matematikk R2 endelig valg”对应的值。
+294	030.png	number	行数	9	计数类推理	0		Povinnosti výrobcu(生产者义务表)	0	0	0	0	0	0	0	0	0	0	false	请提取“行数”对应的值。
+295	030.png	string	第一条义务关键词	vrátiť	字段内嵌/截断直取	0		Povinnosti výrobcu(生产者义务表)	0	0	0	3	0	0	0	0	0	3	false	请提取“第一条义务关键词”对应的值。
+296	030.png	string	第二条义务关键词	predložiť	字段内嵌/截断直取	0		Povinnosti výrobcu(生产者义务表)	0	0	0	3	0	0	0	0	0	3	false	请提取“第二条义务关键词”对应的值。
+297	030.png	string	第三条期限	najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky	字段内嵌/截断直取	0		Povinnosti výrobcu(生产者义务表)	0	0	0	1	0	0	0	0	0	1	false	请提取“第三条期限”对应的值。
+304	031.png	number	Império da Formiga nota	9.3	字段直取(严格对齐)	78	Império da Formiga	Grupo Especial Carnaval 2016.2	0	2	2	0	0	0	0	2	2	0	false	请提取“Império da Formiga nota”对应的值。
+305	031.png	number	Goianos da Folia nota	9.4	字段直取(严格对齐)	76	Goianos da Folia	Grupo Especial Carnaval 2016.2	0	1	1	0	0	0	0	1	1	0	false	请提取“Goianos da Folia nota”对应的值。
+306	031.png	number	Polinônios da Vila nota	10	字段直取(严格对齐)	78	Polinônios da Vila	Grupo Especial Carnaval 2016.2	3	3	3	3	0	0	3	3	3	3	true	请提取“Polinônios da Vila nota”对应的值。
+307	031.png	number	Ninho do Yata nota	10	字段直取(严格对齐)	73	Ninho do Yata	Grupo Especial Carnaval 2016.2	3	3	3	3	0	0	3	3	3	3	true	请提取“Ninho do Yata nota”对应的值。
+314	032.jpg	string	第一名学生	江凤	表内单元格直取(跨表/弱锚点)	0		Excel测试成绩单	1	0	1	1	0	0	1	0	1	1	false	请提取“第一名学生”对应的值。
+315	032.jpg	number	张萌分数	91	字段直取(严格对齐)	62	分数	Excel测试成绩单	1	1	1	1	0	0	1	1	1	1	true	请提取“张萌分数”对应的值。
+316	032.jpg	number	最高分	93	表内单元格直取(跨表/弱锚点)	0		Excel测试成绩单	1	1	1	1	0	0	1	1	1	1	true	请提取“最高分”对应的值。
+317	032.jpg	string	最高分姓名	江凤	表内单元格直取(跨表/弱锚点)	62	姓名	Excel测试成绩单	1	0	1	1	0	0	1	0	1	1	false	请提取“最高分姓名”对应的值。
+324	033.jpg	string	共有情况	共同共有	字段直取(严格对齐)	100	共有情况	不动产权信息表	1	0	1	1	0	0	1	0	1	1	false	请提取“共有情况”对应的值。
+325	033.jpg	string	权利类型	国有建设用地使用权/房屋所有权	字段直取(严格对齐)	100	权利类型	不动产权信息表	1	0	1	1	0	0	1	0	1	1	false	请提取“权利类型”对应的值。
+326	033.jpg	string	权利性质	出让/商品房	字段直取(严格对齐)	100	权利性质	不动产权信息表	1	0	1	1	0	0	1	0	1	1	false	请提取“权利性质”对应的值。
+327	033.jpg	string	用途	城镇住宅用地/成套住宅	字段直取(严格对齐)	100	用途	不动产权信息表	1	0	1	1	0	0	1	0	1	1	false	请提取“用途”对应的值。
+334	034.png	string	姓名	王嵩	字段直取(严格对齐)	100	姓名	员工基本信息(顶部主表)	1	0	1	1	0	0	1	0	1	1	false	请提取“姓名”对应的值。
+335	034.png	string	姓名拼音	WS WANG SONG	字段直取(严格对齐)	100	姓名拼音	员工基本信息(顶部主表)	1	0	1	1	0	0	1	0	1	1	false	请提取“姓名拼音”对应的值。
+336	034.png	string	性别	男	字段直取(严格对齐)	100	性别	员工基本信息(顶部主表)	1	0	1	0	0	0	1	0	1	0	false	请提取“性别”对应的值。
+337	034.png	string	出生日期	2000-04-03	字段直取(严格对齐)	100	出生日期	员工基本信息(顶部主表)	1	0	1	1	0	0	1	0	1	1	false	请提取“出生日期”对应的值。
+344	035.png	number	Concise and readable 支持数	4	计数类推理	80	Concise and readable	Markup format comparison	0	0	0	0	0	0	0	0	0	0	false	请提取“Concise and readable 支持数”对应的值。
+345	035.png	string	Full document control 不支持工具	["AsciiDoc","MDX"]	多值组合直取	47	Full document control[1]	Markup format comparison	0	0	0	2	2	2	0	0	0	2	false	请提取“Full document control 不支持工具”对应的值。
+346	035.png	string	LaTeX Scripting	Partial	字段直取(严格对齐)	69	Scripting	Markup format comparison	1	0	1	1	0	0	1	0	1	1	false	请提取“LaTeX Scripting”对应的值。
+347	035.png	string	Typst Static site export	Experimental	字段直取(严格对齐)	78	Static site export	Markup format comparison	1	0	1	1	0	0	1	0	1	1	false	请提取“Typst Static site export”对应的值。
+355	036.jpg	string	是否含手写批注	是	是否类判断(推理)	9	海关批注及签章	报关人员 / 申明区(表格底部一行)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含手写批注”对应的值。
+356	036.jpg	string	是否含多级表头	否	是否类判断(推理)	0		报关单表头信息区	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含多级表头”对应的值。
+364	037.jpg	string	周一第一节	班会	字段直取(严格对齐)	63	第一节	课程表	1	0	1	1	0	0	1	0	1	1	false	请提取“周一第一节”对应的值。
+365	037.jpg	string	周二第一节	语文	字段直取(严格对齐)	63	第一节	课程表	8	0	8	8	0	0	8	0	8	8	false	请提取“周二第一节”对应的值。
+366	037.jpg	string	周五第一节	数学	表内单元格直取(跨表/弱锚点)	63	第一节	课程表	6	0	6	6	0	0	6	0	6	6	false	请提取“周五第一节”对应的值。
+367	037.jpg	string	周一第三节	体育	字段直取(严格对齐)	63	第三节	课程表	3	0	3	3	0	0	3	0	3	3	false	请提取“周一第三节”对应的值。
+374	038.png	string	Temperature levels	["25", "30", "35"]	多值组合直取	39	Temperature (°C)	主表——试验因素与水平表(Factor / Levels)	0	0	0	3	3	3	0	0	0	6	false	请提取“Temperature levels”对应的值。
+375	038.png	string	pH levels	["4", "6", "8"]	多值组合直取	62	pH	主表——试验因素与水平表(Factor / Levels)	0	0	0	0	3	3	0	0	0	0	false	请提取“pH levels”对应的值。
+376	038.png	string	Initial dye concentration levels	["4", "6", "8"]	多值组合直取	44	Initial dye concentration (mg L−1)	主表——试验因素与水平表(Factor / Levels)	0	0	0	0	3	3	0	0	0	0	false	请提取“Initial dye concentration levels”对应的值。
+377	038.png	string	Mesh size levels	["50", "100", "150"]	多值组合直取	69	Mesh size	主表——试验因素与水平表(Factor / Levels)	0	0	0	3	3	3	0	0	0	6	false	请提取“Mesh size levels”对应的值。
+384	039.png	string	Age utility coefficient	-0.0014	字段直取(严格对齐)	63	Age	变量对「EQ-5D health utility score self-assessed current health state」与「Utility decrement associated with moderate AD health state」的系数与 Bootstrap 标准误	1	1	1	1	0	0	1	1	1	1	false	请提取“Age utility coefficient”对应的值。
+385	039.png	number	Gender female coefficient	0.017	字段直取(严格对齐)	66	Gender	变量对「EQ-5D health utility score self-assessed current health state」与「Utility decrement associated with moderate AD health state」的系数与 Bootstrap 标准误	0	1	0	0	0	0	0	1	0	0	false	请提取“Gender female coefficient”对应的值。
+386	039.png	number	Income $60K to $80K coefficient	0.0999	字段直取(严格对齐)	31	Income: $60 to 80 K	变量对「EQ-5D health utility score self-assessed current health state」与「Utility decrement associated with moderate AD health state」的系数与 Bootstrap 标准误	1	1	1	1	0	0	1	1	1	1	false	请提取“Income $60K to $80K coefficient”对应的值。
+394	040.png	number	Control N	938	字段内嵌/截断直取	89	Control N = 938 N	分类变量比较(人数与百分比)	0	0	0	1	0	0	0	0	0	1	true	请提取“Control N”对应的值。
+395	040.png	number	Case N	962	字段内嵌/截断直取	86	Case N = 962 N	分类变量比较(人数与百分比)	0	0	0	1	0	0	0	0	0	1	true	请提取“Case N”对应的值。
+396	040.png	number	Women control count	343	字段直取(严格对齐)	65	Women	分类变量比较(人数与百分比)	1	1	1	1	0	0	1	1	1	1	true	请提取“Women control count”对应的值。
+397	040.png	number	Women case count	363	字段直取(严格对齐)	65	Women	分类变量比较(人数与百分比)	1	1	1	1	0	0	1	1	1	1	true	请提取“Women case count”对应的值。
+404	041.png	string	Young total contact area A	142.877±6.584	字段直取(严格对齐)	65	Young	Contact area (cm2) 与 Maximum force (N)(图上半部分)	1	0	1	1	0	0	1	0	1	1	false	请提取“Young total contact area A”对应的值。
+405	041.png	string	Young total contact area B	131.852±10.934	字段直取(严格对齐)	65	Young	Contact area (cm2) 与 Maximum force (N)(图上半部分)	1	0	1	1	0	0	1	0	1	1	false	请提取“Young total contact area B”对应的值。
+406	041.png	string	Elderly total maximum force A	592.178±95.362	表内单元格直取(跨表/弱锚点)	67	Elderly	Contact area (cm2) 与 Maximum force (N)(图上半部分)	1	0	1	1	0	0	1	0	1	1	false	请提取“Elderly total maximum force A”对应的值。
+407	041.png	string	Young total peak pressure A	270.869±70.830	表内单元格直取(跨表/弱锚点)	65	Young	Contact area (cm2) 与 Maximum force (N)(图上半部分)	0	0	0	0	0	0	1	0	1	1	false	请提取“Young total peak pressure A”对应的值。
+414	043.jpg	number	一级分类数量	6	计数类推理	62	分类	能力分类表	0	0	0	0	0	0	0	0	0	0	false	请提取“一级分类数量”对应的值。
+415	043.jpg	string	产品能力下一级	["模型能力", "工具平台能力", "开放性"]	多值组合直取	64	产品能力	能力分类表	0	0	0	3	3	3	0	0	0	3	false	请提取“产品能力下一级”对应的值。
+416	043.jpg	string	应用能力下一级之一	应用广度	字段直取(严格对齐)	64	应用能力	能力分类表	1	0	1	1	0	0	1	0	1	1	false	请提取“应用能力下一级之一”对应的值。
+417	043.jpg	string	生态能力下一级	应用生态	字段直取(严格对齐)	64	生态能力	能力分类表	1	0	1	1	0	0	1	0	1	1	false	请提取“生态能力下一级”对应的值。
+424	044.jpg	string	标段编号	A3304810620000488001001	字段直取(严格对齐)	31	标段(包)编号	中标项目表	1	0	1	1	0	0	1	0	1	1	false	请提取“标段编号”对应的值。
+425	044.jpg	string	标段名称	新昌县水利水电局2023-2024年度小额（水利）工程	字段直取(严格对齐)	31	标段(包)名称	中标项目表	1	0	1	1	0	0	1	0	1	1	false	请提取“标段名称”对应的值。
+426	044.jpg	string	中标单位之一	浙江前卫建设有限公司	字段直取(严格对齐)	64	中标单位	中标项目表	1	0	1	1	0	0	1	0	1	1	false	请提取“中标单位之一”对应的值。
+427	044.jpg	string	中标单位之二	新昌县佳泰市政园林建设有限公司	字段直取(严格对齐)	64	中标单位	中标项目表	1	0	1	1	0	0	1	0	1	1	false	请提取“中标单位之二”对应的值。
+434	045.jpg	number	FinTabNet VAST S-TEDS	98.63	表内单元格直取(跨表/弱锚点)	69	FinTabNet	FinTabNet and PubTabNet results	1	1	1	1	0	0	1	1	1	1	true	请提取“FinTabNet VAST S-TEDS”对应的值。
+435	045.jpg	number	FinTabNet VAST TEDS	98.21	表内单元格直取(跨表/弱锚点)	69	FinTabNet	FinTabNet and PubTabNet results	1	1	1	1	0	0	1	1	1	1	true	请提取“FinTabNet VAST TEDS”对应的值。
+436	045.jpg	number	PubTabNet TabStructNet TEDS	90.1	表内单元格直取(跨表/弱锚点)	69	PubTabNet	FinTabNet and PubTabNet results	0	1	0	0	0	0	0	1	0	0	false	请提取“PubTabNet TabStructNet TEDS”对应的值。
+437	045.jpg	number	PubTabNet FLAG-Net TEDS	95.1	表内单元格直取(跨表/弱锚点)	69	PubTabNet	FinTabNet and PubTabNet results	0	1	0	0	0	0	0	1	0	0	false	请提取“PubTabNet FLAG-Net TEDS”对应的值。
+444	046.jpg	string	Vehicle department	合合信息	字段直取(严格对齐)	98	Vehicle department 用车部门	用车信息表(主表)	1	0	1	1	0	0	1	0	1	1	false	请提取“Vehicle department”对应的值。
+445	046.jpg	string	Transport time	2020年5月20日	字段直取(严格对齐)	94	Transport time 用车时间	用车信息表(主表)	1	0	1	1	0	0	1	0	1	1	false	请提取“Transport time”对应的值。
+446	046.jpg	string	Number of passengers	14人	字段直取(严格对齐)	100	Number of passengers 乘车人数	用车信息表(主表)	1	1	1	1	0	0	1	1	1	1	true	请提取“Number of passengers”对应的值。
+447	046.jpg	string	Destination	上海静安区市北 · 云立方A座	字段直取(严格对齐)	91	Destination 目的地	用车信息表(主表)	1	0	1	1	0	0	1	0	1	1	false	请提取“Destination”对应的值。
+454	047.jpg	string	姓名	雅资	字段直取(严格对齐)	100	姓名	基本信息(主表,第 1-5 行)	1	0	1	1	0	0	1	0	1	1	false	请提取“姓名”对应的值。
+455	047.jpg	string	性别	男	字段直取(严格对齐)	100	性别	基本信息(主表,第 1-5 行)	1	0	1	0	0	0	1	0	1	0	false	请提取“性别”对应的值。
+456	047.jpg	string	出生日期	1992.5	字段直取(严格对齐)	100	出生日期	基本信息(主表,第 1-5 行)	1	1	1	1	0	0	1	1	1	1	true	请提取“出生日期”对应的值。
+457	047.jpg	string	籍贯	湖北	字段直取(严格对齐)	100	籍贯	基本信息(主表,第 1-5 行)	1	0	1	1	0	0	1	0	1	1	false	请提取“籍贯”对应的值。
+464	048.jpg	number	货币资金期末余额	5288011738.39	字段直取(严格对齐)	64	期末余额	资产负债表(资产部分)	1	1	1	1	0	0	1	1	1	1	true	请提取“货币资金期末余额”对应的值。
+465	048.jpg	number	货币资金年初余额	2629981089.49	字段直取(严格对齐)	64	年初余额	资产负债表(资产部分)	1	1	1	1	0	0	1	1	1	1	true	请提取“货币资金年初余额”对应的值。
+466	048.jpg	number	应收账款期末余额	389409537.65	表内单元格直取(跨表/弱锚点)	64	期末余额	资产负债表(资产部分)	1	1	1	1	0	0	1	1	1	1	true	请提取“应收账款期末余额”对应的值。
+467	048.jpg	number	预付款项年初余额	509510514.92	表内单元格直取(跨表/弱锚点)	64	年初余额	资产负债表(资产部分)	1	1	1	1	0	0	1	1	1	1	true	请提取“预付款项年初余额”对应的值。
+474	049.jpg	string	商品品牌	耐克	字段直取(严格对齐)	100	商品品牌	商品信息区(商品名称 / 商品品牌 / 面料 / 洗涤建议 / 商品介绍)	1	0	1	1	0	0	1	0	1	1	false	请提取“商品品牌”对应的值。
+475	049.jpg	string	面料	聚酯纤维	字段直取(严格对齐)	100	面料	商品信息区(商品名称 / 商品品牌 / 面料 / 洗涤建议 / 商品介绍)	1	0	1	1	0	0	1	0	1	1	false	请提取“面料”对应的值。
+476	049.jpg	string	产地1	中国 829510 -678	字段直取(严格对齐)	55	产地 1	商品信息区(商品名称 / 商品品牌 / 面料 / 洗涤建议 / 商品介绍)	1	0	1	1	0	0	1	0	1	2	false	请提取“产地1”对应的值。
+477	049.jpg	string	产地2	印尼 829509 -678	字段直取(严格对齐)	55	产地 2	商品信息区(商品名称 / 商品品牌 / 面料 / 洗涤建议 / 商品介绍)	1	0	1	1	0	0	1	0	1	2	false	请提取“产地2”对应的值。
+484	051.jpg	string	是否含二维码/图标	是，页面左上角含海关关徽图标，无二维码	是否类判断(推理)	0		报关单表头(上部表单区)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含二维码/图标”对应的值。
+485	051.jpg	string	是否含明细行	Yes	是否类判断(推理)	0		报关单表头(上部表单区)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含明细行”对应的值。
+486	051.jpg	string	是否含合计区	No	是否类判断(推理)	0		报关单表头(上部表单区)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含合计区”对应的值。
+487	051.jpg	string	是否横向拍摄	Yes	是否类判断(推理)	0		报关单表头(上部表单区)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否横向拍摄”对应的值。
+494	052.jpg	string	是否含审核/签字栏	Yes	是否类判断(推理)	0		报关单表头信息栏	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含审核/签字栏”对应的值。
+495	052.jpg	string	是否含物料编码	No	是否类判断(推理)	0		报关单表头信息栏	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含物料编码”对应的值。
+496	052.jpg	string	是否含规格型号	Yes	是否类判断(推理)	24	商品名称及规格型号	商品明细表(可见主表,9 列)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含规格型号”对应的值。
+497	052.jpg	string	是否含数量列	Yes	是否类判断(推理)	12	数量及单位	商品明细表(可见主表,9 列)	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含数量列”对应的值。
+504	053.jpg	string	Serving Size	About 1/4 cup (7g)	字段直取(严格对齐)	100	Serving Size	Nutrition Facts	1	0	1	1	0	0	1	0	1	1	false	请提取“Serving Size”对应的值。
+505	053.jpg	string	Servings Per Container	About 4	字段直取(严格对齐)	100	Servings Per Container	Nutrition Facts	1	0	1	1	0	0	1	0	1	1	false	请提取“Servings Per Container”对应的值。
+506	053.jpg	number	Calories	25	字段直取(严格对齐)	100	Calories	Nutrition Facts	1	1	1	1	0	0	1	1	1	1	true	请提取“Calories”对应的值。
+507	053.jpg	string	Total Fat	0g	字段直取(严格对齐)	100	Total Fat	Nutrition Facts	3	0	3	3	0	0	3	0	3	3	false	请提取“Total Fat”对应的值。
+514	054.jpg	string	Energy 100g	255 kJ 60 kcal	字段直取(严格对齐)	29	Energie	Voeding / Nutrition	1	0	1	1	0	0	1	0	1	1	false	请提取“Energy 100g”对应的值。
+515	054.jpg	string	Energy 125g	319 kJ 75 kcal	字段直取(严格对齐)	29	Energie	Voeding / Nutrition	1	0	1	1	0	0	1	0	1	1	false	请提取“Energy 125g”对应的值。
+516	054.jpg	string	Fat 100g	0 g	字段直取(严格对齐)	37	100 g	Voeding / Nutrition	6	0	6	7	0	0	6	0	6	7	false	请提取“Fat 100g”对应的值。
+517	054.jpg	string	Carbohydrates 100g	3,5 g	字段直取(严格对齐)	22	Koolhydraten / Glucides	Voeding / Nutrition	2	0	2	2	0	0	2	0	2	2	false	请提取“Carbohydrates 100g”对应的值。
+524	055.jpg	string	套餐分类之一	官方标配(原封)	字段直取(严格对齐)	62	套餐	套餐表	1	0	1	1	0	0	1	0	1	1	false	请提取“套餐分类之一”对应的值。
+525	055.jpg	string	是否含红色配置文字	是	是否类判断(推理)	4	如果您想要的配置,不在套餐表中,请联系客服进行定制	套餐表	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含红色配置文字”对应的值。
+526	055.jpg	string	是否含 DDR4	是	是否类判断(推理)	30	8G DDR4	套餐表	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含 DDR4”对应的值。
+527	055.jpg	string	是否含价格列	是	是否类判断(推理)	62	价格	套餐表	0	0	0	0	0	0	0	0	0	0	false	请提取“是否含价格列”对应的值。
+534	056.png	number	天数	6	计数类推理	0		夏令营日程表	0	0	0	0	0	0	0	0	0	0	false	请提取“天数”对应的值。
+535	056.png	string	是否包含上午/中午/下午/晚上分区	是	是否类判断(推理)	0		夏令营日程表	0	0	0	0	0	0	0	0	0	0	false	请提取“是否包含上午/中午/下午/晚上分区”对应的值。
+536	056.png	string	是否包含项目路演	是	是否类判断(推理)	11	项目路演 / 完成展示与答辩 / 成果:Pitch路演全记录	夏令营日程表	0	0	0	0	0	0	0	0	0	0	false	请提取“是否包含项目路演”对应的值。
+537	056.png	string	是否包含 MVP	是	是否类判断(推理)	9	MVP开发推进 / 完成核心功能 / 产品原型v1.0	夏令营日程表	0	0	0	0	0	0	0	0	0	0	false	请提取“是否包含 MVP”对应的值。
+544	057.jpg	string	单位	万美元	字段内嵌/截断直取	82	单位:万美元	芯片公司这么挣钱,员工能拿到多少?	0	0	0	1	0	0	0	0	0	1	false	请提取“单位”对应的值。
+545	057.jpg	number	英伟达人均工资2025	30.1	字段直取(严格对齐)	64	人均工资	芯片公司这么挣钱,员工能拿到多少?	1	1	1	1	0	0	1	1	1	1	true	请提取“英伟达人均工资2025”对应的值。
+546	057.jpg	number	英伟达CEO总薪酬2025	4986.6	字段直取(严格对齐)	66	CEO总薪酬	芯片公司这么挣钱,员工能拿到多少?	1	1	1	1	0	0	1	1	1	1	true	请提取“英伟达CEO总薪酬2025”对应的值。
+547	057.jpg	number	阿斯麦人均奖金2025	1.8	表内单元格直取(跨表/弱锚点)	64	人均奖金	芯片公司这么挣钱,员工能拿到多少?	1	1	1	1	0	0	1	1	1	1	false	请提取“阿斯麦人均奖金2025”对应的值。

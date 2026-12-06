@@ -1,0 +1,714 @@
+[
+  {
+    "id": "570",
+    "doc": "060.pdf",
+    "question_type": "extract",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 9 Total 行的 #、Agent Win、RAG Win、Tie。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "571",
+    "doc": "060.pdf",
+    "question_type": "extract",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 10 V4 Agentic Search 的 Tool Calls。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "572",
+    "doc": "060.pdf",
+    "question_type": "extract",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 10 V4 Retrieval Augmented Search 的 Prefill tokens。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "573",
+    "doc": "060.pdf",
+    "question_type": "extract",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Objective Q&A Subtotal 的 #。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "574",
+    "doc": "060.pdf",
+    "question_type": "extract",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Subjective Q&A Subtotal 的 V4%。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "575",
+    "doc": "060.pdf",
+    "question_type": "extract",
+    "question": "请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 TOTAL 行的 tie%。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "576",
+    "doc": "060.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Table 9 中 Total 行 Agent Win 与 RAG Win 的差值。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "577",
+    "doc": "060.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Table 10 中两种版本 Output tokens 的差值。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "578",
+    "doc": "060.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Table 11 中 TOTAL 行 V4 win 和 V3.2 win 合计。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "579",
+    "doc": "061.pdf",
+    "question_type": "structure",
+    "question": "请恢复 61.pdf 中“Table 12 中文功能写作评估”的表头行结构。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "json"
+  },
+  {
+    "id": "580",
+    "doc": "061.pdf",
+    "question_type": "extract",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "581",
+    "doc": "061.pdf",
+    "question_type": "extract",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Email & Letter (邮件书信) 的 DS%。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "582",
+    "doc": "061.pdf",
+    "question_type": "extract",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Media Writing 中 Ad Copy 的 Gem win。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "583",
+    "doc": "061.pdf",
+    "question_type": "extract",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Everyday Writing 中 Reflection 的 DS win。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "584",
+    "doc": "061.pdf",
+    "question_type": "extract",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Oral Writing 中 Dialogue 的 DS%。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "585",
+    "doc": "061.pdf",
+    "question_type": "extract",
+    "question": "请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Total (总计) 的 #。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "586",
+    "doc": "061.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Business Writing 中 Report 的 DS win 与 Gem win 差值。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "587",
+    "doc": "061.pdf",
+    "question_type": "thinking",
+    "question": "请找出 Everyday Writing 已列子类中 DS% 最高的子类。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "string"
+  },
+  {
+    "id": "588",
+    "doc": "061.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Media Writing 的 Subtotal 中 DS win 与 Gem win 的合计。",
+    "table_hint": "Table 12 中文功能写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "589",
+    "doc": "062.pdf",
+    "question_type": "structure",
+    "question": "请恢复 62.pdf 中“Table 13 中文创意写作评估”的表头行结构。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "json"
+  },
+  {
+    "id": "590",
+    "doc": "062.pdf",
+    "question_type": "extract",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Fiction (小说故事) 的 #。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "591",
+    "doc": "062.pdf",
+    "question_type": "extract",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Lyrics (歌词) 的指令遵循 DS%。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "592",
+    "doc": "062.pdf",
+    "question_type": "extract",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Classical Poetry (古诗文) 的指令遵循 DS/Gem/Tie。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "593",
+    "doc": "062.pdf",
+    "question_type": "extract",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Writing Style (文笔) 的写作质量 DS%。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "594",
+    "doc": "062.pdf",
+    "question_type": "extract",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：General Narrative (泛记叙文) 的指令遵循 Gem%。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "595",
+    "doc": "062.pdf",
+    "question_type": "extract",
+    "question": "请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Creative Writing (创意写作) 的写作质量 DS/Gem/Tie。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "596",
+    "doc": "062.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Fiction 的写作质量 DS win 与 Gem win 的差值。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "597",
+    "doc": "062.pdf",
+    "question_type": "thinking",
+    "question": "请找出指令遵循 DS% 低于 30% 的已列子类名称。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "string"
+  },
+  {
+    "id": "598",
+    "doc": "062.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Fan Fiction 的指令遵循 DS win 与写作质量 DS win 之和。",
+    "table_hint": "Table 13 中文创意写作评估",
+    "answer_format": "number"
+  },
+  {
+    "id": "599",
+    "doc": "063.pdf",
+    "question_type": "structure",
+    "question": "请恢复 63.pdf 中“Table 1 catchment site characteristics”的表头行结构。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "json"
+  },
+  {
+    "id": "600",
+    "doc": "063.pdf",
+    "question_type": "extract",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Traralgon Ck (Vic) 的 Area (ha)。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "601",
+    "doc": "063.pdf",
+    "question_type": "extract",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Redhill (NSW) 的 Species。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "string"
+  },
+  {
+    "id": "602",
+    "doc": "063.pdf",
+    "question_type": "extract",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Pine Ck (Vic) 的 % Area planted。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "603",
+    "doc": "063.pdf",
+    "question_type": "extract",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Glendhu 2 (NZ) 的 BFI。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "604",
+    "doc": "063.pdf",
+    "question_type": "extract",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Cathedral Peak 3 (SA) 的 Mean annual rainfall (mm)。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "605",
+    "doc": "063.pdf",
+    "question_type": "extract",
+    "question": "请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Lambrechtbos B (SA) 的 Pre-treatment years。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "606",
+    "doc": "063.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Cathedral Peak 2 与 Cathedral Peak 3 的 Mean annual rainfall 之和。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "607",
+    "doc": "063.pdf",
+    "question_type": "thinking",
+    "question": "请找出 BFI 最高的 catchment。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "string"
+  },
+  {
+    "id": "608",
+    "doc": "063.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Traralgon Ck 与 Biesievlei 的 Area (ha) 差值。",
+    "table_hint": "Table 1 catchment site characteristics",
+    "answer_format": "number"
+  },
+  {
+    "id": "609",
+    "doc": "064.pdf",
+    "question_type": "structure",
+    "question": "请恢复 64.pdf 中“Table 5”的表头行结构。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "json"
+  },
+  {
+    "id": "610",
+    "doc": "064.pdf",
+    "question_type": "extract",
+    "question": "请从 64.pdf 的““Table 5”中提取：Cathedral Peak 2 的 Year。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "number"
+  },
+  {
+    "id": "611",
+    "doc": "064.pdf",
+    "question_type": "extract",
+    "question": "请从 64.pdf 的“Table 5”中提取：Lambrechtsbos B 的 Published low flow reduction (%)。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "number"
+  },
+  {
+    "id": "612",
+    "doc": "064.pdf",
+    "question_type": "extract",
+    "question": "请从 64.pdf 的“Table 5”中提取：Redhill 的 Estimated low flow reduction (%)。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "number"
+  },
+  {
+    "id": "613",
+    "doc": "064.pdf",
+    "question_type": "extract",
+    "question": "请从 64.pdf 的“Table 5”中提取：Biesievlei 的 Rainfall (mm)。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "string"
+  },
+  {
+    "id": "614",
+    "doc": "064.pdf",
+    "question_type": "extract",
+    "question": "请从 64.pdf 的“Table 5”中提取：Stewarts Ck 5 的 Published total flow reduction (%)。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "number"
+  },
+  {
+    "id": "615",
+    "doc": "064.pdf",
+    "question_type": "extract",
+    "question": "请从 64.pdf 的“Table 5”中提取：Average reduction 行的 Estimated total/low flow reduction。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "616",
+    "doc": "064.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Redhill 的 Published total flow reduction 与 Estimated total flow reduction 的差值。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "number"
+  },
+  {
+    "id": "617",
+    "doc": "064.pdf",
+    "question_type": "thinking",
+    "question": "请找出 Published low flow reduction 最高的 catchment。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "string"
+  },
+  {
+    "id": "618",
+    "doc": "064.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Cathedral Peak 2 和 Cathedral Peak 3 的 Estimated total flow reduction 平均值。",
+    "table_hint": "Table 5 paired catchment flow reductions",
+    "answer_format": "number"
+  },
+  {
+    "id": "619",
+    "doc": "065.pdf",
+    "question_type": "structure",
+    "question": "请恢复 65.pdf 中“盈利预测和财务指标”的表头行结构。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "json"
+  },
+  {
+    "id": "620",
+    "doc": "065.pdf",
+    "question_type": "extract",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2024E 营业收入(百万元)。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "number"
+  },
+  {
+    "id": "621",
+    "doc": "065.pdf",
+    "question_type": "extract",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2025E 净利润(百万元)。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "number"
+  },
+  {
+    "id": "622",
+    "doc": "065.pdf",
+    "question_type": "extract",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2026E 每股收益（元）。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "number"
+  },
+  {
+    "id": "623",
+    "doc": "065.pdf",
+    "question_type": "extract",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2024E EBIT Margin。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "string"
+  },
+  {
+    "id": "624",
+    "doc": "065.pdf",
+    "question_type": "extract",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：2023 市盈率（PE）。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "number"
+  },
+  {
+    "id": "625",
+    "doc": "065.pdf",
+    "question_type": "extract",
+    "question": "请从 65.pdf 的“盈利预测和财务指标”中提取：合理估值区间。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "string"
+  },
+  {
+    "id": "626",
+    "doc": "065.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2024E 到 2026E 营业收入增加了多少百万元。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "number"
+  },
+  {
+    "id": "627",
+    "doc": "065.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2024E、2025E、2026E 三年净利润合计。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "number"
+  },
+  {
+    "id": "628",
+    "doc": "065.pdf",
+    "question_type": "thinking",
+    "question": "请根据表格找出 2022-2026E 中 PE 最低的年份。",
+    "table_hint": "盈利预测和财务指标",
+    "answer_format": "string"
+  },
+  {
+    "id": "629",
+    "doc": "066.pdf",
+    "question_type": "structure",
+    "question": "请恢复 66.pdf 中“图7 盈利预测假设拆分表”的表头行结构。",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "630",
+    "doc": "066.pdf",
+    "question_type": "extract",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后 2024-2026 年收入。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "631",
+    "doc": "066.pdf",
+    "question_type": "extract",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：收入前值 2024-2026 年。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "632",
+    "doc": "066.pdf",
+    "question_type": "extract",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "633",
+    "doc": "066.pdf",
+    "question_type": "extract",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：销售费用率 2024E 调整后。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "634",
+    "doc": "066.pdf",
+    "question_type": "extract",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利率 2025E 调整后。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "635",
+    "doc": "066.pdf",
+    "question_type": "extract",
+    "question": "请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利润前值 2024-2026 年。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "636",
+    "doc": "066.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2026E 调整后收入比前值低多少亿元。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "637",
+    "doc": "066.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2024E 销售费用率调整后比前值高多少百分点。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "638",
+    "doc": "066.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2024-2026 年调整后归母净利润合计。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "639",
+    "doc": "067.pdf",
+    "question_type": "structure",
+    "question": "请恢复 67.pdf 中“关键财务与估值指标”的表头行结构。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "json"
+  },
+  {
+    "id": "640",
+    "doc": "067.pdf",
+    "question_type": "extract",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：资产负债表中 2026E 资产总计。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "641",
+    "doc": "067.pdf",
+    "question_type": "extract",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：利润表中 2024E 营业收入。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "642",
+    "doc": "067.pdf",
+    "question_type": "extract",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：利润表中 2025E 销售费用。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "643",
+    "doc": "067.pdf",
+    "question_type": "extract",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：现金流量表中 2022 净利润。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "644",
+    "doc": "067.pdf",
+    "question_type": "extract",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：2026E 负债合计。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "645",
+    "doc": "067.pdf",
+    "question_type": "extract",
+    "question": "请从 67.pdf 的“财务预测与估值”中提取：2023 股东权益。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "646",
+    "doc": "067.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2026E 资产总计减去负债合计。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "647",
+    "doc": "067.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2024E 到 2026E 营业收入增量。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "648",
+    "doc": "067.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2022-2026E 归属于母公司净利润合计。",
+    "table_hint": "财务预测与估值",
+    "answer_format": "number"
+  },
+  {
+    "id": "649",
+    "doc": "068.pdf",
+    "question_type": "structure",
+    "question": "请恢复 68.pdf 中“第一张表”的表头行结构。",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "650",
+    "doc": "068.pdf",
+    "question_type": "extract",
+    "question": "请从 68.pdf 的“第一张表”中提取：TABLEFORMERLARGE inter 在 TABFACT Before Perturb 的 test。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "651",
+    "doc": "068.pdf",
+    "question_type": "extract",
+    "question": "请从 68.pdf 的“第一张表”中提取：TAPASBASE 在 After Perturb 的 test。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "652",
+    "doc": "068.pdf",
+    "question_type": "extract",
+    "question": "请从 68.pdf 的“第一张表”中提取：Eisenschlos et al. (2020) 的 testsimple。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "653",
+    "doc": "068.pdf",
+    "question_type": "extract",
+    "question": "请从 68.pdf 的“第二张表”中提取：WTQ 表中 TABLEFORMERLARGE inter-sqa 的 test。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "654",
+    "doc": "068.pdf",
+    "question_type": "extract",
+    "question": "请从 68.pdf 的“第二张表”中提取：WTQ 表中 TAPASLARGE inter-sqa 的 dev。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "655",
+    "doc": "068.pdf",
+    "question_type": "extract",
+    "question": "请从 68.pdf 的“第一张表”中提取：TABFACT 中 TABLEFORMERBASE inter 的 testcomplex。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "656",
+    "doc": "068.pdf",
+    "question_type": "thinking",
+    "question": "请计算 TABFACT 中 TAPASLARGE inter 的 Before Perturb test 与 After Perturb test 的差值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "657",
+    "doc": "068.pdf",
+    "question_type": "thinking",
+    "question": "请找出 WTQ 表中 test 最高的模型。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "658",
+    "doc": "068.pdf",
+    "question_type": "thinking",
+    "question": "请计算 TABFACT 中 TABLEFORMERLARGE inter 的 After testsimple 与 After testcomplex 的差值。",
+    "table_hint": "",
+    "answer_format": "number"
+  }
+]

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "659",
+    "doc": "069.pdf",
+    "question_type": "structure",
+    "question": "请恢复 69.pdf 中“Table 1 SQA perturbation results”的表头行结构。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "json"
+  },
+  {
+    "id": "660",
+    "doc": "069.pdf",
+    "question_type": "extract",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE 的 Before ALL。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "number"
+  },
+  {
+    "id": "661",
+    "doc": "069.pdf",
+    "question_type": "extract",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE 的 After ALL。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "number"
+  },
+  {
+    "id": "662",
+    "doc": "069.pdf",
+    "question_type": "extract",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASLARGE 的 VP。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "string"
+  },
+  {
+    "id": "663",
+    "doc": "069.pdf",
+    "question_type": "extract",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERLARGE inter 的 Before ALLd。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "number"
+  },
+  {
+    "id": "664",
+    "doc": "069.pdf",
+    "question_type": "extract",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE inter 的 After ALL。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "number"
+  },
+  {
+    "id": "665",
+    "doc": "069.pdf",
+    "question_type": "extract",
+    "question": "请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE inter 的 VP。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "string"
+  },
+  {
+    "id": "666",
+    "doc": "069.pdf",
+    "question_type": "thinking",
+    "question": "请计算 TAPASLARGE 的 Before ALL 与 After ALL 差值。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "number"
+  },
+  {
+    "id": "667",
+    "doc": "069.pdf",
+    "question_type": "thinking",
+    "question": "请找出表中 VP 最高的模型。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "string"
+  },
+  {
+    "id": "668",
+    "doc": "069.pdf",
+    "question_type": "thinking",
+    "question": "请计算 TABLEFORMERLARGE inter 的 Before ALL 与 After ALL 差值。",
+    "table_hint": "Table 1 SQA perturbation results",
+    "answer_format": "number"
+  },
+  {
+    "id": "669",
+    "doc": "070.pdf",
+    "question_type": "structure",
+    "question": "请恢复 70.pdf 中“Table II real-time stereo matching methods”的表头行结构。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "json"
+  },
+  {
+    "id": "670",
+    "doc": "070.pdf",
+    "question_type": "extract",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：Our Method 使用的 GPU。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "string"
+  },
+  {
+    "id": "671",
+    "doc": "070.pdf",
+    "question_type": "extract",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：CostFilter [10] 的 Error。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "number"
+  },
+  {
+    "id": "672",
+    "doc": "070.pdf",
+    "question_type": "extract",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealtimeBFV [8] 的 FPS。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "number"
+  },
+  {
+    "id": "673",
+    "doc": "070.pdf",
+    "question_type": "extract",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：ESAW [6] 的 MDE/s。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "number"
+  },
+  {
+    "id": "674",
+    "doc": "070.pdf",
+    "question_type": "extract",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：DCBGrid [19] 的 GPU。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "string"
+  },
+  {
+    "id": "675",
+    "doc": "070.pdf",
+    "question_type": "extract",
+    "question": "请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealTimeGPU [5] 的 Error。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "number"
+  },
+  {
+    "id": "676",
+    "doc": "070.pdf",
+    "question_type": "thinking",
+    "question": "请计算 Our Method 与 CostFilter 的 MDE/s 差值。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "number"
+  },
+  {
+    "id": "677",
+    "doc": "070.pdf",
+    "question_type": "thinking",
+    "question": "请找出 FPS 最高的方法。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "string"
+  },
+  {
+    "id": "678",
+    "doc": "070.pdf",
+    "question_type": "thinking",
+    "question": "请计算表中 Error 最低值和最高值的差值。",
+    "table_hint": "Table II real-time stereo matching methods",
+    "answer_format": "number"
+  },
+  {
+    "id": "679",
+    "doc": "071.pdf",
+    "question_type": "structure",
+    "question": "请恢复 71.pdf 中“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”的表头行结构。",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "680",
+    "doc": "071.pdf",
+    "question_type": "extract",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：右上角标准号。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "681",
+    "doc": "071.pdf",
+    "question_type": "extract",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA0 的杂质 Fe、C、N、H、O。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "682",
+    "doc": "071.pdf",
+    "question_type": "extract",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA6 的 Al 范围。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "683",
+    "doc": "071.pdf",
+    "question_type": "extract",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA11 的名义化学成分。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "684",
+    "doc": "071.pdf",
+    "question_type": "extract",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA14 的 Zr 范围。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "685",
+    "doc": "071.pdf",
+    "question_type": "extract",
+    "question": "请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：表格左侧竖排标题。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "686",
+    "doc": "071.pdf",
+    "question_type": "thinking",
+    "question": "请计算 TA0 的杂质 Fe 和 O 限值之和。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "687",
+    "doc": "071.pdf",
+    "question_type": "thinking",
+    "question": "请判断 TA14 的主要成分中是否包含 Cu。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "688",
+    "doc": "071.pdf",
+    "question_type": "thinking",
+    "question": "请找出该页表头中横跨 Fe、C、N、H、O 的上级栏目名称。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "689",
+    "doc": "072.pdf",
+    "question_type": "structure",
+    "question": "请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "690",
+    "doc": "072.pdf",
+    "question_type": "extract",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：PDF 页数。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "691",
+    "doc": "072.pdf",
+    "question_type": "extract",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右上角标准号。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "692",
+    "doc": "072.pdf",
+    "question_type": "extract",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页左侧竖排表名。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "693",
+    "doc": "072.pdf",
+    "question_type": "extract",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右侧竖排表名。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "694",
+    "doc": "072.pdf",
+    "question_type": "extract",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB2 的名义化学成分。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "695",
+    "doc": "072.pdf",
+    "question_type": "extract",
+    "question": "请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB4 的 Al 范围。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "696",
+    "doc": "072.pdf",
+    "question_type": "thinking",
+    "question": "请判断 72.pdf 中是否同时出现表1续表和表2。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "697",
+    "doc": "072.pdf",
+    "question_type": "thinking",
+    "question": "请计算 TB2 的主要元素种类数（不含 Ti）。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "698",
+    "doc": "072.pdf",
+    "question_type": "thinking",
+    "question": "请从第1页右侧表2中找出 V 范围为 9.0～10.5 的牌号。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "699",
+    "doc": "073.pdf",
+    "question_type": "structure",
+    "question": "请恢复 73.pdf 中“表2（续）”的表头行结构。",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "700",
+    "doc": "073.pdf",
+    "question_type": "thinking",
+    "question": "请从 73.pdf 的“表2（续）”中一共分析了多少种材料",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "701",
+    "doc": "073.pdf",
+    "question_type": "extract",
+    "question": "请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "702",
+    "doc": "073.pdf",
+    "question_type": "extract",
+    "question": "请从 73.pdf 的“表2（续）”中那种合金的杂质含量最多",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "703",
+    "doc": "073.pdf",
+    "question_type": "extract",
+    "question": "请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "704",
+    "doc": "073.pdf",
+    "question_type": "extract",
+    "question": "请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "705",
+    "doc": "073.pdf",
+    "question_type": "extract",
+    "question": "请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "706",
+    "doc": "073.pdf",
+    "question_type": "thinking",
+    "question": "请判断 73.pdf 是否跨页展示同一标准中的多个表格。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "707",
+    "doc": "073.pdf",
+    "question_type": "thinking",
+    "question": "请计算该 PDF 的页数与第1页可见主表数量的乘积。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "708",
+    "doc": "073.pdf",
+    "question_type": "thinking",
+    "question": "请从 73.pdf 的““表2（续）”中TB14中含量最多的元素？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "709",
+    "doc": "074.jpg",
+    "question_type": "structure",
+    "question": "请恢复 74.jpg 中“A complex table invoice”的表头行结构。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "json"
+  },
+  {
+    "id": "710",
+    "doc": "074.jpg",
+    "question_type": "extract",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Invoice 编号。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "string"
+  },
+  {
+    "id": "711",
+    "doc": "074.jpg",
+    "question_type": "extract",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：发票日期。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "string"
+  },
+  {
+    "id": "712",
+    "doc": "074.jpg",
+    "question_type": "extract",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Pay to 公司名称。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "string"
+  },
+  {
+    "id": "713",
+    "doc": "074.jpg",
+    "question_type": "extract",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Customer 姓名。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "string"
+  },
+  {
+    "id": "714",
+    "doc": "074.jpg",
+    "question_type": "extract",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Paperclips 的 Qty、单价、Cost。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "715",
+    "doc": "074.jpg",
+    "question_type": "extract",
+    "question": "请从 74.jpg 的“A complex table invoice”中提取：Grand Total。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "string"
+  },
+  {
+    "id": "716",
+    "doc": "074.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Paperclips 和 Staples (box) 的 Cost 合计。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "number"
+  },
+  {
+    "id": "717",
+    "doc": "074.jpg",
+    "question_type": "thinking",
+    "question": "请计算 8% 税额对应的 Subtotal。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "number"
+  },
+  {
+    "id": "718",
+    "doc": "074.jpg",
+    "question_type": "thinking",
+    "question": "请根据 Subtotal 与 Tax 计算 Grand Total。",
+    "table_hint": "A complex table invoice",
+    "answer_format": "number"
+  },
+  {
+    "id": "719",
+    "doc": "075.jpg",
+    "question_type": "structure",
+    "question": "请恢复 75.jpg 中“Pro Forma Capitalization Table”的表头行结构。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "json"
+  },
+  {
+    "id": "720",
+    "doc": "075.jpg",
+    "question_type": "extract",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Stock Options 变量值。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "number"
+  },
+  {
+    "id": "721",
+    "doc": "075.jpg",
+    "question_type": "extract",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Premoney Valuation。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "string"
+  },
+  {
+    "id": "722",
+    "doc": "075.jpg",
+    "question_type": "extract",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Raise。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "string"
+  },
+  {
+    "id": "723",
+    "doc": "075.jpg",
+    "question_type": "extract",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Premoney value。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "string"
+  },
+  {
+    "id": "724",
+    "doc": "075.jpg",
+    "question_type": "extract",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Raise。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "string"
+  },
+  {
+    "id": "725",
+    "doc": "075.jpg",
+    "question_type": "extract",
+    "question": "请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Total 行 Round 2 Shares。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "number"
+  },
+  {
+    "id": "726",
+    "doc": "075.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Round 1 的 Post-money Valuation。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "number"
+  },
+  {
+    "id": "727",
+    "doc": "075.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Total Founders 在 Exit 列的金额。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "number"
+  },
+  {
+    "id": "728",
+    "doc": "075.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Total Common Exit 与 Total Investor Rounds Exit 的合计。",
+    "table_hint": "Pro Forma Capitalization Table",
+    "answer_format": "number"
+  },
+  {
+    "id": "729",
+    "doc": "076.jpg",
+    "question_type": "structure",
+    "question": "请恢复 76.jpg 中“Simple Income Statement”的表头行结构。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "json"
+  },
+  {
+    "id": "730",
+    "doc": "076.jpg",
+    "question_type": "extract",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Online Courses Revenue。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "731",
+    "doc": "076.jpg",
+    "question_type": "extract",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Resume/CV Editing and Coaching Revenue。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "732",
+    "doc": "076.jpg",
+    "question_type": "extract",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Total Revenue。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "733",
+    "doc": "076.jpg",
+    "question_type": "extract",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Total Cost of Goods Sold (COGS)。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "734",
+    "doc": "076.jpg",
+    "question_type": "extract",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Operating Income。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "735",
+    "doc": "076.jpg",
+    "question_type": "extract",
+    "question": "请从 76.jpg 的“Simple Income Statement”中提取：Net Income Margin。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "string"
+  },
+  {
+    "id": "736",
+    "doc": "076.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Total Revenue 减 Total COGS 后的 Total Gross Profit。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "737",
+    "doc": "076.jpg",
+    "question_type": "thinking",
+    "question": "请计算 Sales & Marketing、Research & Development、General & Administrative 三项经营费用合计。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "number"
+  },
+  {
+    "id": "738",
+    "doc": "076.jpg",
+    "question_type": "thinking",
+    "question": "请用 Net Income 除以 Total Revenue 计算净利率。",
+    "table_hint": "Simple Income Statement",
+    "answer_format": "string"
+  },
+  {
+    "id": "739",
+    "doc": "077.pdf",
+    "question_type": "structure",
+    "question": "请恢复 77.pdf 中“Monster Beverage consolidated financial statements”的表头行结构。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "json"
+  },
+  {
+    "id": "740",
+    "doc": "077.pdf",
+    "question_type": "extract",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2021 Total Assets。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "741",
+    "doc": "077.pdf",
+    "question_type": "extract",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2020 Total current liabilities。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "742",
+    "doc": "077.pdf",
+    "question_type": "extract",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2021 NET SALES。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "743",
+    "doc": "077.pdf",
+    "question_type": "extract",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2019 Diluted EPS。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "744",
+    "doc": "077.pdf",
+    "question_type": "extract",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2021 Net cash provided by operating activities。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "745",
+    "doc": "077.pdf",
+    "question_type": "extract",
+    "question": "请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "746",
+    "doc": "077.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2021 Total Assets 与 2020 Total Assets 的差值。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "747",
+    "doc": "077.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2021 NET SALES 减 2021 COST OF SALES。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  },
+  {
+    "id": "748",
+    "doc": "077.pdf",
+    "question_type": "thinking",
+    "question": "请计算 2021、2020、2019 三年 NET INCOME 合计。",
+    "table_hint": "Monster Beverage consolidated financial statements",
+    "answer_format": "number"
+  }
+]
