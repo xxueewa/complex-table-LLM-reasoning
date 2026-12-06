@@ -1,0 +1,43 @@
+id	doc	question	numeric_kind	answer	source_unit	verdict
+204	021	请提取“ASTM A216-16 WCB C%”对应的值。	le	≤0.3	表头 C%；原格无单位	不加
+205	021	请提取“ASTM A216-16 WCB Si%”对应的值。	le	≤0.6	表头 Si%；原格无单位	不加
+206	021	请提取“ASTM A182-16 F316 C%”对应的值。	le	≤0.08	表头 C%；原格无单位	不加
+207	021	请提取“ASTM A193-16 B7M C%”对应的值。	range	0.38-0.48	表头 C%；原格无单位	不加
+236	024	请提取“Routine tune up residential total”对应的值。	unit	51%	原格含 %	已有
+240	025	住宅客户中，Inland 地区选择“Never”的比例是多少？	bare	36	原格 36，无 %（同表其他格含 %）	不加（灰区）
+337	034	请提取“出生日期”对应的值。	date	2000-04-03	日期，无单位	不加
+357	036	商品编号是什么？	bare	8539500000	商品编号，无单位	不加
+384	039	请提取“Age utility coefficient”对应的值。	bare	-0.0014	系数，无单位	不加
+404	041	请提取“Young total contact area A”对应的值。	pm	142.877±6.584	表头 cm²；原格无单位	不加
+405	041	请提取“Young total contact area B”对应的值。	pm	131.852±10.934	表头 cm²；原格无单位	不加
+406	041	请提取“Elderly total maximum force A”对应的值。	pm	592.178±95.362	表头 N；原格无单位	不加
+407	041	请提取“Young total peak pressure A”对应的值。	pm	270.869±70.830	表头 kPa；原格无单位	不加
+446	046	请提取“Number of passengers”对应的值。	unit	14人	原格含 人	已有
+456	047	请提取“出生日期”对应的值。	bare	1992.5	出生日期原格，无单位	不加
+507	053	请提取“Total Fat”对应的值。	unit	0g	原格含 g	已有
+516	054	请提取“Fat 100g”对应的值。	unit	0 g	原格含 g	已有
+517	054	请提取“Carbohydrates 100g”对应的值。	unit	3,5 g	原格含 g（逗号小数）	已有
+529	056	包含蓝色标签的模块一共有多少个？	unit	6个	计数含 个；与 Q705 口径不一致	已有（待统一）
+551	58	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：DeepSeek-V4-Pro Base 的 # Total Params。	unit	1.6T	原格含 T	已有
+613	064	请从 64.pdf 的“Table 5”中提取：Biesievlei 的 Rainfall (mm)。	mixed	1388 (+6)	表头 mm；原格无单位	不加
+623	065	请从 65.pdf 的“盈利预测和财务指标”中提取：2024E EBIT Margin。	unit	15.5%	原格含 %	已有
+628	065	请根据表格找出 2022-2026E 中 PE 最低的年份。	bare	2023	年份，无单位	不加
+633	066	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：销售费用率 2024E 调整后。	unit	22.6%	原格含 %	已有
+634	066	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利率 2025E 调整后。	unit	12.1%	原格含 %	已有
+662	069	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASLARGE 的 VP。	unit	15.1%	原格含 %	已有
+665	069	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE inter 的 VP。	unit	0.1%	原格含 %	已有
+682	071	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA6 的 Al 范围。	range	4.0~5.5	表头 /%；原格无单位	不加
+684	071	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA14 的 Zr 范围。	range	4.0~6.0	表头 /%；原格无单位	不加
+695	072	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB4 的 Al 范围。	range	3.0~4.5	表头 /%；原格无单位	不加
+701	073	请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。	range	1.6~2.2	表头 /%；原格无单位	不加
+703	073	请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？	unit	1个	计数含 个；与 Q705 口径不一致	已有（待统一）
+705	073	请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?	bare	8	计数，无单位；与 Q529/Q703 口径不一致	不加（待统一）
+710	074	请从 74.jpg 的“A complex table invoice”中提取：Invoice 编号。	bare	123456789	发票号，无单位	不加
+735	076	请从 76.jpg 的“Simple Income Statement”中提取：Net Income Margin。	unit	15.0%	原格含 %	已有
+738	076	请用 Net Income 除以 Total Revenue 计算净利率。	unit	15.0%	计算结果，% 与印值一致	已有
+778	080	请找出 2012-2017 年 Net Earnings 最高的年份。	bare	2017	年份，无单位	不加
+835	086	请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 phone_number。	bare	343242423432	电话号码，无单位	不加
+853	088	请从 88.png 的“Games by Continent”中提取：Summer 16 的 From 日期。	date	22 November	日期，无单位	不加
+855	088	请从 88.png 的“Games by Continent”中提取：Summer 27 的 To 日期。	date	1 October	日期，无单位	不加
+888	091	请计算 Actual Fail 行 Count 的 Pass 占该行总数的百分比，保留一位小数。	unit	20.9%	计算结果，% 与印值一致	已有
+895	092	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Individual Best Average 的 Proposal to Orderbook Ratio。	unit	84%	原格含 %	已有
