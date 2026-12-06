@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+659	OK		high	extract Table1 表头9格逐格一致：r0c0空 rowspan2、Before Perturb colspan3、After Perturb colspan2，r1 为 ALL/SEQ/ALLd/ALL/VP
+660	OK		high	Table1 r6 TAPASBASE：Before ALL c1=61.1（inter 行 r10=67.5 已区分）
+661	OK		high	Table1 r7 TABLEFORMERBASE：After ALL c4=66.7
+662	OK		high	Table1 r8 TAPASLARGE：VP c5=15.1%（原表含%）
+663	OK		high	Table1 r13 TABLEFORMERLARGE inter：Before ALLd c3=75.9（74.5 属 Liu r5）
+664	OK		high	Table1 r10 TAPASBASE inter：After ALL c4=61.0，61 与 61.0 数值等价
+665	OK		high	Table1 r11 TABLEFORMERBASE inter：VP c5=0.1%
+666	OK		high	TAPASLARGE r8：Before ALL 66.8 − After ALL 60.5 = 6.3
+667	OK		high	VP 列 c5 最大 15.1%（r8 TAPASLARGE），次高 14.3%（r10）
+668	OK		high	TABLEFORMERLARGE inter r13：Before ALL 72.4 − After ALL 72.3 = 0.1
+669	OK		high	extract Table1 表头5格一致：Method/GPU/MDE/s¹/FPS²/Error³ 各 1行1列，无合并
+670	OK		high	Table1 r1 Our Method c1=GeForce GTX 680
+671	OK		high	Table1 r2 CostFilter [10] c4=5.55
+672	OK		high	Table1 r4 RealtimeBFV [8] c3=46
+673	OK		high	Table1 r6 ESAW [6] c2=194.8
+674	OK		high	Table1 r8 DCBGrid [19] c1=Quadro FX 5800
+675	OK		high	Table1 r7 RealTimeGPU [5] c4=9.82
+676	OK		high	MDE/s 列 c2：Our Method 215.7 − CostFilter 57.9 = 157.8
+677	OK		high	FPS 列 c3 最大 90（Our Method r1），次高 ESAW 79
+678	OK		high	Error 列 c4：最高 DCBGrid 10.90 − 最低 CostFilter 5.55 = 5.35
+679	OK		high	与 extract 4 行表头 29 格完全一致（合金牌号 rowspan4、化学成分 colspan23、杂质 colspan7）
+680	OK		high	extract 其他文字：右上角标准号 GB/T 3620.1—2016，答案同值
+681	OK		high	TA0 r4 杂质列 c18–c22=0.15/0.10/0.03/0.015/0.15，顺序 Fe、C、N、H、O
+682	OK		high	TA6 r18 c3（主要成分 Al）=4.0~5.5
+683	OK		high	TA11 r26 c1 名义化学成分=Ti-8Al-1Mo-1V
+684	OK		high	TA14 r30 c10（Zr）=4.0~6.0
+685	OK		high	extract 其他文字：左侧竖排表名=表1 工业纯钛、α型和近α型钛合金牌号和化学成分
+686	OK		high	TA0 杂质 Fe c18=0.15 + O c22=0.15 = 0.30，0.3 等价
+687	OK		high	TA14 r30 主要成分 Cu c9=「—」，名义成分亦无 Cu，故 No
+688	OK		high	r1c18 列组「杂质，不大于」colspan7，覆盖 c18–c24 的 Fe、C、N、H、O
+689	UNSURE	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]} | {"row_count":4,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}	mid	表1（续）4×25 表头与 extract 完全一致；题面另含表2（4×20，主要成分11列含Cr），取表口径未决
+690	OK		high	extract 其他文字：第1页页码4、第2页页码5，本 PDF 共 2 页
+691	OK		high	extract 其他文字：第1页右上角标准号 GB/T 3620.1—2016
+692	OK		high	extract 其他文字：第1页左侧竖排表名=表1（续）
+693	OK		high	extract 其他文字：第1页右侧竖排表名=表2 β型和近β型钛合金牌号及化学成分
+694	OK		high	Table2 r4 TB2 c1=Ti-5Mo-5V-8Cr-3Al
+695	OK		high	Table2 r6 TB4 c3（Al）=3.0~4.5
+696	OK		high	第1页上半为表1（续），下半为表2（TB2–TB4），故 Yes
+697	OK		high	TB2 主要成分非「—」4 项：Al 2.5~3.5、V 4.7~5.7、Cr 7.5~8.5、Mo 4.7~5.7
+698	OK		high	Table2 V 列 c5：TB4=9.0~10.5（TB2 4.7~5.7、TB3 7.5~8.5）
+699	OK		high	与 extract 4×20 表头 24 格一致（主要成分11列含Cr、杂质 c13 colspan7）
+700	OK		high	表2（续）数据行 TB5–TB17 共 13 行
+701	OK		high	TB6 r5 主要成分 Fe c7=1.6~2.2，杂质 Fe c13=「—」
+702	OK		high	杂质 Fe+C+N+H+O 求和：TB8=0.40+0.05+0.05+0.015+0.17=0.685 最高（TB7=0.645）
+703	UNSURE	1 | 2	mid	Zr 列仅 TB9=3.5~4.5、TB17=0.5~2.5；整体>1.5 计1（TB9），按区间上限>1.5 计2
+704	OK		high	Al 列 c3 TB5–TB17 共13格逐格一致（TB7/TB11/TB12/TB14 为「—」）
+705	OK		high	Mo c10>0.5 共8行：TB7/TB8/TB9/TB10/TB11/TB15/TB16/TB17（TB9 3.5~4.5 起）
+706	OK		high	第1页含表2（续）+表3，第2页表3（续），同属 GB/T 3620.1—2016，故 Yes
+707	OK		high	页数2 × 第1页可见主表2张（表2（续）、表3）= 4
+708	OK		high	TB14 r13：Nb c9=42.0~47.0 为唯一大值，其余≤0.03/「—」（Ti 为余量）
+709	OK		high	与 extract 前3行8格表头一致（Invoice cs3、Pay to cs2/Customer cs2、4列名）
+710	OK		high	r0c0「Invoice #123456789」取编号 123456789
+711	OK		high	r0c3「14 January 2025」
+712	OK		high	r1c0「Pay to: Acme Billing Co. …」中公司名 Acme Billing Co.
+713	OK		high	r1c2「Customer: John Smith …」中姓名 John Smith
+714	OK		high	r3 Paperclips：Qty c1=1000、@ c2=0.01、Cost c3=10.00
+715	OK		high	r7c3 Grand Total=「$ 118.80」，答案同值
+716	OK		high	Paperclips 10.00 + Staples (box) 100.00 = 110.00
+717	OK		high	Tax 8.80 ÷ 8% = 110.00，与 Subtotal r5c3=110.00 相符
+718	OK		high	Subtotal 110.00 + Tax 8.80 = 118.80，118.8 等价

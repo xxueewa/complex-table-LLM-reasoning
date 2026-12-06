@@ -1,0 +1,909 @@
+id	doc	kind/type	verdict	confidence	current	proposed	reason	question
+1	001	structure/json	OK	high	{"row_count":1,"col_count":3,"cells":[{"text":"公司名称","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"工具名称","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"国别","row":0,"col":2,"rowspan":1,"colspan":1}]}		表1表头r0：c0公司名称/c1工具名称/c2国别，1行×3列裁剪与答案逐格一致	恢复一下 第一行 和 前3列的表格结构
+2	001	extract/string	OK	high	全场景低代码开发平台，支持拖拽式工作流设计。		表1 r7=字节跳动/扣子，功能c3原文「全场景低代码开发平台，支持拖拽式工作流设计。」完全一致	扣子的产品功能是什么？
+3	001	thinking/number	OK	high	6		表1 c2国别=美国为r1-r6共6行（OpenAI×3、CrewAI、LangChain、微软）	属于美国的产品有多少个？
+4	001	thinking/number	OK	high	3		表1 c0公司名称=OpenAI为r1-r3共3行（AgentKit/Agent SDK/Responses API）	属于Openai的产品有多少个？
+5	002	extract/json_array	OK	high	[188661393.95,"","",46023324.74]		表1上期期末c3：应收账款r6=188661393.95、应收票据r5空、应收款项融资r7空、其他应收款r9=46023324.74，顺序一致	应收账款,应收票据,应收款项融资,其他应收款项 上期末各是多少？
+6	002	extract/number	OK	high	18945194.71		表1 r20长期股权投资×c2期末余额=18945194.71	长期股权投资本期末金额是多少
+7	002	extract/json_array	OK	mid	[95250987.68,"","","",881323.23,"","","",15401527.35,10540766.93,""]		表2非流动负债r17-r27共11行×c2：95250987.68/空/空/空/881323.23/空/空/空/15401527.35/10540766.93/空，与答案11项对应	列出所有非流动负债的本期金额
+8	002	extract/json_array	WRONG	mid	["","",17663778.06,"","",24132677.69,908086512.30,26653628.18,"","",3907669.91,105814633.66,"",135604327.01,3531360.81,25088416.69,161613200.00]	["","","",17663778.06,"","",24132677.69,908086512.30,26653628.18,"","",3907669.91,105814633.66,"",135604327.01,3531360.81,25088416.69,161613200.00]	表1非流动资产r17-r34共18行；r17债权投资、r18其他债权投资、r19长期应收款三行金额均空，答案仅2个空占位，漏1项致18项变17项	列出所有非流动资产的上期末金额
+9	002	thinking/json_array	OK	high	[2794275324.10,2918275906.82]		表1 r36资产总计：c2本期=2794275324.10、c3上期=2918275906.82	本期和上期的资产合计分别是多少？
+10	002	thinking/number	OK	high	13		表1流动资产明细r2-r14共13行（不含分类标题r1与合计r15）	流动资产有几项
+11	002	thinking/number	OK	high	18		表1非流动资产明细r17-r34共18行（不含分类标题r16与合计r35）	非流动资产有几项
+12	002	thinking/number	OK	high	13		表2流动负债明细r2-r14共13行（不含分类标题r1与合计r15）	流动负债有几项
+13	002	thinking/number	OK	high	200037797.59		168038519.79(应收账款r6c2)+31999277.80(其他应收款r9c2)，票据与融资为0，合计200037797.59	应收账款+应收票据+应收款项融资+其他应收款项 本期合计金额
+14	002	thinking/json_array	OK	high	["优先股","永续债"]		表2应付债券r18下两子行：r19「其中：优先股」、r20「永续债」	负债中的应付债券包括那几部分？
+15	002	thinking/json_array	OK	mid	[135088205.15]		1875575636.71(股东权益合计r43c2)−1740487431.56(归母合计r41c2)=135088205.15，与少数股东权益r42c2吻合	本期末去除归属母公司股东权益的股东权益有多少
+16	003	extract/number	OK	high	942209081.95		表1 r2「减：营业成本」×c2本期金额=942209081.95	本期末，营业成本是多少
+17	003	extract/json_array	OK	high	[-5323072.70,-9220946.25]		表1 r16信用减值损失：c2本期=-5323072.70、c3上期=-9220946.25	本期和上期，信用减值损失分别是多少？
+18	003	extract/json_array	OK	high	[40864603.30,41567841.56]		表1 r5管理费用：c2本期=40864603.30、c3上期=41567841.56	本期和上期，管理费用各是多少？
+19	003	thinking/json_array	UNSURE	low	["主营业务收入","其他业务收入"]	["主营业务收入","其他业务收入"]	extract中「一、营业总收入」r1为单行，其下无子项拆分（明细在注释36未收录），当前取标准口径，本表无法验证亦无法否证	营业总收入由那些项组成？
+20	003	thinking/number	UNSURE	mid	236222873.52	223689870.83 | 236222873.52	按「不计算投资收入」＝扣除投资收益：236222873.52(r24c2)−12533002.69(r11c2)=223689870.83；若不作扣减则仅抄净利润，题干限定词失效	不计算投资收入，本期净利润是多少？
+21	005	extract/json_array	OK	high	[407166999.88,407166999.88,452817690.44]		表1 c10未分配利润：r4上年年末=407166999.88、r9本年年初=407166999.88、r32本年年末=452817690.44	上年末，本年初和本年末，未分配利润各是多少？
+22	005	thinking/json_array	OK	mid	["专项储备","未分配利润","少数股东权益","股东权益合计"]		表1 r10本年增减变动非空列仅c8专项储备8089597.41、c10未分配利润45650690.56、c11少数股东权益14127740.36、c12股东权益合计67868028.33；末项为合计列，是否计入有争议	那些项，今年有增减变动？
+23	005	thinking/json_array	OK	high	["本期提取","本期使用"]		表1 c8：r29「1．本期提取」10805362.40、r30「2．本期使用」-2715764.99，二者合成r28的8089597.41	专项储备，本年度增减是由那些变动引起的？
+24	005	thinking/json_array	OK	mid	["股本","其他权益工具","资本公积","减：库存股","其他综合收益","专项储备","盈余公积","未分配利润"]		表1表头r1归属于母公司股东权益跨c1-c10，含股本/其他权益工具/资本公积/减：库存股/其他综合收益/专项储备/盈余公积/未分配利润8项	归属母公司股东权益的包含那些部分？
+25	006	structure/json	OK	high	{"row_count":1,"col_count":1,"cells":[{"text":"账龄","row":0,"col":0,"rowspan":1,"colspan":1}]}		表2（按账龄披露应收账款）表头r0c0=账龄，1×1裁剪正确	应收账款表，恢复一下 第一行 和 前1列的表格结构
+26	006	extract/json_array	OK	high	[160112139.83,180032578.58]		表2 r1 1年以内：c1期末=160112139.83、c2期初=180032578.58	应收账款表，1年以内账款，期末与期初余额是多少？
+27	006	extract/json_array	OK	high	[13470966.56,17184279.22]		表2 r6 5年以上：c1期末=13470966.56、c2期初=17184279.22	应收账款表，5年以上账款，期末与期初余额是多少？
+28	006	thinking/number	OK	high	-19920438.75		160112139.83−180032578.58=-19920438.75	应收账款表，1年以内账款，本期变动是多少？
+29	006	thinking/number	OK	high	-3713312.66		13470966.56−17184279.22=-3713312.66	应收账款表，5年以上账款，本期变动是多少？
+30	006	thinking/number	OK	mid	1882715.86		表2无「2年以内」行，取端点为2年的1-2年r2：14971288.67−13088572.81=1882715.86；若按≤2年累计口径为-18037722.89	应收账款表，2年以内账款，本期变动是多少？
+31	006	thinking/number	OK	mid	-61840.95		表2无「3年以内」行，取端点为3年的2-3年r3：5320416.74−5382257.69=-61840.95；若按≤3年累计口径为-18099563.84	应收账款表，3年以内账款，本期变动是多少？
+32	006	structure/json	OK	mid	{"row_count":2,"col_count":1,"cells":[{"text":"类别","row":0,"col":0,"rowspan":2,"colspan":1}]}		表3（坏账表期末）r0c0「类别」原rowspan=3，裁入2行×1列后rowspan=2，与答案结构一致	坏账表中，恢复前2行和第一列的表格结构
+33	006	extract/json_array	OK	mid	[12851007.45,59.03]		表3 r3：账面余额金额c1=12851007.45、坏账准备计提比例c4=59.03；若「金额」指坏账准备列则为7586126.44	坏账表中，期末余额中单项计提坏账准备的金额和计提比例是分别是多少？
+34	006	extract/number	OK	high	32239502.3		表3 r6合计×c3坏账准备金额=32239502.30	坏账表中，期末余额中坏账准备总计是多少
+35	006	extract/json_array	OK	mid	[7586126.44,24653375.86]		表3 c3：r3单项计提7586126.44、r4按组合24653375.86；r5为组合的其中子行、r6为合计，均不列入	坏账表中，期末余额中坏账准备中，各个分类的金额是多少
+36	006	extract/json_array	OK	high	[4881245.42,100.00]		表4 r3：账面余额c1=4881245.42、坏账准备c3=4881245.42、计提比例c4=100.00	坏账表中，期初余额中单项计提坏账准备的金额和计提比例是分别是多少？
+37	006	extract/number	OK	high	30650191.7		表4 r6合计×c3坏账准备=30650191.70	坏账表中，期初余额中坏账准备总计是多少
+38	006	extract/json_array	OK	mid	[4881245.42,25768946.28]		表4 c3：r3单项4881245.42、r4按组合25768946.28，与答案两项一致	坏账表中，期初余额中坏账准备，各个分类的金额是多少
+39	006	thinking/number	OK	mid	7969762.03		12851007.45(表3r3c1)−4881245.42(表4r3c1)=7969762.03；若金额取坏账准备列则2704881.02	坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？
+40	006	thinking/number	OK	mid	7969762.03		与Q39题干完全重复，同一算式12851007.45−4881245.42=7969762.03	坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？
+41	006	thinking/number	OK	mid	-27003325.59		187427014.64(表3r4c1)−214430340.23(表4r4c1)=-27003325.59；若取坏账准备列则-1115570.42	坏账表中，按组合计提坏账准备的应收账款的金额期末余额与期初余额的插值是多少？
+42	006	thinking/json_array	OK	high	["单项计提坏账准备的应收账款","按组合计提坏账准备的应收账款"]		表3/表4类别列主行r3单项计提坏账准备的应收账款、r4按组合计提；r5为其中子项、r6合计	坏账表中，坏账的分类有哪些？
+43	006	structure/json	OK	high	{"row_count":2,"col_count":1,"cells":[{"text":"单位名称","row":0,"col":0,"rowspan":2,"colspan":1}]}		表5 r0c0「单位名称」rowspan=2正好覆盖2行×1列，与答案一致	单项计提坏账准备表，恢复前两行和第一列
+44	006	extract/json_array	OK	high	["新疆蓝海新能源有限公司","新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]		表5 c0 r2-r5：蓝海新能源/海联三邦/御足堂/金海快捷宾馆，行序一致（不含r6合计）	单项计提坏账准备表，所有应收账款的公司有哪些？
+45	006	extract/number	OK	high	1987509.8		表5 r3新疆海联三邦×c2坏账准备=1987509.80	单项计提坏账准备表，新疆海联三邦投资有限公司的坏账准备是多少?
+46	006	extract/number	OK	high	7586126.44		表5 r6合计×c2坏账准备=7586126.44	单项计提坏账准备表，坏账准备总计是多少?
+47	006	thinking/string	OK	high	新疆蓝海新能源有限公司		表5 c2最大值5264881.02(r2新疆蓝海新能源)，大于1987509.80/295640.38/38095.24	单项计提坏账准备表，坏账准备最高的是哪家公司?
+48	006	thinking/number	OK	high	57.94		(5264881.02+1987509.80)/(10529762.03+1987509.80)=7252390.82/12517271.83=57.939%	单项计提坏账准备表，新疆蓝海新能源有限公司和新疆海联三邦投资有限公司合计后，计提比例是多少？
+49	006	thinking/number	OK	high	2321245.42		表5 c4「预计无法收回」行r3+r4+r5=1987509.80+38095.24+295640.38=2321245.42	单项计提坏账准备表，预计无法回收的账款总计多少？
+50	006	thinking/json_array	OK	high	["新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]		表5 c4=预计无法收回的r3海联三邦、r4御足堂、r5金海快捷宾馆；r2为逾期涉诉不计	单项计提坏账准备表，预计无法回收的公司包括？
+51	007	structure/json	OK	high	{"row_count":1,"col_count":1,"cells":[{"text":"项目","row":0,"col":0,"rowspan":1,"colspan":1}]}		表3（固定资产情况）表头r0c0=项目，1行×1列裁剪正确	恢复固定资产情况表的第一行，第一列表结构。
+52	007	thinking/number	OK	high	79954740.25		908086512.30(期初合计r28c6)−828131772.05(期末合计r27c6)=79954740.25	固定资产期初账面价值合计比期末账面价值合计多多少？
+53	007	thinking/number	OK	high	386382973.78		161545571.17(r27c1房屋)+224837402.61(r27c3机器)=386382973.78	固定资产中房屋及建筑物和机器设备的期末账面价值合计是多少？
+54	007	thinking/string	OK	high	管网设备		r27期末账面价值最大为管网设备429265075.91，高于机器224837402.61、房屋161545571.17	固定资产期末账面价值最高的资产类别是什么？
+55	007	thinking/number	OK	high	120704863.24		二、累计折旧「本期计提」r14c6合计=120704863.24	固定资产累计折旧本期计提合计是多少？
+56	007	thinking/number	OK	high	5		表头r0c1-c5共5类：房屋及建筑物/管网设备/机器设备/运输工具/办公电子及其他设备，不含合计列	固定资产情况表中有几个资产类别？不含“合计”
+57	007	extract/json_array	OK	high	[311640136.81,1502429632.12,802815549.18,33551089.51,24711347.91]		一、账面原值4.期末余额r10c1-c5五值与答案顺序一致（311640136.81…24711347.91）	固定资产情况表中账面原值期末余额按资产类别列出。
+58	007	extract/json_array	OK	mid	["","",81371.67,1876349.13,1767848.19]		购置r4c1-c5：房屋空、管网空、机器81371.67、运输1876349.13、办公1767848.19；空值以""占位，五项与合计3725568.99勾稽	固定资产情况表本期购置的各分类资产金额是多少？
+59	007	extract/json_array	OK	mid	["","",1876349.13]		购置r4：房屋c1空、管网（题面「官网设备」）c2空、运输c4=1876349.13，三项顺序一致	固定资产情况表本期购置的房屋及建筑，官网设备，运输工具分别是多少？
+60	008	extract/json_array	OK	high	["新疆东方环宇投资（集团）有限公司","昌吉环宅世纪城房地产开发有限公司","昌吉市德声房地产经纪有限公司"]		Table2 关联租赁 r2c0=新疆东方环宇投资（集团）有限公司、r3c0=昌吉环宅世纪城房地产开发有限公司、r4c0=昌吉市德声房地产经纪有限公司，逐字一致，不含合计行	关联租赁情况表中出租方有哪些？
+61	008	extract/json_array	OK	low	["房屋","房屋","房屋"]		Table2 c1 三行（r2/r3/r4）均为房屋，逐行枚举与答案一致；若参考答案按去重口径则为单元素房屋，存在口径分歧	关联租赁情况表中租赁资产种类是什么？
+62	008	extract/number	OK	high	92197.53		Table2 合计行 r5c6（承担的租赁负债利息支出-本期发生额）=92197.53，与答案一致	关联租赁情况表合计行中，承担的租赁负债利息支出本期发生额是多少？
+63	008	extract/json_array	OK	high	[5130725.03,6087088.05]		Table3 r1c1=5130725.03（本期）、r1c2=6087088.05（上期），顺序与答案一致	关键管理人员薪酬本期发生额和上期发生额分别是多少？
+64	008	thinking/number	OK	high	956363.02		Table3 上期6087088.05−本期5130725.03=956363.02，与答案一致	关键管理人员薪酬本期比上期减少多少？
+65	008	thinking/number	OK	high	3		Table2 数据行 r2–r4 共3家出租方，合计行不计，答案3正确	关联租赁情况表中有多少个出租方？
+66	008	thinking/string	OK	high	昌吉市德声房地产经纪有限公司		Table2 支付租金-本期 c4：864930.64（德声）大于312997.35大于190991.00，最大者为昌吉市德声房地产经纪有限公司	本期支付租金最高的出租方是哪一个？
+67	008	extract/number	OK	high	140330.21		Table4 r3c2 期末余额-账面余额=140330.21，与答案一致	应收账款中昌吉高新明德燃气有限责任公司的期末账面余额是多少？
+68	008	extract/number	OK	high	28066.04		Table4 r3c3 期末余额-坏账准备=28066.04，与答案一致	应收账款中昌吉高新明德燃气有限责任公司的期末坏账准备是多少？
+69	008	thinking/number	OK	high	2		Table4 c0 非空项目名仅 r2应收账款、r5其他应收款，共2类，答案2正确	本公司应收关联方款项表中出现了几类项目名称？
+70	008	thinking/number	OK	high	105000		Table4 其他应收款 r6c2=100000.00 加 r7c2=5000.00 等于105000，答案正确	其他应收款中两家关联方的期末账面余额合计是多少？
+71	010	thinking/string	OK	mid	晚间休息		Table1 末行 r9（22:00）整行合并为晚间休息，为日程表最后一项，答案一致	此营最后一个活动是什么？
+72	010	extract/string	OK	high	机会发现		Table1 主题徽标行 r1c1=机会发现（Day 1），答案一致	Day 1 的主题是什么？
+73	010	extract/string	OK	high	产品开发推进；完成可运行版本；成果：产品原型v2.0		Table1 r2c4（Day4 上午）原样为产品开发推进；完成可运行版本；成果：产品原型v2.0，与答案逐字一致	Day 4 上午 9:30-12:00 的任务是什么？
+74	010	thinking/number	OK	mid	30		表内21:30条带无结束时刻，按下一时间标签22:00推断为21:30到22:00共30分钟，答案合理	复盘的持续时间是多少分钟？
+75	010	extract/json_array	OK	mid	["发布成果与成长","家长结营交接"]		Day6 r4c6、r5c6 两张卡片标题即答案；若按整格文字则含说明与标签，属粒度口径分歧	Day 6 下午 14:00-17:30 包含哪些事项？
+76	010	extract/string	OK	high	产品原型v1.0		Table1 r7c3（Day3 19:00|21:00）末段产出为产品原型v1.0，答案一致	Day 3 晚上 19:00-21:00 的产出是什么？
+77	010	extract/string	OK	high	Day 6		项目路演仅见于 r2c6（Day 6 上午卡片），答案Day 6正确	哪一天有“项目路演”？
+78	010	thinking/number	OK	high	120		r3 时间标签12:00|14:00，自由调整+午餐共2小时=120分钟，答案正确	“自由调整 + 午餐”持续多少分钟
+79	010	thinking/number	OK	mid	0.5		21:30至22:00为0.5小时（表内无结束时刻，按下一时段推断），答案正确	“阶段复盘 + 明确次日目标”持续多少小时？
+80	010	thinking/string	OK	high	晚间休息		Table1 r9 22:00 整行合并为晚间休息，答案一致	每天晚上 22:00 后安排的事项是什么？
+81	010	thinking/number	OK	high	4		Day2 有效卡片 r2（上午）、r4、r5（下午两卡）、r7（晚上）共4张；r3/r6/r8/r9 为午餐/晚餐/复盘/休息整行条带	Day 2 有几个正式学习/项目任务卡片？不含午餐、晚餐、复盘、休息。
+82	010	thinking/json_array	OK	high	["Day 2","Day 4","Day 5"]		r7（19:00|21:00）行含评审记录者：c2=Day2、c4=Day4、c5=Day5，顺序一致	哪些天包含“评审记录”？
+83	010	thinking/json_array	OK	high	["Day 1","Day 3","Day 4","Day 5","Day 6"]		绿色成果标签见于 Day1（成果启动、AI商业认知）、Day3、Day4、Day5、Day6，Day2无，答案5天正确	哪些天包含绿色“成果”标签？
+84	010	thinking/number	OK	high	6		列头为 Day 1–Day 6，共6天，答案正确	这张营期日程表一共包含几天？
+85	010	extract/string	OK	high	迭代与表达		Table1 r1c5=迭代与表达（Day 5 主题），答案一致	Day 5 的主题是什么？
+86	010	extract/string	OK	high	路演与成果		Table1 r1c6=路演与成果（Day 6 主题），答案一致	Day 6 的主题是什么？
+87	010	extract/string	OK	high	AI应用商业探索；PBI+实地走访获取真实用户反馈；BP模块：Problem		Table1 r2c2 原样：AI应用商业探索；PBI+实地走访获取真实用户反馈；BP模块：Problem，逐字一致	Day 2 上午 9:30-12:00 的任务是什么？
+88	010	extract/string	OK	mid	BP模块：Business		Table1 r2c5 末段蓝标签为 BP模块：Business，答案含标签前缀，语义一致	Day 5 上午 9:30-12:00 的 BP 模块是什么？
+89	010	extract/json_array	OK	mid	["用户验证实验","基于数据分析"]		Day4 上下两卡 r4c4=用户验证实验、r5c4=基于数据分析，答案取卡片标题；若按整格则含说明与成果标签	Day 4 下午 14:00-17:30 包含哪两个任务？
+90	010	extract/json_array	OK	mid	["发布成果与成长","家长结营交接"]		Day6 r4c6、r5c6 两卡标题，与Q75同；整格全文口径见Q75	Day 6 下午 14:00-17:30 包含哪两个事项？
+91	010	thinking/number	OK	high	120		r3 12:00至14:00共2小时=120分钟，答案正确	从 12:00 到 14:00 的“自由调整 + 午餐”持续多少分钟？
+92	010	thinking/number	OK	high	90		r6 17:30至19:00共1.5小时=90分钟，答案正确	从 17:30 到 19:00 的“自由调整 + 阶段整理 + 晚餐”持续多少分钟？
+93	010	thinking/json_array	OK	high	["Day 2","Day 4","Day 5"]		19:00|21:00 行仅 Day2（导师评审）、Day4（产品评审）、Day5（路演演练）含评审记录，答案一致	19:00-21:00 时段中，哪些天有“评审记录”产出？
+94	010	thinking/json_array	OK	mid	["Day 1","Day 3","Day 4","Day 5","Day 6"]		14:00|17:30 绿标签：Day1成果启动、Day3产品逻辑图、Day4测试数据与原型v3.0、Day5原型v4.0、Day6结营证书，共5天	14:00-17:30 时段中，哪些天的卡片带有绿色“成果”标签？
+95	010	extract/string	OK	high	开发方案+技术路径		Table1 r5c3（Day3 下午下卡）末段紫标签为开发方案+技术路径，答案一致	Day 3 下午的开发实战卡片产出标签是什么？
+96	010	extract/string	OK	high	成果：产品原型v2.0		Table1 r2c4 末段绿标签为成果：产品原型v2.0，答案一致	Day 4 上午 9:30-12:00 的成果标签是什么？
+97	010	thinking/number	OK	high	4		同Q81：Day2 上午1张加下午2张加晚上1张共4张任务卡，答案正确	Day 2 一天内包含几个正式任务卡片？不含午餐、晚餐、复盘和休息。
+98	010	thinking/json_array	OK	high	["Day 2","Day 3","Day 5"]		r2（9:30|12:00）行 BP标签：c2=Day2 Problem、c3=Day3 Product、c5=Day5 Business，顺序一致	哪些 Day 的上午 9:30-12:00 时段卡片带有 BP 模块标签？
+99	011	extract/string	OK	mid	Course Outline		extract其他文字：表格上方居中页面主标题 Course Outline（与hint对应），答案一致；表内跨列总标题为课程基本信息	该文件中主表或主区域的标题是什么？
+100	011	extract/string	OK	high	中英文双语		全表字段名与值均为中文（English）双语对照，答案中英文双语语义一致	该表主要使用哪种语言或语言组合？
+101	011	thinking/number	OK	high	6		extract说明主表可见6列：字段名列加载 trial、学时48、学分3，答案6正确	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+102	011	extract/string	OK	high	课程代码（Course Code）		Table1 r1c0=课程代码（Course Code），为最左字段名，答案一致	该表最左侧的表头或字段名是什么？
+103	011	extract/string	OK	high	学分（Credits）		第1行最右字段名为 r1c4=学分（Credits）（r1c5 是其值3），答案一致	该表最右侧的表头或字段名是什么？
+104	011	extract/string	OK	high	trial		Table1 r1c1= trial，即课程代码的值，一致	请提取“课程代码/Course Code”对应的值。
+105	011	extract/number	OK	high	3		学分（Credits）对应值 r1c5=3，答案一致	请提取“学分/Credits”对应的值。
+106	011	extract/string	OK	high	生物信息学算法原理/Algorithms in computational biology		r2c1=中文：生物信息学算法原理，r3c1=英文：Algorithms in computational biology，答案中英并列与extract一致	请提取“课程名称/Course Name”对应的值。
+107	011	extract/string	OK	high	培养计划课程		r4c1（课程性质即 Course Type）=培养计划课程，答案一致	请提取“课程类型/Course Type”对应的值。
+108	011	thinking/json_array	OK	high	["双语/全英文（Chinese or English）","生命科学技术学院（School of Life Sciences and Biotechnology）","概率统计（Probability and Statistics）","韦朝春"]		Table1 r6c1/r7c1/r8c1/r9c1 依次为授课语言、开课院系、先修课程、授课教师四值，中英全称与答案逐字一致	请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。
+109	012	extract/string	OK	mid	(B) Co- Scholastic Achievement		extract其他文字：Table1 上方小节标题为 (B) Co- Scholastic Achievement :，答案仅省略末尾冒号，语义一致	该文件中主表或主区域的标题是什么？
+110	012	extract/string	OK	high	英文		全表英文（NCC/NSS/SGFI/TGT/B.Sc/B.A 等缩写），无中文，答案英文正确	该表主要使用哪种语言或语言组合？
+111	012	thinking/number	OK	mid	3		hint所指 Table1 为3列：序号、项目、证书要求，答案3正确；TGT 表11列非主表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+112	012	extract/string	OK	low	序号		Table1 无表头行，最左列仅序号1–9，答案序号系按列语义补名；若指 Table2/3/4 则为 Course of Study	请给出该表可见主表的最左侧的表头或字段名是什么？
+113	012	extract/string	OK	low	证书要求		Table1 最右列9行值均为 Attach copy of certificate，答案证书要求系语义补名；若指 TGT 表则为 Remarks	请给出该表可见主表的最右侧的表头或字段名是什么？
+114	012	extract/string	OK	high	Representing National/SGFI in Sports and Games		Table1 r0c1（序号1）=Representing National/SGFI in Sports and Games，答案一致	请提取“第一个体育项目”对应的值。
+115	012	extract/string	OK	high	Attach copy of certificate		Table1 c2 九行值均为 Attach copy of certificate，答案一致	请提取“证书要求”对应的值。
+116	012	extract/string	OK	high	NCC 'C' / 'B' / 'A' Certificate		Table1 r3c1（序号4）=NCC 'C' / 'B' / 'A' Certificate，答案逐字一致	请提取“NCC 项目”对应的值。
+117	012	extract/string	OK	mid	Art/Music/Literature		Table1 r6c1、r7c1 提及的文化活动为 Art/Music/Literature，答案一致	请提取“包含的文化活动”对应的值。
+118	012	thinking/json_array	OK	mid	["3","Chemistry、Biology、Zoology","History、Geography","Yes"]		Table2 三学年 Ist/Ilnd/IIrd Year 即3阶段；Table3 科目 Chemistry、Biology、Zoology；Table4 History、Geography；两级表头 Yes	请按表中顺序列出以下字段的答案：数学表的阶段数、科学表包含科目、社会科学表包含科目、是否多级表头。
+119	013	extract/string	OK	high	Air conditioner specification		013extract 其他文字：表内无英文总标题，hint 即文档级标题 Air conditioner specification	该文件中主表或主区域的标题是什么？
+120	013	extract/string	OK	mid	阿拉伯语+英语		表上方阿拉伯语标题 + 表内全英文，属语言组合；若按正文口径为英语，当前更贴合题干	该表主要使用哪种语言或语言组合？
+121	013	extract/number	OK	mid	5		规格区本体最细一层 5 列（8 列仅为兼容表头信息行的建模网格），与人工读图一致	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+122	013	extract/string	OK	high	Item No		Table1 r0c0 表头信息行最左字段 Item No	该表最左侧的表头或字段名是什么？
+123	013	extract/string	OK	high	Each		Table1 r0c7 表头信息行最右字段 Each（Qty 列单位）	该表最右侧的表头或字段名是什么？
+124	013	extract/string	OK	high	Air condition 2 ton		Table1 r0c3 Item Name 对应值 Air condition 2 ton（colspan=2）	请提取“设备名称”对应的值。
+125	013	extract/string	OK	high	Each		Table1 r0c5 Qty 值空，单位取 r0c7 Each	请提取“数量单位”对应的值。
+126	013	thinking/string	OK	high	No		Table1 r6 Outdoor unit 制冷 (18)C°-(55)C°，17C° 低于下限 18C°，故 No	室外机在17度可以制冷么？
+127	013	extract/string	OK	high	Rotary		Table1 r7c0 Compressor type → r7c2 Rotary（colspan=3）	请提取“压缩机类型”对应的值。
+128	013	thinking/json_array	OK	mid	["AC≥ (220)V/(50)Hz","Available","N/A","Compressor (5) Year.  Other parts: ≥ (2) Year"]		r17c2 AC≥ (220)V/(50)Hz；r11c2 Available；无室内机颜色字段取 N/A；保修 r23c2+r23c3	请按表中顺序列出以下字段的答案：电源、过滤网、室内机颜色、保修。
+129	014	extract/string	OK	high	Lot No.1 sewing and ironing machines		hint 即文档标题 Lot No.1；页内抬头为阿拉伯语 خامس: المواصفات الفنية	该文件中主表或主区域的标题是什么？
+130	014	extract/string	OK	mid	阿拉伯语+英语		014extract 语言行：阿拉伯语标题 + 英语正文，与当前组合一致	该表主要使用哪种语言或语言组合？
+131	014	extract/number	OK	high	2		Table1 col_count=2（字段名|取值）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+132	014	extract/string	OK	high	Stitch type		Table1 r1c0 正文首个字段 Stitch type	该表最左侧的表头或字段名是什么？
+133	014	extract/string	OK	mid	Lock stitch		extract 指定 Q133=Table1 r1c1 Lock stitch；右列无独立表头，备选 Warranty	该表最右侧的表头或字段名是什么？
+134	014	extract/number	OK	high	200		Table1 r0c0「1.1 Straight sewing machine Qty 200 Each」	请提取“直缝纫机数量”对应的值。
+135	014	extract/number	OK	high	150		Table2 r0c0「1.2 Straight and Zig-Zag sewing machine Qty 150 Each」	请提取“之字形缝纫机数量”对应的值。
+136	014	extract/number	OK	high	50		Table3 r0c0「1.3 Hair steamer Qty 50 Each」	请提取“蒸汽烫发机数量”对应的值。
+137	014	extract/number	OK	high	100		Table4 r0c0「1.4 Manual steam press iron machine Qty 100 Each」	请提取“手动蒸汽压力熨烫机数量”对应的值。
+138	014	thinking/json_array	UNSURE	mid	["Drop feed","≥ 5 mm","2 year","≥ 1800 spm"]	["Drop feed","≥ 5 mm","2 year","≥ 2500 spm"] | ["Drop feed","≥ 5 mm","2 year","≥ 1800 spm"]	Table2 r2 Straight stitch ≥2500 spm 为该机最高速，r3 才是 Zig-Zag ≥1800；「最大速度」口径分歧，extract 对照取 2500	请按表中顺序列出以下字段的答案：直缝纫机送料机构、直缝纫机针距、直缝纫机保修、之字形缝纫机最大速度。
+139	015	extract/string	OK	high	Circular Coil and Electric Fan		hint 即标题 Circular Coil and Electric Fan；页内仅三个 Item 子表	该文件中主表或主区域的标题是什么？
+140	015	extract/string	OK	high	英语		015extract 语言行：英语	该表主要使用哪种语言或语言组合？
+141	015	extract/number	OK	high	2		Table1（Circular Coil）col_count=2	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+142	015	extract/string	OK	high	No. Of Turns		Table1 r2c0 正文首个字段 No. Of Turns	该表可见主表最左侧的表头或字段名是什么？
+143	015	extract/string	OK	mid	Component & Specification		Table1 r1c0 Component & Specification 跨两列，即最右列唯一表头；取值列无独立列名	该表可见主表最右侧的表头或字段名是什么？
+144	015	extract/string	OK	high	Circular Coil		Table1 r0c0 Item Name = Circular Coil	请提取“第一个物品名称”对应的值。
+145	015	extract/string	OK	high	Conical Conductor		Table2 r0c0 Item No 1.2 Item Name = Conical Conductor	请提取“第二个物品名称”对应的值。
+146	015	thinking/number	OK	high	12		Table1 r8c1「Up to 12 volts」→ 12	Circular Coil 最高承受的最高电压是多少？
+147	015	thinking/string	OK	high	No		Table1 r3 Turns Material. = Copper.；Aluminum 仅在 Table2 r3c2（Conical Conductor）	Circular Coil 含有铝，这个表述对么？
+148	015	thinking/json_array	OK	mid	["N/A","37","Yes","Yes"]		无颜色字段取 N/A；页脚 Page 37 of 81→37；Table1/Table3 r1c0 均为 Component & Specification	请按表中顺序列出以下字段的答案：电风扇颜色、表格所在页码、圆形线圈表包含规格区、电风扇表包含 Specifications 区。
+149	016	extract/string	OK	high	Photoelectric and Leads Set		hint 即文档标题；页内为 Item 1.21/1.22 两子表	该文件中主表或主区域的标题是什么？
+150	016	extract/string	OK	high	英语		016extract 语言行：英语	该表主要使用哪种语言或语言组合？
+151	016	extract/number	OK	high	2		Table2/Table3 正文两列；Table1 为上页续表（最细 3 列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+152	016	extract/string	UNSURE	mid	Component & Specification	Component & Specification | Socket	主表 Table2 r1c0 跨列为 Component & Specification，但 extract 对照标注 Q152=Socket（续表 r0c0），原备注依据与 extract 不符	该表最左侧的表头或字段名是什么？
+153	016	extract/string	OK	mid	Component & Specification		Table2 r1c0 Component & Specification 跨两列覆盖最右列；取值列本身无表头文字	该表最右侧的表头或字段名是什么？
+154	016	extract/string	OK	high	Photoelectric effect apparatus with solar cell		Table2 r0c0 Item No 1.21 = Photoelectric effect apparatus with solar cell	请提取“可见物品之一”对应的值。
+155	016	extract/string	OK	high	Leads Set (Banana)		Table3 r0c0 Item No 1.22 = Leads Set (Banana)	请提取“可见物品之二”对应的值。
+156	016	extract/string	OK	mid	["Banana plugs.","Flexible leads.","Double (PVC) covered."]		Table3 Leads Set 字段下 r2c1/r3c1/r4c1 三项；另一口径 r6「set of (9) pieces consist of」为长度项	请提取“Leads Set 组成”对应的值。
+157	016	extract/string	OK	high	Copper.		Table3 r5 Material → Copper.	请提取“Leads Set 材质”对应的值。
+158	016	thinking/json_array	UNSURE	mid	["pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	pieces | set of (9) pieces	表内无 Qty 行，唯一数量文字为 r6「set of (9) pieces consist of」；仅取单位 pieces，extract 对照取整串	请按表中顺序列出以下字段的答案：Leads Set 数量单位、第一页脚注格式、Photoelectric 是否带红字标题、Leads Set 是否含图片/示意表。
+159	017	extract/string	OK	high	Overall Rankings by District		017extract 页顶深蓝大标题 Overall Rankings by District	该文件中主表或主区域的标题是什么？
+160	017	extract/string	OK	high	英语		017extract 语言行：英语	该表主要使用哪种语言或语言组合？
+161	017	extract/number	OK	high	5		Table1/Table2 col_count=5	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+162	017	extract/string	OK	high	Ranking		Table1 r1c0 Ranking	该表最左侧的表头或字段名是什么？
+163	017	extract/string	OK	high	CC?		Table1 r1c4 CC?	该表最右侧的表头或字段名是什么？
+164	017	extract/string	OK	high	Cal State Fullerton		Table1 r2c2（Ranking 1.，Pts 313）	请提取“District 1 第一名学校”对应的值。
+165	017	extract/string	OK	high	University of Nevada Las Vegas		Table1 r3c2（Ranking 2.，Pts 222）	请提取“District 1 第二名学校”对应的值。
+166	017	extract/string	OK	high	CSU Chico		Table1 r4c2（Ranking 3.，Pts 167）	请提取“District 1 第三名学校”对应的值。
+167	017	extract/string	OK	high	Weber State University		Table2 r2c2（Ranking 1.，Pts 250）	请提取“District 2 第一名学校”对应的值。
+168	017	thinking/json_array	OK	mid	["Idaho State University","313","250","Page 13"]		Table2 r3c2 Idaho State University；Table1 r2c1=313；Table2 r2c1=250；页脚右 Page 13	请按表中顺序列出以下字段的答案：District 2 第二名学校、District 1 第一名分数、District 2 第一名分数、页脚。
+169	018	extract/string	OK	mid	ART. 03.- DATOS DE CONSUMO ESTIMADOS		018 其他文字条款标题 ART. 03.- DATOS DE CONSUMO ESTIMADOS，与 hint 同指一题	该文件中主表或主区域的标题是什么？
+170	018	extract/string	OK	high	Spanish		Table4 表头 Partida/Servicio/Consumo 为西班牙语	该表主要使用哪种语言或语言组合？
+171	018	extract/number	OK	high	3		Table4 col_count=3（Partida/Servicio/Consumo）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+172	018	extract/string	OK	high	Partida		Table4 r0c0 Partida	该表最左侧的表头或字段名是什么？
+173	018	extract/string	OK	high	Consumo		Table4 r0c2 Consumo	该表最右侧的表头或字段名是什么？
+174	018	extract/number	OK	high	10200		Table4 r2c2 = 10200（334.06 Teatro Principal，原图 10.200）	请提取“Teatro principal 消耗”对应的值。
+175	018	extract/number	OK	high	16000		Table4 r12c2 = 16000（920.03 Casa Consistorial）	请提取“Casa Consistorial 消耗”对应的值。
+176	018	extract/number	OK	high	10000		Table4 r13c2 = 10000（920.03 Nuevas oficinas）	请提取“Nuevas oficinas 消耗”对应的值。
+177	018	extract/number	OK	high	2		920.03 Servicios generales 组含 Casa Consistorial、Nuevas oficinas 共 2 项	请提取“Servicios generales 合计项数量”对应的值。
+178	018	thinking/json_array	OK	mid	["Teatro Principal","Servicios generales",5,"PCT gasóleo C"]		黄色行 334.06 Teatro Principal；蓝色块 920.03 Servicios generales；页脚 Página 5 de 14；页脚左 PCT gasóleo C	请按表中顺序列出以下字段的答案：标黄服务、标蓝分组、表格页码、文件主题。
+179	019	extract/string	UNSURE	mid	2.1. Santechnikos įtaisai	2.1. Santechnikos įtaisai | Santykinis ir maksimalusis vandens srautas	extract 仅有章节标题「2.1. Santechnikos įtaisai」；hint「Santykinis ir maksimalusis vandens srautas」疑为图内表题但 extract 未收录，两种口径无法取舍	该文件中主表或主区域的标题是什么？
+180	019	extract/string	OK	high	Lithuanian		extract「其他文字」标注语言为立陶宛语；表头 Nr./Gaminių pogrupis/Vandens srautas 佐证	该表主要使用哪种语言或语言组合？
+181	019	extract/number	OK	high	3		Table1 col_count=3（Nr./Gaminių pogrupis/Vandens srautas 三列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+182	019	extract/string	OK	high	Nr.		Table1 r0c0 表头原文「Nr.」	该表最左侧的表头或字段名是什么？
+183	019	extract/string	OK	high	Vandens srautas [l/min.]		Table1 r0c2 表头原文「Vandens srautas [l/min.]」	该表最右侧的表头或字段名是什么？
+184	019	extract/string	OK	high	Virtuvės čiaupai		Table1 r1c1=「Virtuvės čiaupai」	请提取“1.1 表第一个 gaminių pogrupis”对应的值。
+185	019	extract/number	OK	high	8		Table1 r1c2=「8,0」（逗号作小数点），数值 8	请提取“1.1 表第一个水流值”对应的值。
+186	019	extract/string	OK	high	Virtuvės kriauklės čiaupai		Table2 r1c1=「Virtuvės kriauklės čiaupai」	请提取“1.2 表第一个 gaminių pogrupis”对应的值。
+187	019	extract/number	OK	high	2		Table2 r1c2=「2,0」，数值 2	请提取“1.2 表第一个水流值”对应的值。
+188	019	thinking/json_array	OK	high	["Virtuvės kriauklės čiaupai",6,"l/min.",3]		Table3 r1c1=「Virtuvės kriauklės čiaupai」、r1c3=「6,0」；单位取表头 l/min.；全文 3 张表	请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。
+189	020	extract/string	OK	high	Program 1.1: Food regulatory activity and services to the Minister and Parliament		Table1 r2c0 加粗表题「Program 1.1: Food regulatory activity and services to the Minister and Parliament」	该文件中主表或主区域的标题是什么？
+190	020	extract/string	OK	high	English		extract「其他文字」：语言英文（English）	该表主要使用哪种语言或语言组合？
+191	020	extract/number	OK	high	6		Table1 col_count=6（1 项目列+5 个年度列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+192	020	extract/string	OK	mid	Program 1.1: Food regulatory activity and services to the Minister and Parliament		Table1 r0c0/r1c0 皆空，最左列首个非空标签为 r2c0 表题；与 022 Q212 同口径，取左列首个标签	该表最左侧的表头或字段名是什么？
+193	020	extract/string	OK	high	2015-16 Forward year 3		Table1 r0c5=「2015-16 Forward year 3」	该表最右侧的表头或字段名是什么？
+194	020	extract/number	OK	high	22429		Table1 r7c1=22429（Total for Program 1.1 × 2011-12 列）	请提取“2011-12 Total for Program 1.1”对应的值。
+195	020	extract/number	OK	high	21572		Table1 r8c2=21572（Total expenses for Outcome 1 × 2012-13 列）	请提取“2012-13 Total expenses for Outcome 1”对应的值。
+196	020	extract/number	OK	mid	0		Table1 r6c3=「-」表示 nil，数字题记 0，属空值/零表示差异，不判 WRONG	请提取“2013-14 Operating deficit (surplus)”对应的值。
+197	020	extract/number	OK	low	2169		extract 无「Expenses from own-source income」行；唯一自源收入行 Revenues from independent sources r5c5=2169，与答案一致	请提取“2015-16 Expenses from own-source income”对应的值。
+198	020	thinking/json_array	OK	high	[129,129,"$'000",5]		Table2 r1c1=129、r1c2=129；Table1 r1c1-c5 单位 $'000；年度列共 5	请按表中顺序列出以下字段的答案：2011-12 Average staffing level、2012-13 Average staffing level、列单位、年度列数。
+199	021	extract/string	OK	high	Material composition limits		extract「表标题（hint 对应）：Material composition limits」，图内无独立标题行	该文件中主表或主区域的标题是什么？
+200	021	extract/string	OK	high	English		extract「其他文字」语言：英文（含 ASTM 牌号与 ≤/≥ 符号）	该表主要使用哪种语言或语言组合？
+201	021	extract/number	OK	high	3		Table1 col_count=3（Material / C% / Si%）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+202	021	extract/string	OK	high	Material		Table1 r0c0=「Material」	该表最左侧的表头或字段名是什么？
+203	021	extract/string	OK	high	Si%		Table1 r0c2=「Si%」	该表最右侧的表头或字段名是什么？
+204	021	extract/string	OK	high	≤0.3		Table1 r1c1=「≤0.3」（ASTM A216-16 WCB 行 × C% 列）	请提取“ASTM A216-16 WCB C%”对应的值。
+205	021	extract/string	OK	high	≤0.6		Table1 r1c2=「≤0.6」（同行 × Si% 列）	请提取“ASTM A216-16 WCB Si%”对应的值。
+206	021	extract/string	OK	high	≤0.08		Table1 r6c1=「≤0.08」（ASTM A182-16 F316 行 × C%）	请提取“ASTM A182-16 F316 C%”对应的值。
+207	021	extract/string	OK	high	0.38-0.48		Table1 r9c1=「0.38-0.48」（ASTM A193-16 B7M 行 × C%）	请提取“ASTM A193-16 B7M C%”对应的值。
+208	021	thinking/json_array	OK	high	[0.22,0.45,8,16]		B7M（题写 BTM）r10c2=0.220；2HM r12c1=0.450；红色限值单元 4 行×2 列=8；绿色实测单元 8 行×2 列=16	请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。
+209	022	extract/string	OK	mid	Statement of financial position		图内无独立标题文字，hint 即表名 Statement of financial position，extract 认可该表名	该文件中第一个表的标题是什么？
+210	022	extract/string	OK	high	English		extract「其他文字」语言：英文（English），ASSETS/LIABILITIES/EQUITY 全英文	该表主要使用哪种语言或语言组合？
+211	022	extract/number	OK	high	6		Table1 col_count=6（1 项目列+5 个年度列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+212	022	extract/string	OK	mid	ASSETS		Table1 r0c0/r1c0 为空，最左列首个非空标签为 r2c0=「ASSETS」；与 020 Q192 同口径	该表最左侧的表头或字段名是什么？
+213	022	extract/string	OK	high	Forward estimate 2015-16		Table1 r0c5=「Forward estimate 2015-16」	该表最右侧的表头或字段名是什么？
+214	022	extract/number	OK	high	12884		Table1 r13c1=12884（Total assets × 2011-12 列）	请提取“2011-12 Total assets”对应的值。
+215	022	extract/number	OK	high	13178		Table1 r13c2=13178（Total assets × 2012-13 列）	请提取“2012-13 Total assets”对应的值。
+216	022	extract/number	OK	high	7615		Table1 r26c3=7615（Total liabilities × 2013-14 列）	请提取“2013-14 Total liabilities”对应的值。
+217	022	extract/number	OK	high	5563		Table1 r32c5=5563（Total equity × 2015-16 列）	请提取“2015-16 Total equity”对应的值。
+218	022	thinking/json_array	OK	high	[2806,6485,5735,5]		r4c1=2806、r5c2=6485、r23c4=5735；表头共 5 个年度列	请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。
+219	023	thinking/number	OK	high	36.6		Visits 列最大值 6652 在 Area 10（r10c2），同行 Malaria prevalence r10c7=36.6；Total 行非城市不计	就诊次数最多的城市，患病率是多少？
+220	023	extract/string	OK	high	英文		extract「其他文字」语言：英文（English），表头与数值均英文	该表主要使用哪种语言或语言组合？
+221	023	extract/number	OK	high	9		Table1 col_count=9，单行表头无合并	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+222	023	extract/string	OK	high	Areas		Table1 r0c0=「Areas」	该表最左侧的表头或字段名是什么？
+223	023	extract/string	OK	high	aOR (95% CI)‡		Table1 r0c8=「aOR (95% CI)‡」	该表最右侧的表头或字段名是什么？
+224	023	extract/number	OK	high	4992		Table1 Total 行 r22c1=4992	请提取“Total Children”对应的值。
+225	023	extract/number	OK	high	20827		Table1 Total 行 r22c2=20827	请提取“Total Visits”对应的值。
+226	023	extract/number	OK	high	5045		Table1 r22c3=「5045 (33.1)」，取 n 值 5045	请提取“Total Malaria visit ITN user”对应的值。
+227	023	extract/number	OK	high	10189		Table1 r22c4=「10189 (66.9)」，取 n 值 10189	请提取“Total Non-malaria visit ITN user”对应的值。
+228	023	thinking/json_array	OK	high	[2175,3418,34.7,21]		r22c5=2175(38.9)、r22c6=3418(61.1)、r22c7=34.7；Area 数据行 r1-r21 共 21 行	请按表中顺序列出以下字段的答案：Total Malaria visit non-user、Total Non-malaria visit non-user、Total Malaria prevalence、Area 数量。
+229	024	extract/string	UNSURE	mid	Services performed	Services performed and frequency | Services Performed	图内无独立标题，首格表头为「Services Performed」；当前写法与单元格及 hint「Services performed and frequency」均不完全一致	该文件中主表或主区域的标题是什么？
+230	024	extract/string	OK	high	英文		extract「其他文字」语言：英文（English）	该表主要使用哪种语言或语言组合？
+231	024	extract/number	OK	high	7		Table1 最细一层列数 7（1 行名列+Residential 3 列+Small Commercial 3 列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+232	024	extract/string	OK	high	Services Performed		Table1 r0c0=「Services Performed」（rowspan=2）	该表最左侧的表头或字段名是什么？
+233	024	extract/string	OK	high	Total		Table1 r1c6=「Total」（Small Commercial 区最右叶级表头）	该表最右侧的表头或字段名是什么？
+234	024	extract/number	OK	high	236		Table1 Sample Size 行 r2c1=236（Residential Inland 列）	请提取“Sample Size residential inland”对应的值。
+235	024	extract/number	OK	high	65		Table1 r2c5=65（Small Commercial Mild 列）	请提取“Sample Size small commercial mild”对应的值。
+236	024	extract/string	OK	high	51%		Table1 r3c3=「51%」（Routine tune up and maintenance × Residential Total）	请提取“Routine tune up residential total”对应的值。
+237	024	extract/number	OK	mid	61		Table1 r3c5=「61%」，number 题去 % 记 61，属单位写法差异	请提取 "Routine tune up small commercial mild”对应的值。
+238	024	thinking/json_array	OK	high	[20,2,10,2]		024 r6c1=20、r8c3=2；025 Frequency 表 r6c1=10（Once every two years × Res Inland）；主分区 2	请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。
+239	025	extract/json_array	OK	high	[297,300]		025 r2 Sample Size：Residential Total c3=297、Small Commercial Total c6=300，顺序住宅→商业一致	住宅客户与小型商业客户的总样本量分别是多少？
+240	025	extract/string	OK	mid	36		025 r9 Never 行 Residential Inland c1 原格=36（未印%）；取值一致，仅百分号格式差异	住宅客户中，Inland 地区选择“Never”的比例是多少？
+241	025	extract/number	UNSURE	low	0	-- | 0 | ""	025 r3c2 原格印为 --（无数据）；number 题型下 0 / 空串 / -- 三种口径均可能，无法确定	“Three or more times a year”这一行中，住宅客户 Mild 列的值是什么？
+242	025	extract/json_array	OK	high	[9,7,8,14,17,16]		025 r4 Two times a year：c1=9、c2=7%、c3=8、c4=14、c5=17、c6=16，顺序与题面一致	提取“Twice times a year”一行的全部数据，并按照“住宅 Inland、住宅 Mild、住宅 Total、商业 Inland、商业 Mild、商业 Total”的顺序返回。
+243	025	extract/json_array	OK	high	["Once a year or annually","Never"]		025 Residential Total(c3)：r5 Once a year=15、r9 Never=33 均≥15；其余 1/8/10/10/13/2 不足 15	在住宅客户的 Total 列中，哪些频率对应的比例不低于 15%？
+244	025	extract/json_array	OK	high	["Never",33]		025 c3 最大值 r9 Never=33；Sample Size 行 297 不属频率选项，已排除	不考虑 Sample Size，住宅客户 Total 列中比例最高的选项是什么？比例是多少？
+245	025	extract/json_array	OK	high	["Once every two years","Once every three years"]		025 c3 列 r6 Once every two years=10、r7 Once every three years=10，列内无其他 10	在住宅客户 Total 列中，哪些频率选项的比例相同且均为10%？
+246	025	extract/string	OK	high	Small Commercial Customers		025 r10 Don't know/Refused：Residential Total c3=2 < Small Commercial Total c6=4，商业更高	对于“Don’t know/Refused”，住宅客户和小型商业客户的 Total，哪类客户更高？
+247	025	thinking/number	OK	mid	597		025 Sample Size：236+61=297（住宅）、235+65=300（商业），全样本合计 597；六格直加 1194 重复计 Total	所有样本量，总计是多少？
+248	025	thinking/json_array	OK	high	["Once every two years","Once every three years","Once every four years or less frequently","Don’t know/Refused"]		025 Small Commercial Total(c6)：r6=6、r7=2、r8=5、r10=4 低于 10%；19/16/23/25 及 n/a 不计	在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。
+249	026	extract/json_array	OK	high	[3,1,"",""]		026 Wrong Dose r2：1Q2017=3、2Q2017=1，3Q/4Q 为空单元格；题面 2027 实为表内 2017	2027年各季度，剂量错误的数量是多少？
+250	026	extract/string	OK	high	英文		026 其他文字：语言 English，无其他语言混排	该表主要使用哪种语言或语言组合？
+251	026	extract/number	OK	high	8		026 Table1 col_count=8：空白行名列+Units+Baseline 4Q2016+1Q~4Q2017+YTD	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+252	026	extract/string	UNSURE	mid		Units | Target	026 r0c0 为空白表头，最左有字表头 r0c1=Units（备选首列首个字段 Target）；同批 040/056/057 均取最左有字表头，空串可疑	该表最左侧的表头或字段名是什么？
+253	026	extract/string	OK	high	YTD		026 表头 r0c7=YTD	该表最右侧的表头或字段名是什么？
+254	026	extract/number	OK	high	11		026 Total 行 r15c2=11（各差错行 baseline 1+1+7+1+1=11）	请提取“Total Baseline 4Q2016”对应的值。
+255	026	extract/number	OK	high	30		026 Total 行 r15c3=30（3+2+3+2+10+1+8+1=30）	请提取“Total 1Q2017”对应的值。
+256	026	extract/number	OK	high	12		026 Total 行 r15c4=12（1+2+5+3+1=12）	请提取“Total 2Q2017”对应的值。
+257	026	extract/number	OK	high	8		026 Total 行 r15c5=8（Wrong Dose 3 + Omission 5）	请提取“Total 3Q2017”对应的值。
+258	026	thinking/json_array	OK	high	[1,51,4,14]		026 r15c6=1、r15c7=51；Wrong Patient r9c7=4；Procedure Not Followed r12c7=14	请按表中顺序列出以下字段的答案：Total 4Q2017、Total YTD、Wrong Patient YTD、Procedure Not Followed YTD。
+259	027	extract/string	WRONG	mid		OCR benchmark table	027 图内无标题，extract 其他文字明载主表标题（按 hint）=OCR benchmark table；同批无标题的 021/022 亦取 hint，空串不应是答案	该文件中主表或主区域的标题是什么？
+260	027	extract/string	OK	high	中英混合		027 其他文字：中英混合（模型名/基准名英文，类别标签中文）	该表主要使用哪种语言或语言组合？
+261	027	extract/number	OK	high	8		027 Table1 col_count=8（1 个空白列名 + 7 个模型列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+262	027	extract/string	OK	mid	GLM-OCR		027 r0c0 空白，最左有字表头 r0c1=GLM-OCR；与 040/056/057 取最左有字表头同口径	该表最左侧的表头或字段名是什么？
+263	027	extract/string	OK	high	GPT-5.2-2025-12-11		027 表头 r0c7=GPT-5.2-2025-12-11	该表最右侧的表头或字段名是什么？
+264	027	extract/number	OK	high	94.6		027 r3 OmniDocBench v1.5 行 GLM-OCR 列 c1=94.6	请提取“GLM-OCR OmniDocBench v1.5”对应的值。
+265	027	extract/number	OK	mid	94		027 r5 OCRBench (Text) GLM-OCR c1=94.0；输出 94 仅去小数位，属格式差异	请提取“GLM-OCR OCRBench (Text)”对应的值。
+266	027	extract/number	OK	high	96.5		027 r7 UniMERNet GLM-OCR c1=96.5	请提取“GLM-OCR UniMERNet”对应的值。
+267	027	extract/number	OK	high	85.2		027 r9 PubTabNet GLM-OCR c1=85.2	请提取“GLM-OCR PubTabNet”对应的值。
+268	027	thinking/json_array	OK	high	[86,93.7,86.1,"GLM-OCR"]		027 GLM-OCR(c1)：r10 TEDS_TEST=86.0、r12 Nanonets-KIE=93.7、r13 Handwritten-Forms=86.1；突出显示为蓝绿框 GLM-OCR	请按表中顺序列出以下字段的答案：GLM-OCR TEDs_TEST、GLM-OCR Nanonts-KIE、GLM-OCR Handwritten-Forms、突出显示模型。
+269	028	extract/string	UNSURE	low	20  -20  学期第 学期课程表	学期课程表 | 20  -20  学期第 学期课程表	028 表框上方标题原文「20  -20  学期第   学期课程表」（年份/学期留空），hint 为「学期课程表」；两者不一致，空格与下划线无法确定	该文件中主表或主区域的标题是什么？
+270	028	extract/string	OK	high	中文为主，含少量英文		028 其他文字：中文为主，课程名含 windows 等英文技术词	该表主要使用哪种语言或语言组合？
+271	028	extract/number	OK	high	6		028 Table1 col_count=6（时间+周一至周五），网格 11×6 全覆盖	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+272	028	extract/string	OK	high	时间		028 表头 r0c0=时间	该表最左侧的表头或字段名是什么？
+273	028	extract/string	OK	high	星期五		028 表头 r0c5=星期五	该表最右侧的表头或字段名是什么？
+274	028	extract/string	OK	high	计算机网络工程		028 表框上方「院系：计算机网络工程」	请提取“院系”对应的值。
+275	028	extract/string	OK	high	计算机网络技术		028 表框上方「专业：计算机网络技术」	请提取“专业”对应的值。
+276	028	extract/string	OK	high	XX网络1班		028 表框上方「班级：XX网络1班」	请提取“班级”对应的值。
+277	028	extract/string	OK	mid	windows网络服务搭建配置与管理(1-15周)		028 r1c1=r2c1=windows网络服务搭建配置与管理(1-15周)，两节各写一遍，文本与答案一致	请提取“星期一第一二节”对应的值。
+278	028	thinking/json_array	OK	high	["大学生心理健康教育(1-4周)","网络设备及应用(1-16周)","",5]		028 r1c3/r2c3=大学生心理健康教育(1-4周)；r9c5/r10c5=网络设备及应用(1-16周)；表中无午休行取空串；星期列 5	请按表中顺序列出以下字段的答案：星期三第一二节、星期五第九十节、午休行文本、每周列数。
+279	029	extract/number	OK	high	3		029 Table1 col_count=3（Fag/Antall endelig valg/Antall grupper）	第一个表格一种多少列
+280	029	extract/string	OK	high	挪威语		029 其他文字：挪威语（Norsk），无中文	该表主要使用哪种语言或语言组合？
+281	029	extract/number	OK	high	3		029 两张表均 3 列，extract 其他文字可见主表列数=3	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+282	029	extract/string	OK	mid	Fag		029 Table1 r0c0=Fag；Table2 首列表头为空白，题未指定表故取第一张表	该表最左侧的表头或字段名是什么？
+283	029	extract/string	OK	high	Antall grupper		029 Table1 r0c2=Table2 r0c2=Antall grupper	该表最右侧的表头或字段名是什么？
+284	029	extract/number	OK	high	33		029 Table1 r1 Matematikk R1 列 c1=33	请提取“Matematikk R1 endelig valg”对应的值。
+285	029	extract/number	OK	high	60		029 Table1 r9 Rettslære 1 列 c1=60	请提取“Rettslære 1 endelig valg”对应的值。
+286	029	extract/number	OK	high	61		029 Table1 r10 Sosiologi og sosialentr. 列 c1=61	请提取“Sosiologi og sosialentr. endelig valg”对应的值。
+287	029	extract/number	OK	high	10		029 Table2 r1 Matematikk R2 列 c1=10	请提取“Matematikk R2 endelig valg”对应的值。
+288	029	thinking/json_array	OK	high	[0,11,21,"Sosiologi og sosialentr."]		029 Table2 r16c1=0、r19c1=11、r20c1=21；两表 Antall endelig valg 最大 61=r10 Sosiologi og sosialentr.	请按表中顺序列出以下字段的答案：Fransk nivå 3 endelig valg、Spansk 1+2 endelig valg、Tysk 1+2* endelig valg、最高 endelig valg 科目。
+289	030	extract/string	OK	high	Povinnosti výrobcu		030 无独立标题行，表标题即首列表头 r0c0=Povinnosti výrobcu	该文件中主表或主区域的标题是什么？
+290	030	extract/string	OK	high	斯洛伐克语		030 其他文字：斯洛伐克语（slovenčina）	该表主要使用哪种语言或语言组合？
+291	030	extract/number	OK	high	3		030 Table1 col_count=3	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+292	030	extract/string	OK	high	Povinnosti výrobcu		030 表头 r0c0=Povinnosti výrobcu	该表最左侧的表头或字段名是什么？
+293	030	extract/string	OK	high	Komentár		030 表头 r0c2=Komentár	该表最右侧的表头或字段名是什么？
+294	030	extract/number	UNSURE	mid	8	9 | 8	030 数据行 8（义务1.–8.）、含表头共 9（row_count=9）；「行数」未限定，同文档列数题按可见主表计，故 9 更可能	请提取“行数”对应的值。
+295	030	extract/string	OK	high	vrátiť		030 r1c0「1. vrátiť prevádzkovateľovi…」首个动词为 vrátiť	请提取“第一条义务关键词”对应的值。
+296	030	extract/string	OK	high	predložiť		030 r2c0「2. predložiť PDS potvrdenie…」首个动词为 predložiť	请提取“第二条义务关键词”对应的值。
+297	030	extract/string	OK	mid	najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky		030 r3c0 期限句 najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky；po 15. auguste 属适用条件	请提取“第三条期限”对应的值。
+298	030	thinking/json_array	OK	high	["15. apríla","15. augustu","31.12.","Prislúchajúci právny predpis"]		030 r5c0=15. apríla、r6c0=15. augustu、r8c0=31.12.、法律依据列名 r0c1=Prislúchajúci právny predpis	请按表中顺序列出以下字段的答案：第五条日期、第六条日期、第八条日期、法律依据列名。
+299	031	extract/string	OK	high	Grupo Especial – Carnaval 2016.2 - Sábado		031 Table1 r0c0（colspan=3）标题「Grupo Especial – Carnaval 2016.2 - Sábado」，与答案逐字符一致（长破折号、Sábado 均对）	该文件中主表或主区域的标题是什么？
+300	031	extract/string	OK	high	葡萄牙语		031 其他文字：葡萄牙语（português），小数用逗号（9,3/9,4），答案正确	该表主要使用哪种语言或语言组合？
+301	031	extract/number	OK	high	3		031 Table1 col_count=3（Agremiação/Nota/Notas por Extenso）；徽标与社团名同格，x=118 无竖分隔线不计列	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+302	031	extract/string	OK	high	Agremiação		031 r1c0=Agremiação	该表最左侧的表头或字段名是什么？
+303	031	extract/string	OK	high	Notas por Extenso		031 r1c2=Notas por Extenso	该表最右侧的表头或字段名是什么？
+304	031	extract/number	OK	high	9.3		031 r2c1 原文「9,3」为葡语小数点，数值 9.3 正确	请提取“Império da Formiga nota”对应的值。
+305	031	extract/number	OK	high	9.4		031 r3c1 原文「9,4」→ 9.4	请提取“Goianos da Folia nota”对应的值。
+306	031	extract/number	OK	high	10		031 r5c1=10（Polinônios da Vila）	请提取“Polinônios da Vila nota”对应的值。
+307	031	extract/number	OK	high	10		031 r6c1=10（Ninho do Yata）	请提取“Ninho do Yata nota”对应的值。
+308	031	thinking/json_array	OK	high	[10,3,10,9.3]		031 r7c1=10；满分10共3支（r5/r6/r7）；最高10、最低9,3，[10,3,10,9.3] 正确	请按表中顺序列出以下字段的答案：Borboleta Transgênero nota、满分队伍数量、最高分、最低分。
+309	032	extract/string	OK	high	Excel测试成绩单		032 其他文字：表格上方居中标题「Excel测试成绩单」	该文件中主表或主区域的标题是什么？
+310	032	extract/string	OK	high	简体中文		032 表头与数据均为中文、分数为阿拉伯数字，主要语言简体中文	该表主要使用哪种语言或语言组合？
+311	032	extract/number	OK	high	5		032 Table1 表头行（r0）：编号/姓名/性别/年级/分数，col_count=5	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+312	032	extract/string	OK	high	编号		032 r0c0=编号	该表最左侧的表头或字段名是什么？
+313	032	extract/string	OK	high	分数		032 r0c4=分数	该表最右侧的表头或字段名是什么？
+314	032	extract/string	OK	mid	江凤		032「第一名」按排名第一取满分93者 r7c1=江凤；若理解为首行学生则为张明91，语义偏前者	请提取“第一名学生”对应的值。
+315	032	extract/number	OK	high	91		032 表内无「张萌」；r1「张明」分数91为唯一对应（_verify 两遍读图均作张明）	请提取“张萌分数”对应的值。
+316	032	extract/number	OK	high	93		032 max(分数列 r1–r11)=93	请提取“最高分”对应的值。
+317	032	extract/string	OK	high	江凤		032 最高分93在r7，姓名列 r7c1=江凤（第二字被水印，读作凤）	请提取“最高分姓名”对应的值。
+318	032	thinking/json_array	OK	high	[70,"黄小云",82,11]		032 最低70(r9c4)黄小云(r9c1)；计应10班r8c4=82；数据行r1–r11共11人	请按表中顺序列出以下字段的答案：最低分、最低分姓名、计应10班分数、记录人数。
+319	033	extract/number	OK	mid	116.03		033 r7c1「共有宗地面积46768.6㎡/房屋建筑面积116.03㎡」，房产面积取房屋建筑面积116.03	房产面积是多少？
+320	033	extract/string	OK	high	简体中文		033 其他文字：语言简体中文	该表主要使用哪种语言或语言组合？
+321	033	extract/number	OK	high	2		033 Table1 规模10×2，col_count=2（左字段名+右值）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+322	033	extract/string	OK	mid	权利人		033 表头行数为0，取左列首个字段名 r0c0=权利人（口径推断）	该表最左侧的表头或字段名是什么？
+323	033	extract/string	OK	mid	权利其他状况		033 表头行数为0，取左列最末字段名 r9c0=权利其他状况（口径推断）	该表最下侧的表头或字段名是什么？
+324	033	extract/string	OK	high	共同共有		033 r1c1=共同共有	请提取“共有情况”对应的值。
+325	033	extract/string	OK	high	国有建设用地使用权/房屋所有权		033 r4c1=国有建设用地使用权/房屋所有权	请提取“权利类型”对应的值。
+326	033	extract/string	OK	high	出让/商品房		033 r5c1=出让/商品房	请提取“权利性质”对应的值。
+327	033	extract/string	OK	high	城镇住宅用地/成套住宅		033 r6c1=城镇住宅用地/成套住宅	请提取“用途”对应的值。
+328	033	thinking/json_array	OK	high	["46768.6㎡","116.03㎡","2077年08月31日止","纵向"]		033 r7c1拆出46768.6㎡与116.03㎡；r8c1=2077年08月31日止；其他文字：表格方向纵向	请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。
+329	034	extract/string	OK	mid	员工信息表		034 其他文字：页面顶部标题「员工信息表」（hint多“工作”二字，图中无；按可见标题取值）	该文件中主表或主区域的标题是什么？
+330	034	extract/string	OK	high	简体中文		034 其他文字：简体中文为主、夹带英文/拼音，主要语言简体中文	该表主要使用哪种语言或语言组合？
+331	034	extract/number	OK	mid	5		034 Table1 col_count=5（列边界 x=50/164/352/433/516/691，col4为头像列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+332	034	extract/string	OK	mid	姓名		034 表头行数为0，字段名列 col0 首格 r0c0=姓名	该表最左侧的表头或字段名是什么？
+333	034	extract/string	OK	mid	姓名拼音		034 字段名分布于 col0/col2，最右字段名列首格 r0c2=姓名拼音（col4头像无文字）	该表最右侧的表头或字段名是什么？
+334	034	extract/string	OK	high	王嵩		034 Table1 r0c1=王嵩	请提取“姓名”对应的值。
+335	034	extract/string	OK	high	WS WANG SONG		034 Table1 r0c3=WS WANG SONG	请提取“姓名拼音”对应的值。
+336	034	extract/string	OK	high	男		034 Table1 r1c3=男	请提取“性别”对应的值。
+337	034	extract/string	OK	high	2000-04-03		034 Table1 r6c3=2000-04-03（colspan=2）	请提取“出生日期”对应的值。
+338	034	thinking/json_array	OK	high	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司","5"]		034 Table2 r0c1手机、r0c3邮件；Table4 r0c3入职公司、r5c3职级5，数组内容与顺序正确	请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。
+339	035	thinking/string	OK	high	Quarkdown		035 其他文字派生：各工具✅数 Quarkdown 7 > Typst/AsciiDoc 5 > MDX 4 > LaTeX 3	那种工具的功能最多？
+340	035	extract/string	OK	high	英文		035 其他文字：语言英文	该表主要使用哪种语言或语言组合？
+341	035	extract/number	OK	high	6		035 Table1 规模10×6，col_count=6	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+342	035	extract/string	UNSURE	mid	Concise and readable	Concise and readable | Quarkdown	035 r0c0 表头单元格为空；现取该列首个功能名 r1c0，若按有文字表头则 r0c1=Quarkdown，口径无法判定	该表最左侧的表头或字段名是什么？
+343	035	extract/string	OK	high	MDX		035 最右列表头 r0c5=MDX	该表最右侧的表头或字段名是什么？
+344	035	extract/number	OK	high	4		035 r1 行✅共4个：Quarkdown/Typst/AsciiDoc/MDX（LaTeX为❌）	请提取“Concise and readable 支持数”对应的值。
+345	035	extract/string	OK	mid	["AsciiDoc","MDX"]		035 r2「Full document control[1]」❌位于 c4 AsciiDoc、c5 MDX；数组文本属格式差异	请提取“Full document control 不支持工具”对应的值。
+346	035	extract/string	OK	high	Partial		035 r3c2=Partial（LaTeX×Scripting）	请提取“LaTeX Scripting”对应的值。
+347	035	extract/string	OK	high	Experimental		035 r6c3=Experimental（Typst×Static site export）	请提取“Typst Static site export”对应的值。
+348	035	thinking/json_array	OK	high	["Third-party","HTML, PDF, TXT","HTML, PDF, ePub","HTML"]		035 r4c5=Third-party；r9c1=HTML, PDF, TXT；r9c4=HTML, PDF, ePub；r9c5=HTML，顺序正确	请按表中顺序列出以下字段的答案：MDX Book/article export、Quarkdown Targets、AsciiDoc Targets、MDX Targets。
+349	036	extract/string	OK	high	NINGBO		036 Table1 r0c1「出境关别 NINGBO」；r3c6「离境口岸 NINGBO」，出关城市 NINGBO 正确	出关的城市是哪个？
+350	036	extract/string	OK	mid	简体中文		036 其他文字：简体中文为主、夹带英文/拼音，主要语言简体中文	该表主要使用哪种语言或语言组合？
+351	036	extract/number	UNSURE	mid	8	8 | 10	题面未指明主表：Table1表头信息区8列，Table2商品明细10列；同族051取8、052取明细列，口径未定	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+352	036	extract/string	UNSURE	mid	境内发货人	境内发货人 | 项号	若主表为Table1则 r0c0=境内发货人；若为Table2商品明细表则 r0c0=项号，两表均可能	该表最左侧的表头或字段名是什么？
+353	036	extract/string	UNSURE	mid	备案号	备案号 | 杂费 | 征免	Table1顶行最右 r0c6=备案号，最细行最右 r4c7=杂费（051取此），明细表最右 c9=征免	该表最右侧的表头或字段名是什么？
+354	036	extract/number	OK	high	121.75		036 其他文字：手写批注三段 1PCT/121.75/1.2，number 题取数值段 121.75（人工核验保留）	手写批注的值是什么？
+355	036	extract/string	OK	high	是		036 其他文字：黑色墨水手写批注三段 → 是	请提取“是否含手写批注”对应的值。
+356	036	extract/string	OK	high	否		036 其他文字：多级表头 无 → 否	请提取“是否含多级表头”对应的值。
+357	036	extract/string	OK	high	8539500000		036 Table2 r1c1=8539500000	商品编号是什么？
+358	036	thinking/json_array	OK	high	["是","是","否","是"]		036 横向1957×1035（是）；明细含单价/总价币制（是）；无订单号字段（否）；Table2含1行明细（是）	请按表中顺序列出以下字段的答案：是否横向拍摄、是否含金额列、是否含订单号字段、是否含明细行。
+359	037	extract/string	OK	high	课程表		037 其他文字：表格上方居中标题「课程表」，位于表格顶边框之上，与答案一致	该文件中主表或主区域的标题是什么？
+360	037	extract/string	OK	high	简体中文		037 其他文字「语言：简体中文（时间为阿拉伯数字）」，无其他语言	该表主要使用哪种语言或语言组合？
+361	037	extract/number	OK	high	7		037 Table1 col_count=7（时段+节次+星期一至五），网格自检 14x7 无空洞	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+362	037	extract/string	OK	high	上午		037 Table1 r0c0 表头为「上午」，为第 0 列	该表最左侧的表头或字段名是什么？
+363	037	extract/string	OK	high	星期五		037 Table1 r0c6 表头为「星期五」，为最右列	该表最右侧的表头或字段名是什么？
+364	037	extract/string	OK	high	班会		037 星期一=col2，第一节=r1，r1c2=班会	请提取“周一第一节”对应的值。
+365	037	extract/string	OK	high	语文		037 星期二=col3，第一节=r1，r1c3=语文	请提取“周二第一节”对应的值。
+366	037	extract/string	OK	high	数学		037 星期五=col6，第一节=r1，r1c6=数学	请提取“周五第一节”对应的值。
+367	037	extract/string	OK	high	体育		037 第三节=r5（9:55-10:30），星期一=col2，r5c2=体育	请提取“周一第三节”对应的值。
+368	037	thinking/json_array	OK	high	["数学","音乐","5","2"]		037 r5c4=数学（周三第三节）、r11c5=音乐（周四第六节）、上午5节/下午2节见其他文字节次统计	请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。
+369	038	extract/string	OK	high	Initial dye concentration (mg L⁻¹)		038 Table1 Coded name=x3 同行 r4c0=Initial dye concentration (mg L⁻¹)	x3对应的因子名称是什么？
+370	038	extract/string	OK	high	英文		038 其他文字「文档语言：英文」，Table1–4 全英文无中文	该表主要使用哪种语言或语言组合？
+371	038	extract/number	OK	mid	6		038 Table1（主表）按最细一层计 6 列；扁平化 Table2 因多行号列才是 7 列，取主表 6 合理	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+372	038	extract/string	OK	high	Factor		038 Table1 r0c0=Factor 跨 2 列；extract 元数据明确「最左侧表头: Factor」	该表最左侧的表头或字段名是什么？
+373	038	extract/string	OK	high	Levels		038 Table1 r0c2=Levels 跨 4 列覆盖至最右列；extract 元数据明确「最右侧表头: Levels」	该表最右侧的表头或字段名是什么？
+374	038	extract/string	OK	high	["25", "30", "35"]		038 Table1 Temperature 行 r2c3–c5 三水平为 25、30、35	请提取“Temperature levels”对应的值。
+375	038	extract/string	OK	high	["4", "6", "8"]		038 Table1 pH 行 r3c3–c5 三水平为 4、6、8	请提取“pH levels”对应的值。
+376	038	extract/string	OK	high	["4", "6", "8"]		038 Table1 Initial dye concentration 行 r4c3–c5 为 4、6、8	请提取“Initial dye concentration levels”对应的值。
+377	038	extract/string	OK	high	["50", "100", "150"]		038 Table1 Mesh size 行 r5c3–c5 为 50、100、150	请提取“Mesh size levels”对应的值。
+378	038	thinking/json_array	OK	high	[8.635, 84.172, "Coded name", 4]		038 Table3 HCMM 行 r1c2=8.635、r1c3=84.172；表头 Coded name；因素 x1–x4 共 4 个	请按表中顺序列出以下字段的答案：HCMRM total pore volume、HCMRM average particle size、编码列名、设计因素数量。
+379	039	extract/string	OK	high	No		039 收入四档系数 r7–r10 c2 为 0.1019/0.0841/0.0999/0.1065，非单调下降，故 No 正确	随着收入从 $20-40K 增加到 $80K+，其对“自我评估当前健康状况”的正面影响（系数）呈现持续下降的趋势，是否正确
+380	039	extract/string	OK	high	英文		039 其他文字「文档语言：英文」，表内无中文	该表主要使用哪种语言或语言组合？
+381	039	extract/number	OK	high	6		039 Table1 col_count=6（Variable、Category 各1列+4个叶子列）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+382	039	extract/string	OK	high	Variable		039 Table1 r0c0=Variable（rowspan=2）	该表最左侧的表头或字段名是什么？
+383	039	extract/string	OK	mid	Utility decrement associated with moderate AD health state		039 最右顶层表头 r0c4=Utility decrement associated with moderate AD health state（跨2列）；叶子层最右为 Bootstrap SE*	该表最右侧的表头或字段名是什么？
+384	039	extract/string	OK	high	-0.0014		039 Age/Years 行 EQ-5D 系数 r3c2=-0.0014（减值模型列为 -0.0035，未选错）	请提取“Age utility coefficient”对应的值。
+385	039	extract/number	OK	high	0.017		039 Gender/Female versus male 行 r4c2=0.0170，数值一致（仅小数位格式差异）	请提取“Gender female coefficient”对应的值。
+386	039	extract/number	OK	high	0.0999		039 Income: $60 to 80 K 行 r9c2=0.0999	请提取“Income $60K to $80K coefficient”对应的值。
+387	039	extract/string	OK	high	Income: $80 K and +		039 EQ-5D 系数四档最高为 $80 K and + 档 0.1065（r10c2），高于 0.1019	“自我评估当前健康状况”的正面系数最高的收入群体是？
+388	039	thinking/json_array	OK	mid	[0.1028, 0.0877]		039 r13c2=0.1028、r14c2=0.0877（EQ-5D 模型）；减值模型对应 0.1415/0.1208，题未指明取首块模型	请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。
+389	040	extract/number	OK	high	132		040 Table1 Current smoker 行 r5c1=132（Control N 列）	current smoker 的 control n 对应的值是什么？
+390	040	extract/string	OK	high	英文		040 其他文字「文档语言：英文」	该表主要使用哪种语言或语言组合？
+391	040	extract/number	OK	high	6		040 Table1 可见主表列数 6（行名列+Control N+%+Case N+%+P）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+392	040	extract/string	OK	mid	Control N = 938 N		040 Table1 第0列表头为空，最左非空表头 r0c1=Control N = 938 N（竖排 Control/N=938/N）	该表最左侧的表头或字段名是什么？
+393	040	extract/string	OK	high	P		040 Table1 r0c5=P，最右列表头	该表最右侧的表头或字段名是什么？
+394	040	extract/number	OK	high	938		040 Table1 r0c1 表头「Control N = 938 N」载样本量 938	请提取“Control N”对应的值。
+395	040	extract/number	OK	high	962		040 Table1 r0c3 表头「Case N = 962 N」载样本量 962	请提取“Case N”对应的值。
+396	040	extract/number	OK	high	343		040 Table1 Women 行 r1c1=343（Control 人数）	请提取“Women control count”对应的值。
+397	040	extract/number	OK	high	363		040 Table1 Women 行 r1c3=363（Case 人数）	请提取“Women case count”对应的值。
+398	040	thinking/json_array	OK	high	[14.1, 18, 54.5, 55.1]		040 r5c2=14.1、r5c4=18.0（18 为格式差）；Table2 r1c1=54.5、r1c3=55.1（Age 均值）	请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。
+399	041	extract/string	OK	high	A		041 Table1 Young/Total 行接触面积 A=142.877、B=131.852、C=142.342，A 均值最大	年轻人的 total contact area，A，B, C 哪组最大？
+400	041	extract/string	OK	high	英文		041 其他文字「文档语言：英文」	该表主要使用哪种语言或语言组合？
+401	041	extract/number	OK	high	8		041 extract 明示可见主表列数 8（Subjects+Mask+3+3）；四块合并计 14 为非主表口径	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+402	041	extract/string	OK	high	Subjects		041 Table1 r0c0=Subjects（rowspan=2）	该表最左侧的表头或字段名是什么？
+403	041	extract/string	OK	mid	Maximum force (N)		041 Table1 最右顶层表头 r0c5=Maximum force (N)（跨3列）；叶子层最右为 C，下半块最右为 Maximum mean pressure	该表最右侧的表头或字段名是什么？
+404	041	extract/string	OK	high	142.877±6.584		041 Table1 r2c2=142.877±6.584（Young/Total Contact area A）	请提取“Young total contact area A”对应的值。
+405	041	extract/string	OK	high	131.852±10.934		041 Table1 r2c3=131.852±10.934（Young/Total Contact area B）	请提取“Young total contact area B”对应的值。
+406	041	extract/string	OK	high	592.178±95.362		041 Table1 Elderly/Total 行 r6c5=592.178±95.362（Maximum force A）	请提取“Elderly total maximum force A”对应的值。
+407	041	extract/string	OK	high	270.869±70.830		041 Table2 r2c2=270.869±70.830（Young/Total Peak pressure A）	请提取“Young total peak pressure A”对应的值。
+408	041	thinking/json_array	OK	high	["213.564±45.475", 2, 3, 4]		041 Table2 r6c4=213.564±45.475（Elderly/Total Peak pressure C）；分组2、面罩3、指标区4	请按表中顺序列出以下字段的答案：Elderly total peak pressure C、分组数量、面罩类别数量、指标区块数量。
+409	043	extract/json_array	OK	high	["应用广度", "应用深度"]		043 分类=应用能力（r8–r9）下辖一级 r8c1=应用广度、r9c1=应用深度	应用能力包括哪几种？
+410	043	extract/string	OK	high	中文		043 其他文字「文档语言：中文（简体），无英文」	该表主要使用哪种语言或语言组合？
+411	043	extract/number	OK	high	3		043 Table1 表头 分类|一级|二级，col_count=3	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+412	043	extract/string	OK	high	分类		043 Table1 r0c0=分类	该表最左侧的表头或字段名是什么？
+413	043	extract/string	OK	high	二级		043 Table1 r0c2=二级	该表最右侧的表头或字段名是什么？
+414	043	extract/number	OK	mid	6		043「一级」列去重 6 项（模型能力/工具平台能力/开放性/应用广度/应用深度/应用生态）；「分类」列仅 3 项	请提取“一级分类数量”对应的值。
+415	043	extract/string	OK	high	["模型能力", "工具平台能力", "开放性"]		043 产品能力 rowspan=7（r1–r7）下辖一级 模型能力、工具平台能力、开放性	请提取“产品能力下一级”对应的值。
+416	043	extract/string	OK	high	应用广度		043 应用能力 r8c1=应用广度（另一项 r9c1=应用深度）	请提取“应用能力下一级之一”对应的值。
+417	043	extract/string	OK	high	应用生态		043 生态能力 r10–r11 下辖唯一一级 r10c1=应用生态（rowspan=2）	请提取“生态能力下一级”对应的值。
+418	043	thinking/json_array	OK	high	["功能丰富度", "对用户数据隐私保护、数据安全措施", "已覆盖的行业数"]		043 r3c2=功能丰富度；开放性第二项 r7c2=对用户数据隐私保护、数据安全措施；r8c2=已覆盖的行业数	请按表中顺序列出以下字段的答案：工具平台能力二级之一、开发性二级说明之二、应用广度二级说明。
+419	044	extract/string	OK	mid	中标项目表		extract Table1 标题即「中标项目表」；图内无caption，按hint取表名，与答案一致	该文件中主表或主区域的标题是什么？
+420	044	extract/string	OK	high	中文		Table1 全表简体中文，仅编号与百分比含字母数字，判「中文」正确	该表主要使用哪种语言或语言组合？
+421	044	extract/number	OK	high	7		Table1 col_count=7（编号/名称/中标单位/项目经理/中标价/工期/签订时间），与答案7一致	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+422	044	extract/string	OK	high	标段（包）编号		Table1 r0c0 原文「标段（包）编号」，全角括号，与答案逐字一致	该表最左侧的表头或字段名是什么？
+423	044	extract/string	OK	high	合同签订时间		Table1 r0c6「合同签订时间」（图中折为「合同签订时」「间」），答案正确	该表最右侧的表头或字段名是什么？
+424	044	extract/string	OK	high	A3304810620000488001001		Table1 r1c0 原文 A3304810620000488001001（图中折两行），与答案一致	请提取“标段编号”对应的值。
+425	044	extract/string	OK	high	新昌县水利水电局2023-2024年度小额（水利）工程		Table1 r1c1「新昌县水利水电局2023-2024年度小额（水利）工程」，逐字一致	请提取“标段名称”对应的值。
+426	044	extract/string	OK	high	浙江前卫建设有限公司		Table1 中标单位列第1数据行 r1c2「浙江前卫建设有限公司」，一致	请提取“中标单位之一”对应的值。
+427	044	extract/string	OK	high	新昌县佳泰市政园林建设有限公司		Table1 r2c2 第2家「新昌县佳泰市政园林建设有限公司」，一致	请提取“中标单位之二”对应的值。
+428	044	thinking/json_array	OK	mid	["10.41%","合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定","王永平","2023年4月12日"]		Table1 r1：中标价10.41%、工期文字说明、项目经理王永平、签订2023年4月12日，4项顺序与题面一致	请按表中顺序列出以下字段的答案：中标价、工期、项目经理、合同签订时间。
+429	045	extract/string	OK	mid	FinTabNet and PubTabNet results		图内无caption，取hint表名「FinTabNet and PubTabNet results」，与extract Table1名一致	该文件中主表或主区域的标题是什么？
+430	045	extract/string	OK	high	英文		Table1 列名与方法名全英文，无中文，判「英文」正确	该表主要使用哪种语言或语言组合？
+431	045	extract/number	OK	high	4		Table1 col_count=4（Methods/Training Dataset/S-TEDS/TEDS），与答案4一致	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+432	045	extract/string	OK	high	Methods		Table1 r1c0「Methods」为列名行最左，一致	该表最左侧的表头或字段名是什么？
+433	045	extract/string	OK	high	TEDS		Table1 r1c3「TEDS」为列名行最右，一致	该表最右侧的表头或字段名是什么？
+434	045	extract/number	OK	high	98.63		Table1 r6（FinTabNet组 VAST）c2=98.63，一致	请提取“FinTabNet VAST S-TEDS”对应的值。
+435	045	extract/number	OK	high	98.21		Table1 r6 c3=98.21，一致	请提取“FinTabNet VAST TEDS”对应的值。
+436	045	extract/number	OK	mid	90.1		r8（TabStructNet [31]）c3=90.10，答案90.1仅数值格式差异，语义正确	请提取“PubTabNet TabStructNet TEDS”对应的值。
+437	045	extract/number	OK	mid	95.1		r9（FLAG-Net [20]）c3=95.10，答案95.1为同值格式差异	请提取“PubTabNet FLAG-Net TEDS”对应的值。
+438	045	thinking/json_array	OK	mid	[96.31,97.50,"PTN",2]		r20c3=96.31、r18c2=97.50、训练数据集PTN（多数且该两行均为PTN）、分组数FinTabNet+PubTabNet=2，顺序一致	请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。
+439	046	extract/string	OK	high	上海工业园区88号		Table1 r5c5「上海工业园区88号」（Pick-Up Locations 接送地点），一致	接送地点是哪里？
+440	046	extract/string	OK	mid	中英双语		字段名均为「English 中文」并列（如Vehicle department 用车部门），判中英双语合理	该表主要使用哪种语言或语言组合？
+441	046	extract/number	OK	high	6		按第0行最细层3字段名+3取值=6列，与答案6一致	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+442	046	extract/string	OK	high	Vehicle department 用车部门		Table1 r0c0「Vehicle department 用车部门」，一致	该表最左侧的表头或字段名是什么？
+443	046	extract/string	OK	high	Number of passengers 乘车人数		第0行最右字段名「Number of passengers 乘车人数」（其右为取值14人），一致	该表最右侧的表头或字段名是什么？
+444	046	extract/string	OK	high	合合信息		Table1 r0c1=合合信息，一致	请提取“Vehicle department”对应的值。
+445	046	extract/string	OK	high	2020年5月20日		Table1 r0c3=2020年5月20日，一致	请提取“Transport time”对应的值。
+446	046	extract/string	OK	high	14人		Table1 r0c5=14人，一致	请提取“Number of passengers”对应的值。
+447	046	extract/string	OK	high	上海静安区市北 · 云立方A座		r1c1（colspan=5）「上海静安区市北 · 云立方A座」，逐字一致	请提取“Destination”对应的值。
+448	046	thinking/json_array	OK	high	["021-88888888","公务出行","沪M888888","合小安"]		r5c3=021-88888888与司机姓名同块为司机联系电话；Car reason=公务出行；r5c0沪M888888；合小安，顺序一致	请按表中顺序列出以下字段的答案：Driver contact number、Car reason、License plate number、Driver name。
+449	047	thinking/number	OK	mid	4		r3c1「1534914xxxx」末4位为x，按「几位被加密」口径=4，与答案一致	联系电话有几位是加密的？
+450	047	extract/string	OK	mid	中文		全篇中文为主，仅E-mail/PS/CAD/Adobe等英文夹杂，判「中文」合理	该表主要使用哪种语言或语言组合？
+451	047	extract/number	OK	mid	9		最细层9列（姓名/雅资/…/1992.5+最右空白照片栏），与答案9及extract一致	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+452	047	extract/string	OK	high	姓名		Table1 r0c0「姓名」，一致	该表最左侧的表头或字段名是什么？
+453	047	extract/string	OK	high	出生日期		r0c6「出生日期」为第0行最右字段名（其右为取值1992.5与空白照片栏），一致	该表最右侧的表头或字段名是什么？
+454	047	extract/string	OK	high	雅资		Table1 r0c1「雅资」，一致	请提取“姓名”对应的值。
+455	047	extract/string	OK	high	男		Table1 r0c3「男」，一致	请提取“性别”对应的值。
+456	047	extract/string	OK	high	1992.5		Table1 r0c7「1992.5」，一致	请提取“出生日期”对应的值。
+457	047	extract/string	OK	high	湖北		r1c5「湖北」（字段名r1c4籍贯），一致	请提取“籍贯”对应的值。
+458	047	thinking/json_array	OK	high	["专科","三峡大学","1534914xxxx","园林设计师"]		学历专科(r2c3)、毕业院校三峡大学(r2c5)、联系电话1534914xxxx(r3c1)、求职意向园林设计师(r4c1)，顺序一致	请按表中顺序列出以下字段的答案：学历、毕业院校、联系电话、求职意向。
+459	048	extract/string	UNSURE	mid		资产负债表 | 合并资产负债表 | （空字符串）	图内无表标题行，顶部仅一行被裁切的文字残留；extract表名为「合并资产负债表」，空串是否命中gold无法确定	该文件中主表或主区域的标题是什么？
+460	048	extract/string	OK	high	中文		科目名全中文+阿拉伯数字金额，无英文，判「中文」正确	该表主要使用哪种语言或语言组合？
+461	048	extract/number	OK	high	3		Table1 col_count=3（项目/期末余额/年初余额），一致	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+462	048	extract/string	OK	high	项目		Table1 r0c0「项目」，一致	该表最左侧的表头或字段名是什么？
+463	048	extract/string	OK	high	年初余额		Table1 r0c2「年初余额」，一致	该表最右侧的表头或字段名是什么？
+464	048	extract/number	OK	high	5288011738.39		r2c1=5288011738.39（图5,288,011,738.39），一致	请提取“货币资金期末余额”对应的值。
+465	048	extract/number	OK	high	2629981089.49		r2c2=2629981089.49（图2,629,981,089.49），一致	请提取“货币资金年初余额”对应的值。
+466	048	extract/number	OK	high	389409537.65		r8c1=389409537.65（图389,409,537.65），一致	请提取“应收账款期末余额”对应的值。
+467	048	extract/number	OK	high	509510514.92		r9c2=509510514.92（图509,510,514.92），一致	请提取“预付款项年初余额”对应的值。
+468	048	thinking/json_array	OK	high	[7059703916.00,4428852485.11,11211345599.37,344034065.45]		r21c1=7059703916.00、r21c2=4428852485.11、r29c1=11211345599.37、r30c1=344034065.45，逐项一致	请按表中顺序列出以下字段的答案：流动资产合计期末余额、流动资产合计年初余额、固定资产期末余额、在建工程期末余额。
+469	049	extract/string	OK	mid	商品名称		Table1第0行为「商品名称 | NIKE SB COACHES 樱花粉 男女教练夹克」，首行标题取字段名「商品名称」，一致	该表第一行的标题是什么？
+470	049	extract/string	OK	mid	中文为主，含英文		中文为主，商品名与介绍含NIKE SB COACHES、Nike SB Shield等英文，与extract表述相符	该表主要使用哪种语言或语言组合？
+471	049	extract/number	UNSURE	mid	6	4 | 6	商品信息区最细4列（x约9/97/325/412/642），商品数据区6列；「主表」指向不明，6可能应为4	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+472	049	extract/string	OK	mid	商品名称		Table1 最左字段名 r0c0「商品名称」，一致	该表最左侧的表头或字段名是什么？
+473	049	extract/string	OK	mid	注意事项		Table1 第3行最右字段名「注意事项」（第1、2行最右为产地1/产地2），extract标注Q473即此	该表最右侧的表头或字段名是什么？
+474	049	extract/string	OK	high	耐克		Table1 r1c1「耐克」，一致	请提取“商品品牌”对应的值。
+475	049	extract/string	OK	high	聚酯纤维		Table1 r2c1「聚酯纤维」，一致	请提取“面料”对应的值。
+476	049	extract/string	OK	high	中国 829510 -678		Table1 r1c3「中国 829510 -678」原样含空格，逐字一致	请提取“产地1”对应的值。
+477	049	extract/string	OK	high	印尼 829509 -678		Table1 r2c3「印尼 829509 -678」原样含空格，逐字一致	请提取“产地2”对应的值。
+478	049	thinking/json_array	OK	high	["冷水机洗","77","95","175-185"]		洗涤建议r3c1冷水机洗；Table2 XL=c5、M=c3：衣长r2c5=77、胸围r3c3=95、适合身高r4c5=175-185，顺序一致	请按表中顺序列出以下字段的答案：洗涤建议、尺码 XL 衣长、尺码 M 胸围、XL 适合身高。
+479	051	extract/string	OK	high	["特殊关系确认：否","价格影响确认：否","支付特许权使用费确认：否","自报自缴："]		Table3 r0 四格：特殊关系确认：否/价格影响确认：否/支付特许权使用费确认：否/自报自缴：，逐项一致	最后一个表格的表头是什么？
+480	051	extract/string	OK	high	简体中文为主，含英文和数字		051extract 其他文字：简体中文为主，含英文/数字（FOB、ROSSINKA、84818090.00），答案同义	该表主要使用哪种语言或语言组合？
+481	051	extract/number	UNSURE	mid	8	8 | 9	051extract 标可见主表列数 8（按表头区 r4 八列）；但同版式 052 取商品明细表 9 列并经核验，8/9 口径冲突	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+482	051	extract/string	OK	high	境外收货人		Table1 r1c0=境外收货人（r0/r2 最左格为空，extract 已标 Q482 取此）	该表最左侧的表头或字段名是什么？
+483	051	extract/string	OK	high	杂费		Table1 r4c7=杂费，即最细一行最右字段名	该表最右侧的表头或字段名是什么？
+484	051	extract/string	WRONG	mid		Yes	extract 其他文字：页面左上角有海关徽标图标，并标 Q484 含图标、不含二维码；当前答案为空，应填 Yes	请提取“是否含二维码/图标”对应的值。
+485	051	extract/string	OK	high	Yes		Table2 项号 1-5 为明细行，答案 Yes 正确	请提取“是否含明细行”对应的值。
+486	051	extract/string	OK	high	No		Table2 仅 5 项明细，全表无合计/总计行，答案 No 正确	请提取“是否含合计区”对应的值。
+487	051	extract/string	OK	high	Yes		extract：图片 landscape 2048×1448 横向扫描，Yes 正确	请提取“是否横向拍摄”对应的值。
+488	051	thinking/json_array	OK	high	["No","Yes","Yes"]		无税率列（仅征免列）、有出口日期与申报日期、有申报单位及海关批注签章，[No,Yes,Yes] 正确	请按表中顺序列出以下字段的答案：是否含税率列、是否含日期字段、是否含签章栏。
+489	052	extract/json_array	OK	high	["注塑机MA3200ⅡS/1700","注塑机MA860/260G"]		Table2 r1c2=注塑机MA3200ⅡS/1700、r2c2=注塑机MA860/260G，顺序一致	两种机器的名称及型号是什么？
+490	052	extract/string	OK	high	简体中文为主，夹带英文与数字		extract 语言项：简体中文为主，夹带英文与数字（SOUTH MANILA/PALLETS/CIF/USD），一致	该表主要使用哪种语言或语言组合？
+491	052	extract/number	OK	high	9		Table2 表头 9 列（项号至征免），extract 标可见主表 9 列	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+492	052	extract/string	OK	high	项号		Table2 r0c0=项号	该表最左侧的表头或字段名是什么？
+493	052	extract/string	OK	high	征免		Table2 r0c8=征免	该表最右侧的表头或字段名是什么？
+494	052	extract/string	OK	high	Yes		Table3 r0：报关人员、报关人员证号、电话、海关批注及盖章，属审核签字栏，Yes	请提取“是否含审核/签字栏”对应的值。
+495	052	extract/string	OK	high	No		仅有 HS 商品编号 8477101090，无企业内部物料编码，No 正确	请提取“是否含物料编码”对应的值。
+496	052	extract/string	OK	high	Yes		Table2 c2 列名即商品名称及规格型号，值含 MA3200ⅡS/1700，Yes	请提取“是否含规格型号”对应的值。
+497	052	extract/string	OK	high	Yes		Table2 c3 数量及单位，值 1 台，Yes	请提取“是否含数量列”对应的值。
+498	052	thinking/json_array	OK	high	["Yes","Yes","Yes","No"]		单价列存在（值打码）、总价及运费50保费82.06、2 行明细、页面纵向非横向，[Y,Y,Y,N] 正确	请按表中顺序列出以下字段的答案：是否含单价列、是否含金额列、是否含多行明细、是否横向拍摄。
+499	053	extract/string	OK	high	Nutrition Facts		Table1 r0 colspan=2 标题行=Nutrition Facts	该文件中主表或主区域的标题是什么？
+500	053	extract/string	OK	high	英文		053 全表纯英文（Serving Size、Amount Per Serving、% Daily Value）	该表主要使用哪种语言或语言组合？
+501	053	extract/number	OK	high	2		Table1 col_count=2（营养素名+含量），维矿区同网格并排	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+502	053	extract/string	OK	high	Serving Size		无独立表头行，左列首个字段名 r1c0=Serving Size（r0c0 为标题），与他卷取法一致	该表最左侧的表头或字段名是什么？
+503	053	extract/string	OK	mid	% Daily Value		右列为含量列，r12 有 % Daily Value 标题（r2 值列无表头），取此与右列定位自洽	该表最右侧的表头或字段名是什么？
+504	053	extract/string	OK	high	About 1/4 cup (7g)		Table1 r1c1=About 1/4 cup (7g)	请提取“Serving Size”对应的值。
+505	053	extract/string	OK	high	About 4		Table1 r2c1=About 4	请提取“Servings Per Container”对应的值。
+506	053	extract/number	OK	high	25		Table1 r4c1 Calories=25	请提取“Calories”对应的值。
+507	053	extract/string	OK	high	0g		Table1 r5c1 Total Fat=0g	请提取“Total Fat”对应的值。
+508	053	thinking/json_array	OK	high	["0mg","6g","4g","0g"]		r7c1=0mg、r8c1=6g、r10c1=4g、r11c1=0g，顺序一致	请按表中顺序列出以下字段的答案：Sodium、Total Carbohydrate、Sugars、Protein。
+509	054	extract/string	OK	high	Voeding / Nutrition		extract 其他文字：标题 Voeding / Nutrition（表内 r0 为 Gemiddelde waarden per…）	该文件中主表或主区域的标题是什么？
+510	054	extract/string	OK	high	荷兰语和法语		行名荷法并列：Vetten / Matières grasses、Eiwitten / Protéines、Zout / Sel	该表主要使用哪种语言或语言组合？
+511	054	extract/number	OK	high	4		Table1 col_count=4（项目/100 g/125 g/% RI* % AR**）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+512	054	extract/string	OK	high	Gemiddelde waarden per: Valeurs moyennes pour :		Table1 r0c0=Gemiddelde waarden per: Valeurs moyennes pour :	该表最左侧的表头或字段名是什么？
+513	054	extract/string	OK	high	% RI* % AR**		Table1 r0c3=% RI* % AR**	该表最右侧的表头或字段名是什么？
+514	054	extract/string	OK	high	255 kJ 60 kcal		Table1 r1c1=255 kJ 60 kcal	请提取“Energy 100g”对应的值。
+515	054	extract/string	OK	high	319 kJ 75 kcal		Table1 r1c2=319 kJ 75 kcal	请提取“Energy 125g”对应的值。
+516	054	extract/string	OK	high	0 g		Table1 r2c1=0 g（Vetten/脂肪×100 g）	请提取“Fat 100g”对应的值。
+517	054	extract/string	OK	high	3,5 g		Table1 r4c1=3,5 g（逗号为小数点，原样保留）	请提取“Carbohydrates 100g”对应的值。
+518	054	thinking/json_array	OK	high	["4,4 g","12 g","14 g","0,11 g"]		r4c2=4,4 g、r7c1=12 g、r7c2=14 g、r8c1=0,11 g，顺序一致	请按表中顺序列出以下字段的答案：Carbohydrates 125g、Proteins 100g、Proteins 125g、Salt 100g。
+519	055	extract/string	OK	high	套餐表		extract 其他文字：页面顶部居中标题=套餐表	该文件中主表或主区域的标题是什么？
+520	055	extract/string	OK	high	中文为主，夹带英文/型号与单位		extract 语言项原文：简体中文为主，夹带英文/型号与单位（DDR4、i7-8750H、P2000）	该表主要使用哪种语言或语言组合？
+521	055	extract/number	OK	high	13		Table1 col_count=13（套餐至活动价）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+522	055	extract/string	OK	high	套餐		Table1 r0c0=套餐	该表最左侧的表头或字段名是什么？
+523	055	extract/string	OK	high	活动价		Table1 r0c12=活动价	该表最右侧的表头或字段名是什么？
+524	055	extract/string	OK	mid	官方标配(原封)		Table1 r1c0=官方标配(原封)，为套餐列首个分类值；题面为「之一」，可接受	请提取“套餐分类之一”对应的值。
+525	055	extract/string	OK	high	是		extract：红色文字=套餐A/B/C/E/F(定制)、加内存/加机械硬盘(定制)及固态硬盘部分容量，是	请提取“是否含红色配置文字”对应的值。
+526	055	extract/string	OK	high	是		内存列 8G DDR4/16G DDR4，r10/r11 备注仅限DDR4，是	请提取“是否含 DDR4”对应的值。
+527	055	extract/string	OK	high	是		c11 价格、c12 活动价 两列存在，是	请提取“是否含价格列”对应的值。
+528	055	thinking/json_array	OK	high	[399,79999,"是",3]		活动价最小 399（加1000G机械硬盘行）、最大 79999（套餐H）；注2 免费换新属退换规则；注1/2/3 共 3 条	请按表中顺序列出以下字段的答案：最低活动价、最高活动价、备注中是否含退换规则、表格下方说明条数。
+529	056	extract/string	UNSURE	mid	6	6 | 8	正文蓝色标签 6 个（Day2 上午/下午两块、Day3、Day5 上午/下午）；若含 Day1 机会发现、Day6 路演与成果两表头标签则为 8	包含蓝色标签的模块一共有多少个？
+530	056	extract/string	OK	high	中文为主，夹带英文术语		extract 语言项：简体中文为主，夹带英文术语（AI、MVP、Vibe Coding、Pitch Deck）	该表主要使用哪种语言或语言组合？
+531	056	extract/number	OK	high	7		主表 7 列（1 时间列+Day1-Day6），r0 共 7 格	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+532	056	extract/string	OK	mid	Day 1 机会发现		r0c0 无文字；最左有文字表头为 r0c1 Day 1/机会发现（原文 Day 1 / 机会发现，双行），与 051/053 空首格取法一致	该表最左侧的表头或字段名是什么？
+533	056	extract/string	OK	high	Day 6 / 路演与成果		Table1 r0c6=Day 6 / 路演与成果	该表最右侧的表头或字段名是什么？
+534	056	extract/number	OK	high	6		extract 其他文字：天数 6（Day 1-Day 6）	请提取“天数”对应的值。
+535	056	extract/string	OK	high	是		时间轴 9:30|12:00 至 22:00，覆盖上午/中午/下午/傍晚/晚间分区，是	请提取“是否包含上午/中午/下午/晚上分区”对应的值。
+536	056	extract/string	OK	high	是		r1c6 项目路演（Day6 上午）、r5c5 路演演练，是	请提取“是否包含项目路演”对应的值。
+537	056	extract/string	OK	high	是		r3c3 MVP AI开发实战、r5c3 MVP开发推进，是	请提取“是否包含 MVP”对应的值。
+538	056	thinking/json_array	OK	high	["是","是","是","22:00"]		自由调整 2 处（r2/r4）、评审记录 3 处（r5 c2/c4/c5）、复盘 2 处；末行时段 r7=22:00	请按表中顺序列出以下字段的答案：是否包含自由调整、是否包含评审记录、是否包含复盘、最后时间段。
+539	057	extract/string	OK	high	芯片公司这么挣钱，员工能拿到多少？		大标题＝其他文字「芯片公司这么挣钱，员工能拿到多少？」，与 Table1 标题同文	该文件中主表或主区域的标题是什么？
+540	057	extract/string	OK	high	中文为主，夹带英文/外文		其他文字语言项「简体中文为主，夹带英文/外文（CEO、SK、Wind…）」，当前表述同义	该表主要使用哪种语言或语言组合？
+541	057	extract/number	OK	high	5		Table1 col_count=5（公司名/年份/CEO总薪酬/人均工资/人均奖金）	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+542	057	extract/string	OK	mid	CEO 总薪酬		Table1 r0 仅 c2-c4 有文字，c0/c1 空白，最左非空表头 r0c2=CEO总薪酬；备选为左侧栏标「澎湃·美数课」	该表最左侧的表头或字段名是什么？
+543	057	extract/string	OK	high	人均奖金		Table1 r0c4=人均奖金，即最右表头	该表最右侧的表头或字段名是什么？
+544	057	extract/string	OK	high	万美元		Table1 r2c4「单位：万美元」；其他文字亦记「单位：万美元」	请提取“单位”对应的值。
+545	057	extract/number	OK	high	30.1		Table1 r3c3=30.1（英伟达 2025 行 × 人均工资列）	请提取“英伟达人均工资2025”对应的值。
+546	057	extract/number	OK	high	4986.6		Table1 r3c2=4986.6（英伟达 2025 行 × CEO总薪酬列）	请提取“英伟达CEO总薪酬2025”对应的值。
+547	057	extract/number	OK	high	1.8		Table1 r6c4=1.8（阿斯麦 2025 行 × 人均奖金列）	请提取“阿斯麦人均奖金2025”对应的值。
+548	057	thinking/json_array	OK	high	[3.6,47.7,39.3,5]		r10c4=3.6、r15c4=47.7、r20c4=39.3；公司数量 5（英伟达/阿斯麦/台积电/SK海力士/三星电子）	请按表中顺序列出以下字段的答案：台积电人均奖金2025、SK海力士人均奖金2026E、三星电子人均奖金2026E、公司数量。
+549	058	structure/json	OK	high	{"row_count":1,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"# Shots","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"DeepSeek-V3.2 Base","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Flash Base","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Pro Base","row":0,"col":5,"rowspan":1,"colspan":1}]}		Table1 r0 六格与 extract 表头逐格一致：r0c0 空、c1 Benchmark (Metric)、c2 # Shots、c3-c5 三模型	请恢复 58.pdf 中“Table 1 DeepSeek 基座模型对比”的表头行结构。
+550	058	extract/json_array	OK	high	["MoE","MoE","MoE"]		Table1 r1c3/c4/c5 均为 MoE（Architecture 行三模型列）	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：Architecture 行三个模型的值。
+551	058	extract/string	OK	high	1.6T		Table1 r3c5=1.6T（# Total Params × DeepSeek-V4-Pro Base 列）	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：DeepSeek-V4-Pro Base 的 # Total Params。
+552	058	extract/json_array	OK	high	[80.1,82.6,83.1]		Table1 r4c3/c4/c5=80.1/82.6/83.1（AGIEval (EM)）	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：AGIEval (EM) 的三列分数。
+553	058	extract/number	OK	high	73.5		Table1 r7c5=73.5（MMLU-Pro (EM) × V4-Pro Base 列）	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 的分数。
+554	058	extract/json_array	OK	high	[62.8,69.5,76.8]		Table1 r22c3/c4/c5=62.8/69.5/76.8（HumanEval (Pass@1)）	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。
+555	058	extract/number	OK	high	44.7		Table1 r27c4=44.7（LongBench-V2 (EM) × V4-Flash Base 列）	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：LongBench-V2 (EM) 中 DeepSeek-V4-Flash Base 的分数。
+556	058	thinking/number	OK	high	8		Table1 r7c5 73.5 − r7c3 65.5 = 8.0，当前 8 数值等价	请计算 MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 比 DeepSeek-V3.2 Base 高多少分。
+557	058	thinking/string	OK	high	DeepSeek-V4-Pro Base		AGIEval r4 三值 80.1/82.6/83.1，最高 83.1 在 c5＝DeepSeek-V4-Pro Base 列	请判断 AGIEval (EM) 三个模型中分数最高的模型名称。
+558	058	thinking/number	OK	high	183.9		C-Eval r9c5 93.1 ＋ CMMLU r10c5 90.8 = 183.9	请计算 World Knowl. 下 C-Eval 与 CMMLU 两项中 DeepSeek-V4-Pro Base 分数之和。
+559	059	structure/json	OK	high	{"row_count":1,"col_count":8,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Opus-4.6 Max","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"GPT-5.4 xHigh","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Gemini-3.1-Pro High","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"K2.6 Thinking","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"GLM-5.1 Thinking","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"DS-V4-Pro Max","row":0,"col":7,"rowspan":1,"colspan":1}]}		Table1 r0 八格与 extract 表头一致：r0c0 空、c1 Benchmark (Metric)、c2-c7 六模型列	请恢复 59.pdf 中“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”的表头行结构。
+560	059	extract/json_array	OK	high	[46.2,45.3,75.6,36.9,38.1,57.9]		Table1 r2 c2-c7=46.2/45.3/75.6/36.9/38.1/57.9（SimpleQA-Verified Pass@1）	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：SimpleQA-Verified (Pass@1) 六个模型分数。
+561	059	extract/number	OK	high	3206		Table1 r7c7=3206（Codeforces (Rating) × DS-V4-Pro Max 列）	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Codeforces (Rating) 中 DS-V4-Pro Max 的值。
+562	059	extract/number	OK	high	90.2		Table1 r11c7=90.2（Apex Shortlist (Pass@1) × DS-V4-Pro Max 列）	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Apex Shortlist (Pass@1) 中 DS-V4-Pro Max 的值。
+563	059	extract/number	OK	high	75.1		Table1 r14c3=75.1（Terminal Bench 2.0 × GPT-5.4 xHigh 列）	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Terminal Bench 2.0 (Acc) 中 GPT-5.4 xHigh 的值。
+564	059	extract/number	OK	high	1619		Table1 r20c2=1619（GDPval-AA (Elo) × Opus-4.6 Max 列）	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：GDPval-AA (Elo) 中 Opus-4.6 Max 的值。
+565	059	extract/number	OK	high	40.7		Table1 r22c6=40.7（Toolathlon (Pass@1) × GLM-5.1 Thinking 列）	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Toolathlon (Pass@1) 中 GLM-5.1 Thinking 的值。
+566	059	thinking/number	OK	high	4.2		Table1 r4c4 94.3 − r4c7 90.1 = 4.2（GPQA Diamond 分差）	请计算 GPQA Diamond 中 Gemini-3.1-Pro High 与 DS-V4-Pro Max 的分差。
+567	059	thinking/number	OK	high	60.9		Table1 r10 c2-c7=34.5/54.1/60.9/24.0/11.5/38.3，最大 60.9	请找出 Apex (Pass@1) 六个模型中的最高分。
+568	059	thinking/number	OK	high	82.8		Table1 r18：(85.9＋83.2＋79.3)/3=82.80，当前 82.8 数值等价	请计算 BrowseComp (Pass@1) 中 Gemini-3.1-Pro High、K2.6 Thinking、GLM-5.1 Thinking 三者平均分，保留两位小数。
+569	060	structure/json	OK	high	{"row_count":1,"col_count":9,"cells":[{"text":"Difficulty","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Category","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Agent Win","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"RAG Win","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Agent%","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"RAG%","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":0,"col":8,"rowspan":1,"colspan":1}]}		Table1 r0 九格与 extract 一致：Difficulty/Category/#/Agent Win/RAG Win/Tie/Agent%/RAG%/Tie%，仅 1 行	请恢复 60.pdf 中“Table 9”的表头行结构。
+570	060	extract/json_array	OK	high	[869,536,159,174]		Table1 r5（Total）c2-c5=869/536/159/174	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 9 Total 行的 #、Agent Win、RAG Win、Tie。
+571	060	extract/number	OK	high	16.2		Table2 r1c1=16.2（V4 Agentic Search 的 Tool Calls）	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 10 V4 Agentic Search 的 Tool Calls。
+572	060	extract/number	OK	high	10453		Table2 r2c2=10453（V4 Retrieval Augmented Search 的 Prefill tokens）	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 10 V4 Retrieval Augmented Search 的 Prefill tokens。
+573	060	extract/number	OK	high	289		Table3 r5c2=289（Objective Q&A Subtotal 的 # 列）	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Objective Q&A Subtotal 的 #。
+574	060	extract/number	OK	high	28.5		Table3 r13c6=28.5（Subjective Q&A Subtotal 的 V4%），非 r5c6=27.3	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Subjective Q&A Subtotal 的 V4%。
+575	060	extract/number	OK	high	61.5		Table3 r14c8=61.5（TOTAL 行 tie%）；c5 tie=588 为计数非百分比	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 TOTAL 行的 tie%。
+576	060	thinking/number	OK	high	377		Table1 r5：Agent Win 536 − RAG Win 159 = 377	请计算 Table 9 中 Total 行 Agent Win 与 RAG Win 的差值。
+577	060	thinking/number	OK	high	218		Table2 r1c3 1526 − r2c3 1308 = 218（Output tokens）	请计算 Table 10 中两种版本 Output tokens 的差值。
+578	060	thinking/number	OK	high	368		Table3 r14c3 269 ＋ r14c4 99 = 368（TOTAL 行 V4 win 与 V3.2 win）	请计算 Table 11 中 TOTAL 行 V4 win 和 V3.2 win 合计。
+579	061	structure/json	OK	high	{"row_count":2,"col_count":9,"cells":[{"text":"Category","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Subcategory","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Internal Evaluation (内部综合评估)","row":0,"col":3,"rowspan":1,"colspan":6},{"text":"DS win","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Gem win","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":8,"rowspan":1,"colspan":1}]}		extract 表头 2 行×9 列：前三列 rowspan=2、Internal Evaluation colspan=6、六个子列，逐格一致	请恢复 61.pdf 中“Table 12 中文功能写作评估”的表头行结构。
+580	061	extract/json_array	UNSURE	mid	["Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52]	["Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52] | [1349,879,436,34,65.16,32.32,2.52]	Table12 r11＝c1「Subtotal (小计)」+c2-c8 1349/879/436/34/65.16/32.32/2.52；题面未说是否含行标签，8 项/7 项两口径	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。
+581	061	extract/number	OK	high	73.29		Table12 r5c6=73.29（Email & Letter 的 DS%）	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Email & Letter (邮件书信) 的 DS%。
+582	061	extract/number	OK	high	98		Table12 r13c4=98（Ad Copy 的 Gem win）；r12c4=101 属 Social Media	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Media Writing 中 Ad Copy 的 Gem win。
+583	061	extract/number	OK	high	68		Table12 r23c3=68（Reflection 的 DS win）；r21c3=54 属 Congratulatory	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Everyday Writing 中 Reflection 的 DS win。
+584	061	extract/number	OK	high	40		Table12 r30c6=40.00（Dialogue 的 DS%）；c7 Gem%=60.00 为易混列	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Oral Writing 中 Dialogue 的 DS%。
+585	061	extract/number	OK	high	3170		Table12 r44c2=3170（Total 行的 # 列）	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Total (总计) 的 #。
+586	061	thinking/number	OK	high	188		Table12 r2c3 350 − r2c4 162 = 188（Report 的 DS win−Gem win）	请计算 Business Writing 中 Report 的 DS win 与 Gem win 差值。
+587	061	thinking/string	OK	high	Review (介绍评价)		Table12 Everyday 子类 DS%＝53.47/71.00/75.56/80.00/77.27，最高 r24 Review (介绍评价)	请找出 Everyday Writing 已列子类中 DS% 最高的子类。
+588	061	thinking/number	OK	high	642		Table12 r20c3 386 ＋ r20c4 256 = 642（Media Writing Subtotal）	请计算 Media Writing 的 Subtotal 中 DS win 与 Gem win 的合计。
+589	062	structure/json	OK	high	{"row_count":2,"col_count":14,"cells":[{"text":"Subcategory (文体)","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Instruction Following(指令遵循)","row":0,"col":2,"rowspan":1,"colspan":6},{"text":"Writing Quality (写作质量)","row":0,"col":8,"rowspan":1,"colspan":6},{"text":"DS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"DS","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":10,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":13,"rowspan":1,"colspan":1}]}		extract 表头 2 行×14 列：两列组各 colspan=6、组内 DS/Gem/Tie/DS%/Gem%/Tie%，逐格一致	请恢复 62.pdf 中“Table 13 中文创意写作评估”的表头行结构。
+590	062	extract/number	OK	high	836		Table13 r2c1=836（Fiction (小说故事) 的 #）；r3c1=662 属 General Fiction	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Fiction (小说故事) 的 #。
+591	062	extract/number	OK	high	26.67		Table13 r12c5=26.67（Lyrics 指令遵循 DS%）；写作质量组 DS% 在 c11=53.33	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Lyrics (歌词) 的指令遵循 DS%。
+592	062	extract/json_array	OK	high	[24,24,0]		Table13 r10c2/c3/c4=24/24/0（Classical Poetry 指令遵循 DS/Gem/Tie）	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Classical Poetry (古诗文) 的指令遵循 DS/Gem/Tie。
+593	062	extract/number	OK	high	76.79		Table13 r9c11=76.79（Writing Style 写作质量 DS%）；指令遵循组 c5=72.32	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Writing Style (文笔) 的写作质量 DS%。
+594	062	extract/number	OK	high	52.17		Table13 r15c6=52.17（General Narrative 指令遵循 Gem%）；写作质量组 c12=34.78	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：General Narrative (泛记叙文) 的指令遵循 Gem%。
+595	062	extract/json_array	OK	high	[4,2,0]		Table13 r17c8/c9/c10=4/2/0（Creative Writing 写作质量 DS/Gem/Tie）	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Creative Writing (创意写作) 的写作质量 DS/Gem/Tie。
+596	062	thinking/number	OK	high	515		Table13 r2c8 672 − r2c9 157 = 515（Fiction 写作质量 DS−Gem）	请计算 Fiction 的写作质量 DS win 与 Gem win 的差值。
+597	062	thinking/string	OK	high	Lyrics (歌词)		Table13 指令遵循 DS% 列 c5 遍历 r2-r19，仅 Lyrics 26.67＜30（Total 60.03 不计）	请找出指令遵循 DS% 低于 30% 的已列子类名称。
+598	062	thinking/number	OK	high	591		Table13 r4c2 253 ＋ r4c8 338 = 591（Fan Fiction 两处 DS win 之和）	请计算 Fan Fiction 的指令遵循 DS win 与写作质量 DS win 之和。
+599	063	structure/json	OK	high	{"row_count":1,"col_count":11,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Area (ha)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Species","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"% Area planted","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Mean annual rainfall (mm)","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"*Rain distrib.","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Pre-treatment (years)","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Forest age (years)","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Mean soil depth (m)","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"BFI","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Key references","row":0,"col":10,"rowspan":1,"colspan":1}]}		Table1 表头 r0 共 11 格，文本/row/col/rowspan/colspan 与 extract 逐格一致（含空首格、*Rain distrib.）	请恢复 63.pdf 中“Table 1 catchment site characteristics”的表头行结构。
+600	063	extract/number	OK	high	8700		Table1 Traralgon Ck (Vic) r1c1 Area=8700	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Traralgon Ck (Vic) 的 Area (ha)。
+601	063	extract/string	OK	high	P. radiata		Table1 Redhill (NSW) r2c2 Species=P. radiata	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Redhill (NSW) 的 Species。
+602	063	extract/number	OK	high	100		Table1 Pine Ck (Vic) r3c3 % Area planted=100	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Pine Ck (Vic) 的 % Area planted。
+603	063	extract/number	OK	high	0.64		Table1 Glendhu 2 (NZ) r5c9 BFI=0.64	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Glendhu 2 (NZ) 的 BFI。
+604	063	extract/number	OK	high	1504		Table1 Cathedral Peak 3 r7c4=1504（Cathedral Peak 2 r6c4=1436 未误取）	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Cathedral Peak 3 (SA) 的 Mean annual rainfall (mm)。
+605	063	extract/number	OK	high	17		Table1 Lambrechtbos B r9c6 Pre-treatment=17（Forest age r9c7=20 未误取）	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Lambrechtbos B (SA) 的 Pre-treatment years。
+606	063	thinking/number	OK	high	2940		1436(r6c4)+1504(r7c4)=2940	请计算 Cathedral Peak 2 与 Cathedral Peak 3 的 Mean annual rainfall 之和。
+607	063	thinking/string	OK	high	Lambrechtbos B (SA)		BFI 列 c9 最大 0.87，对应 Lambrechtbos B (SA)	请找出 BFI 最高的 catchment。
+608	063	thinking/number	OK	high	8673		8700(r1c1)−27(r10c1)=8673	请计算 Traralgon Ck 与 Biesievlei 的 Area (ha) 差值。
+609	064	structure/json	OK	high	{"row_count":2,"col_count":7,"cells":[{"text":"Catchment","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Rainfalla (mm)","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total flow reduction (%)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Low flow reduction (%)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Estimated from Fig. 4","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"Total flow reduction (%)b","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Low flow reduction (%)c","row":1,"col":6,"rowspan":1,"colspan":1}]}		Table5 表头 2 行 7 列，Estimated from Fig. 4 跨 c5-c6，逐格与 extract 一致	请恢复 64.pdf 中“Table 5”的表头行结构。
+610	064	extract/number	OK	high	21		Table5 Cathedral Peak 2 r2c1 Year=21	请从 64.pdf 的““Table 5”中提取：Cathedral Peak 2 的 Year。
+611	064	extract/number	OK	high	78		Table5 Lambrechtsbos B Published low flow c4=78（Estimated c6=63 未取）	请从 64.pdf 的“Table 5”中提取：Lambrechtsbos B 的 Published low flow reduction (%)。
+612	064	extract/number	OK	high	100		Table5 Redhill Estimated low flow c6=100	请从 64.pdf 的“Table 5”中提取：Redhill 的 Estimated low flow reduction (%)。
+613	064	extract/string	OK	high	1388 (+6)		Table5 Biesievlei r6c2 原文即 1388 (+6)	请从 64.pdf 的“Table 5”中提取：Biesievlei 的 Rainfall (mm)。
+614	064	extract/number	OK	high	69		Table5 Stewarts Ck 5 Published total c3=69	请从 64.pdf 的“Table 5”中提取：Stewarts Ck 5 的 Published total flow reduction (%)。
+615	064	extract/json_array	OK	mid	[32,35]		Table5 r9 Average reduction 行 Estimated 组 c5=32、c6=35	请从 64.pdf 的“Table 5”中提取：Average reduction 行的 Estimated total/low flow reduction。
+616	064	thinking/number	OK	mid	-9		Published total 66(r7c3)−Estimated total 75(r7c5)=−9，按题面先后顺序	请计算 Redhill 的 Published total flow reduction 与 Estimated total flow reduction 的差值。
+617	064	thinking/string	OK	high	Redhill		Published low flow 列 c4：48/53/34/78/62/100/空/<20，最大 100 在 Redhill	请找出 Published low flow reduction 最高的 catchment。
+618	064	thinking/number	OK	high	59.5		CP2 r2c5=57、CP3 r3c5=62（原文62d），(57+62)/2=59.5	请计算 Cathedral Peak 2 和 Cathedral Peak 3 的 Estimated total flow reduction 平均值。
+619	065	structure/json	OK	high	{"row_count":1,"col_count":6,"cells":[{"text":"盈利预测和财务指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}		Table1 表头 r0 共 6 格，文本与 extract 完全一致	请恢复 65.pdf 中“盈利预测和财务指标”的表头行结构。
+620	065	extract/number	OK	high	21021		Table1 营业收入 r1c3(2024E)=21021	请从 65.pdf 的“盈利预测和财务指标”中提取：2024E 营业收入(百万元)。
+621	065	extract/number	OK	high	2764		Table1 净利润 r3c4(2025E)=2764	请从 65.pdf 的“盈利预测和财务指标”中提取：2025E 净利润(百万元)。
+622	065	extract/number	OK	high	0.63		Table1 每股收益 r5c5(2026E)=0.63	请从 65.pdf 的“盈利预测和财务指标”中提取：2026E 每股收益（元）。
+623	065	extract/string	OK	high	15.5%		Table1 EBIT Margin r6c3(2024E)=15.5%	请从 65.pdf 的“盈利预测和财务指标”中提取：2024E EBIT Margin。
+624	065	extract/number	OK	high	8.4		Table1 市盈率 r8c2(2023)=8.4	请从 65.pdf 的“盈利预测和财务指标”中提取：2023 市盈率（PE）。
+625	065	extract/string	OK	mid	6.50 - 7.00 元		值在 Table2 基础数据 r2c1=6.50 - 7.00 元，与当前一致（空格属格式差异）	请从 65.pdf 的“盈利预测和财务指标”中提取：合理估值区间。
+626	065	thinking/number	OK	high	3580		24601(r1c5)−21021(r1c3)=3580 百万元	请计算 2024E 到 2026E 营业收入增加了多少百万元。
+627	065	thinking/number	OK	high	8163		2397+2764+3002=8163（Table1 净利润 r3 c3/c4/c5）	请计算 2024E、2025E、2026E 三年净利润合计。
+628	065	thinking/string	OK	high	2023		PE 行 r8：11.3/8.4/11.3/9.8/9.0，最低 8.4 对应 2023	请根据表格找出 2022-2026E 中 PE 最低的年份。
+629	066	structure/json	OK	high	{"row_count":1,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022A","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023A","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"2023H1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"2023H2","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"2024H1","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"2024H2","row":0,"col":9,"rowspan":1,"colspan":1}]}		图7 表头 r0 共 10 格（含空首格，2022A…2024H2），与 extract 逐格一致	请恢复 66.pdf 中“图7 盈利预测假设拆分表”的表头行结构。
+630	066	extract/json_array	OK	mid	[21021,22776,24601]		图7 收入金额 r1 c3/c4/c5=21021/22776/24601（表单位百万元）；若gold按亿元则为210.2/227.8/246.0	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后 2024-2026 年收入。
+631	066	extract/json_array	OK	mid	[220.2,247.7,275.3]		表内无前值行，取正文1「前值 220.2/247.7/275.3 亿元」，与当前一致	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：收入前值 2024-2026 年。
+632	066	extract/json_array	OK	high	["44.4%","44.6%","44.6%"]		毛利率 r13 c3/c4/c5=44.4%/44.6%/44.6%	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。
+633	066	extract/string	OK	high	22.6%		销售费用 r20c3(2024E)=22.6%，正文3 印证	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：销售费用率 2024E 调整后。
+634	066	extract/string	OK	high	12.1%		净利润率 r30c4(2025E)=12.1%，正文4 归母净利率印证	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利率 2025E 调整后。
+635	066	extract/json_array	OK	mid	[28.5,32.7,36.2]		表内无前值行，取正文「归母净利润前值 28.5/32.7/36.2 亿元」，与当前一致	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利润前值 2024-2026 年。
+636	066	thinking/number	OK	mid	29.3		前值 275.3−调整后 246.0=29.3 亿元；用 24601 得 29.29，属精度差异	请计算 2026E 调整后收入比前值低多少亿元。
+637	066	thinking/number	OK	mid	1.1		22.6%(r20c3)−21.5%(正文前值 2024E)=1.1 百分点	请计算 2024E 销售费用率调整后比前值高多少百分点。
+638	066	thinking/number	UNSURE	low	81.6	8163 | 81.6	口径分歧：表 r28 c3-c5 合计8163百万元；正文调整后24.0/27.6/30.0亿元合计81.6；题面未给单位	请计算 2024-2026 年调整后归母净利润合计。
+639	067	structure/json	OK	high	{"row_count":1,"col_count":6,"cells":[{"text":"关键财务与估值指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}		Table4 关键财务与估值指标表头 6 格与 extract 逐格一致	请恢复 67.pdf 中“关键财务与估值指标”的表头行结构。
+640	067	extract/number	OK	high	39270		资产负债表 资产总计 r10c5(2026E)=39270	请从 67.pdf 的“财务预测与估值”中提取：资产负债表中 2026E 资产总计。
+641	067	extract/number	OK	high	21021		利润表 营业收入 r1c3(2024E)=21021	请从 67.pdf 的“财务预测与估值”中提取：利润表中 2024E 营业收入。
+642	067	extract/number	OK	high	4897		利润表 销售费用 r4c4(2025E)=4897	请从 67.pdf 的“财务预测与估值”中提取：利润表中 2025E 销售费用。
+643	067	extract/number	OK	high	2155		现金流量表 净利润 r1c1(2022)=2155	请从 67.pdf 的“财务预测与估值”中提取：现金流量表中 2022 净利润。
+644	067	extract/number	OK	high	22388		资产负债表 负债合计 r18c5(2026E)=22388（21023+1365）	请从 67.pdf 的“财务预测与估值”中提取：2026E 负债合计。
+645	067	extract/number	OK	high	16050		资产负债表 股东权益 r20c2(2023)=16050（33713−17675+12）	请从 67.pdf 的“财务预测与估值”中提取：2023 股东权益。
+646	067	thinking/number	OK	high	16882		39270(r10c5)−22388(r18c5)=16882	请计算 2026E 资产总计减去负债合计。
+647	067	thinking/number	OK	high	3580		24601(利润表 r1c5)−21021(r1c3)=3580	请计算 2024E 到 2026E 营业收入增量。
+648	067	thinking/number	OK	high	13270		2155+2952+2397+2764+3002=13270（利润表 r15 c1-c5）	请计算 2022-2026E 归属于母公司净利润合计。
+649	068	structure/json	OK	high	{"row_count":2,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":5},{"text":"After Perturb","row":0,"col":6,"rowspan":1,"colspan":4},{"text":"dev","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":9,"rowspan":1,"colspan":1}]}		Table2 表头 2 行 10 列，Before 跨 5 列、After 跨 4 列，逐格与 extract 一致	请恢复 68.pdf 中“第一张表”的表头行结构。
+650	068	extract/number	OK	high	81.6		TABLEFORMERLARGE inter r11 Before test c2=81.6	请从 68.pdf 的“第一张表”中提取：TABLEFORMERLARGE inter 在 TABFACT Before Perturb 的 test。
+651	068	extract/number	OK	high	71.2		TAPASBASE r4 After Perturb test c6=71.2（Before c2=72.3 未取）	请从 68.pdf 的“第一张表”中提取：TAPASBASE 在 After Perturb 的 test。
+652	068	extract/number	OK	high	92.3		Eisenschlos et al. (2020) testsimple Before c3=92.3（After c7 为 –）	请从 68.pdf 的“第一张表”中提取：Eisenschlos et al. (2020) 的 testsimple。
+653	068	extract/number	OK	high	52.6		Table3 WTQ TABLEFORMERLARGE inter-sqa r10c2(test)=52.6	请从 68.pdf 的“第二张表”中提取：WTQ 表中 TABLEFORMERLARGE inter-sqa 的 test。
+654	068	extract/number	OK	high	49.9		Table3 WTQ TAPASLARGE inter-sqa r9c1(dev)=49.9	请从 68.pdf 的“第二张表”中提取：WTQ 表中 TAPASLARGE inter-sqa 的 dev。
+655	068	extract/number	OK	high	73.1		TABLEFORMERBASE inter r9 testcomplex c4=73.1（After c8 同为73.1）	请从 68.pdf 的“第一张表”中提取：TABFACT 中 TABLEFORMERBASE inter 的 testcomplex。
+656	068	thinking/number	OK	high	1.4		80.6(r10c2)−79.2(r10c6)=1.4	请计算 TABFACT 中 TAPASLARGE inter 的 Before Perturb test 与 After Perturb test 的差值。
+657	068	thinking/string	OK	high	TABLEFORMERLARGE inter-sqa		Table3 test 列最大 52.6（r10 TABLEFORMERLARGE inter-sqa），高于 50.4	请找出 WTQ 表中 test 最高的模型。
+658	068	thinking/number	OK	high	17.4		93.3(r11c7)−75.9(r11c8)=17.4	请计算 TABFACT 中 TABLEFORMERLARGE inter 的 After testsimple 与 After testcomplex 的差值。
+659	069	structure/json	OK	high	{"row_count":2,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"After Perturb","row":0,"col":4,"rowspan":1,"colspan":2},{"text":"ALL","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"SEQ","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"ALLd","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"ALL","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"VP","row":1,"col":5,"rowspan":1,"colspan":1}]}		extract Table1 表头9格逐格一致：r0c0空 rowspan2、Before Perturb colspan3、After Perturb colspan2，r1 为 ALL/SEQ/ALLd/ALL/VP	请恢复 69.pdf 中“Table 1 SQA perturbation results”的表头行结构。
+660	069	extract/number	OK	high	61.1		Table1 r6 TAPASBASE：Before ALL c1=61.1（inter 行 r10=67.5 已区分）	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE 的 Before ALL。
+661	069	extract/number	OK	high	66.7		Table1 r7 TABLEFORMERBASE：After ALL c4=66.7	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE 的 After ALL。
+662	069	extract/string	OK	high	15.1%		Table1 r8 TAPASLARGE：VP c5=15.1%（原表含%）	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASLARGE 的 VP。
+663	069	extract/number	OK	high	75.9		Table1 r13 TABLEFORMERLARGE inter：Before ALLd c3=75.9（74.5 属 Liu r5）	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERLARGE inter 的 Before ALLd。
+664	069	extract/number	OK	high	61		Table1 r10 TAPASBASE inter：After ALL c4=61.0，61 与 61.0 数值等价	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE inter 的 After ALL。
+665	069	extract/string	OK	high	0.1%		Table1 r11 TABLEFORMERBASE inter：VP c5=0.1%	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE inter 的 VP。
+666	069	thinking/number	OK	high	6.3		TAPASLARGE r8：Before ALL 66.8 − After ALL 60.5 = 6.3	请计算 TAPASLARGE 的 Before ALL 与 After ALL 差值。
+667	069	thinking/string	OK	high	TAPASLARGE		VP 列 c5 最大 15.1%（r8 TAPASLARGE），次高 14.3%（r10）	请找出表中 VP 最高的模型。
+668	069	thinking/number	OK	high	0.1		TABLEFORMERLARGE inter r13：Before ALL 72.4 − After ALL 72.3 = 0.1	请计算 TABLEFORMERLARGE inter 的 Before ALL 与 After ALL 差值。
+669	070	structure/json	OK	high	{"row_count":1,"col_count":5,"cells":[{"text":"Method","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"GPU","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"MDE/s¹","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"FPS²","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Error³","row":0,"col":4,"rowspan":1,"colspan":1}]}		extract Table1 表头5格一致：Method/GPU/MDE/s¹/FPS²/Error³ 各 1行1列，无合并	请恢复 70.pdf 中“Table II real-time stereo matching methods”的表头行结构。
+670	070	extract/string	OK	high	GeForce GTX 680		Table1 r1 Our Method c1=GeForce GTX 680	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：Our Method 使用的 GPU。
+671	070	extract/number	OK	high	5.55		Table1 r2 CostFilter [10] c4=5.55	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：CostFilter [10] 的 Error。
+672	070	extract/number	OK	high	46		Table1 r4 RealtimeBFV [8] c3=46	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealtimeBFV [8] 的 FPS。
+673	070	extract/number	OK	high	194.8		Table1 r6 ESAW [6] c2=194.8	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：ESAW [6] 的 MDE/s。
+674	070	extract/string	OK	high	Quadro FX 5800		Table1 r8 DCBGrid [19] c1=Quadro FX 5800	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：DCBGrid [19] 的 GPU。
+675	070	extract/number	OK	high	9.82		Table1 r7 RealTimeGPU [5] c4=9.82	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealTimeGPU [5] 的 Error。
+676	070	thinking/number	OK	high	157.8		MDE/s 列 c2：Our Method 215.7 − CostFilter 57.9 = 157.8	请计算 Our Method 与 CostFilter 的 MDE/s 差值。
+677	070	thinking/string	OK	high	Our Method		FPS 列 c3 最大 90（Our Method r1），次高 ESAW 79	请找出 FPS 最高的方法。
+678	070	thinking/number	OK	high	5.35		Error 列 c4：最高 DCBGrid 10.90 − 最低 CostFilter 5.55 = 5.35	请计算表中 Error 最低值和最高值的差值。
+679	071	structure/json	OK	high	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}		与 extract 4 行表头 29 格完全一致（合金牌号 rowspan4、化学成分 colspan23、杂质 colspan7）	请恢复 71.pdf 中“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”的表头行结构。
+680	071	extract/string	OK	high	GB/T 3620.1—2016		extract 其他文字：右上角标准号 GB/T 3620.1—2016，答案同值	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：右上角标准号。
+681	071	extract/json_array	OK	high	[0.15,0.10,0.03,0.015,0.15]		TA0 r4 杂质列 c18–c22=0.15/0.10/0.03/0.015/0.15，顺序 Fe、C、N、H、O	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA0 的杂质 Fe、C、N、H、O。
+682	071	extract/string	OK	high	4.0~5.5		TA6 r18 c3（主要成分 Al）=4.0~5.5	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA6 的 Al 范围。
+683	071	extract/string	OK	high	Ti-8Al-1Mo-1V		TA11 r26 c1 名义化学成分=Ti-8Al-1Mo-1V	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA11 的名义化学成分。
+684	071	extract/string	OK	high	4.0~6.0		TA14 r30 c10（Zr）=4.0~6.0	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA14 的 Zr 范围。
+685	071	extract/string	OK	high	表1 工业纯钛、α型和近α型钛合金牌号和化学成分		extract 其他文字：左侧竖排表名=表1 工业纯钛、α型和近α型钛合金牌号和化学成分	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：表格左侧竖排标题。
+686	071	thinking/number	OK	high	0.3		TA0 杂质 Fe c18=0.15 + O c22=0.15 = 0.30，0.3 等价	请计算 TA0 的杂质 Fe 和 O 限值之和。
+687	071	thinking/string	OK	high	No		TA14 r30 主要成分 Cu c9=「—」，名义成分亦无 Cu，故 No	请判断 TA14 的主要成分中是否包含 Cu。
+688	071	thinking/string	OK	high	杂质，不大于		r1c18 列组「杂质，不大于」colspan7，覆盖 c18–c24 的 Fe、C、N、H、O	请找出该页表头中横跨 Fe、C、N、H、O 的上级栏目名称。
+689	072	structure/json	UNSURE	mid	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]} | {"row_count":4,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}	表1（续）4×25 表头与 extract 完全一致；题面另含表2（4×20，主要成分11列含Cr），取表口径未决	请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。
+690	072	extract/number	OK	high	2		extract 其他文字：第1页页码4、第2页页码5，本 PDF 共 2 页	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：PDF 页数。
+691	072	extract/string	OK	high	GB/T 3620.1—2016		extract 其他文字：第1页右上角标准号 GB/T 3620.1—2016	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右上角标准号。
+692	072	extract/string	OK	high	表1（续）		extract 其他文字：第1页左侧竖排表名=表1（续）	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页左侧竖排表名。
+693	072	extract/string	OK	high	表2 β型和近β型钛合金牌号及化学成分		extract 其他文字：第1页右侧竖排表名=表2 β型和近β型钛合金牌号及化学成分	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右侧竖排表名。
+694	072	extract/string	OK	high	Ti-5Mo-5V-8Cr-3Al		Table2 r4 TB2 c1=Ti-5Mo-5V-8Cr-3Al	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB2 的名义化学成分。
+695	072	extract/string	OK	high	3.0~4.5		Table2 r6 TB4 c3（Al）=3.0~4.5	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB4 的 Al 范围。
+696	072	thinking/string	OK	high	Yes		第1页上半为表1（续），下半为表2（TB2–TB4），故 Yes	请判断 72.pdf 中是否同时出现表1续表和表2。
+697	072	thinking/number	OK	high	4		TB2 主要成分非「—」4 项：Al 2.5~3.5、V 4.7~5.7、Cr 7.5~8.5、Mo 4.7~5.7	请计算 TB2 的主要元素种类数（不含 Ti）。
+698	072	thinking/string	OK	high	TB4		Table2 V 列 c5：TB4=9.0~10.5（TB2 4.7~5.7、TB3 7.5~8.5）	请从第1页右侧表2中找出 V 范围为 9.0～10.5 的牌号。
+699	073	structure/json	OK	high	{"row_count":4,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}		与 extract 4×20 表头 24 格一致（主要成分11列含Cr、杂质 c13 colspan7）	请恢复 73.pdf 中“表2（续）”的表头行结构。
+700	073	thinking/number	OK	high	13		表2（续）数据行 TB5–TB17 共 13 行	请从 73.pdf 的“表2（续）”中一共分析了多少种材料
+701	073	extract/string	OK	high	1.6~2.2		TB6 r5 主要成分 Fe c7=1.6~2.2，杂质 Fe c13=「—」	请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。
+702	073	extract/string	OK	high	TB8		杂质 Fe+C+N+H+O 求和：TB8=0.40+0.05+0.05+0.015+0.17=0.685 最高（TB7=0.645）	请从 73.pdf 的“表2（续）”中那种合金的杂质含量最多
+703	073	extract/string	UNSURE	mid	1	1 | 2	Zr 列仅 TB9=3.5~4.5、TB17=0.5~2.5；整体>1.5 计1（TB9），按区间上限>1.5 计2	请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？
+704	073	extract/string	OK	high	2.5~3.5、2.6~3.4、—、2.5~3.5、3.0~4.0、2.5~3.5、—、—、3.0~4.5、—、3.5~4.5、2.5~3.5、3.5~5.5		Al 列 c3 TB5–TB17 共13格逐格一致（TB7/TB11/TB12/TB14 为「—」）	请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。
+705	073	extract/string	OK	high	8		Mo c10>0.5 共8行：TB7/TB8/TB9/TB10/TB11/TB15/TB16/TB17（TB9 3.5~4.5 起）	请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?
+706	073	thinking/string	OK	high	Yes		第1页含表2（续）+表3，第2页表3（续），同属 GB/T 3620.1—2016，故 Yes	请判断 73.pdf 是否跨页展示同一标准中的多个表格。
+707	073	thinking/number	OK	high	4		页数2 × 第1页可见主表2张（表2（续）、表3）= 4	请计算该 PDF 的页数与第1页可见主表数量的乘积。
+708	073	thinking/string	OK	high	Nb		TB14 r13：Nb c9=42.0~47.0 为唯一大值，其余≤0.03/「—」（Ti 为余量）	请从 73.pdf 的““表2（续）”中TB14中含量最多的元素？
+709	074	structure/json	OK	high	{"row_count":3,"col_count":4,"cells":[{"text":"Invoice #123456789","row":0,"col":0,"rowspan":1,"colspan":3},{"text":"14 January 2025","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Pay to: Acme Billing Co. 123 Main St. Cityville, NA 12345","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Customer: John Smith 321 Willow Way Southeast Northwesternshire, MA 54321","row":1,"col":2,"rowspan":1,"colspan":2},{"text":"Name / Description","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Qty.","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"@","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Cost","row":2,"col":3,"rowspan":1,"colspan":1}]}		与 extract 前3行8格表头一致（Invoice cs3、Pay to cs2/Customer cs2、4列名）	请恢复 74.jpg 中“A complex table invoice”的表头行结构。
+710	074	extract/string	OK	high	123456789		r0c0「Invoice #123456789」取编号 123456789	请从 74.jpg 的“A complex table invoice”中提取：Invoice 编号。
+711	074	extract/string	OK	high	14 January 2025		r0c3「14 January 2025」	请从 74.jpg 的“A complex table invoice”中提取：发票日期。
+712	074	extract/string	OK	high	Acme Billing Co.		r1c0「Pay to: Acme Billing Co. …」中公司名 Acme Billing Co.	请从 74.jpg 的“A complex table invoice”中提取：Pay to 公司名称。
+713	074	extract/string	OK	high	John Smith		r1c2「Customer: John Smith …」中姓名 John Smith	请从 74.jpg 的“A complex table invoice”中提取：Customer 姓名。
+714	074	extract/json_array	OK	high	[1000,0.01,10.00]		r3 Paperclips：Qty c1=1000、@ c2=0.01、Cost c3=10.00	请从 74.jpg 的“A complex table invoice”中提取：Paperclips 的 Qty、单价、Cost。
+715	074	extract/string	OK	high	$ 118.80		r7c3 Grand Total=「$ 118.80」，答案同值	请从 74.jpg 的“A complex table invoice”中提取：Grand Total。
+716	074	thinking/number	OK	high	110		Paperclips 10.00 + Staples (box) 100.00 = 110.00	请计算 Paperclips 和 Staples (box) 的 Cost 合计。
+717	074	thinking/number	OK	high	110		Tax 8.80 ÷ 8% = 110.00，与 Subtotal r5c3=110.00 相符	请计算 8% 税额对应的 Subtotal。
+718	074	thinking/number	OK	high	118.8		Subtotal 110.00 + Tax 8.80 = 118.80，118.8 等价	请根据 Subtotal 与 Tax 计算 Grand Total。
+719	075	structure/json	OK	high	{"row_count":3,"col_count":13,"cells":[{"text":"Common","row":0,"col":0,"rowspan":3,"colspan":1},{"text":"Common Stock","row":0,"col":1,"rowspan":1,"colspan":4},{"text":"Investor Rounds","row":0,"col":5,"rowspan":1,"colspan":6},{"text":"Exit","row":0,"col":11,"rowspan":1,"colspan":2},{"text":"Founders' Shares","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Stock Options","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Round 1","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"Round 2","row":1,"col":8,"rowspan":1,"colspan":3},{"text":"$20000000","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Multiple","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"","row":2,"col":12,"rowspan":1,"colspan":1}]}		075 Table1 表头 r0-r2 共22格与extract逐格一致（Common rowspan3、Exit下$20000000/Multiple各colspan1、r2c11-12为空）	请恢复 75.jpg 中“Pro Forma Capitalization Table”的表头行结构。
+720	075	extract/number	OK	high	100000		Table2 r2 'Stk Options' 右邻 r2c1=100000，与Table1 r7c3同值	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Stock Options 变量值。
+721	075	extract/string	OK	high	$750000		Table2 r1 'Round 1 Premoney Valuation' 右邻 r1c3='$750000'	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Premoney Valuation。
+722	075	extract/string	OK	high	$250000		Table2 r2c3='$250000'（Round 1 Raise 右邻）	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Raise。
+723	075	extract/string	OK	high	$3000000		Table2 r1c5='$3000000'（Round 2 Premoney value 右邻）	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Premoney value。
+724	075	extract/string	OK	high	$1000000		Table2 r2c5='$1000000'（Round 2 Raise 右邻）	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Raise。
+725	075	extract/number	OK	high	888889		Table1 r15 Total c9=888889（Round 2 Shares 列），666667+222222勾稽	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Total 行 Round 2 Shares。
+726	075	thinking/number	OK	high	1000000		Table1 r17 Post-money Valuation c5='$1000000'，750000+250000=1000000	请计算 Round 1 的 Post-money Valuation。
+727	075	thinking/number	OK	high	9000000		Table1 r6 Total Founders c11='$9000000'（Exit 金额列）	请计算 Total Founders 在 Exit 列的金额。
+728	075	thinking/number	OK	high	20000000		r8 Total Common c11=11250000 加 r14 Total Investor Rounds c11=8750000 得 20000000，等于r15c11	请计算 Total Common Exit 与 Total Investor Rounds Exit 的合计。
+729	076	structure/json	OK	high	{"row_count":2,"col_count":2,"cells":[{"text":"Income Statement:","row":0,"col":0,"rowspan":1,"colspan":2},{"text":"Revenue:","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Year 1","row":1,"col":1,"rowspan":1,"colspan":1}]}		076 表头2行：r0 'Income Statement:' colspan2，r1 'Revenue:'+'Year 1'，与extract表头行数=2逐格一致	请恢复 76.jpg 中“Simple Income Statement”的表头行结构。
+730	076	extract/number	OK	high	900		r2 '(+) Online Courses:' c1=900	请从 76.jpg 的“Simple Income Statement”中提取：Online Courses Revenue。
+731	076	extract/number	OK	high	100		r3 '(+) Resume/CV Editing and Coaching:' c1=100	请从 76.jpg 的“Simple Income Statement”中提取：Resume/CV Editing and Coaching Revenue。
+732	076	extract/number	OK	high	1000		r4 Total Revenue: c1=1000，900+100勾稽	请从 76.jpg 的“Simple Income Statement”中提取：Total Revenue。
+733	076	extract/number	OK	high	-100		r8 Total COGS c1='(100)'，按extract括号为负得-100	请从 76.jpg 的“Simple Income Statement”中提取：Total Cost of Goods Sold (COGS)。
+734	076	extract/number	OK	high	200		r19 Operating Income: c1=200，900-700勾稽	请从 76.jpg 的“Simple Income Statement”中提取：Operating Income。
+735	076	extract/string	OK	high	15.0%		r26 Net Income Margin c1='15.0%'，逐字一致	请从 76.jpg 的“Simple Income Statement”中提取：Net Income Margin。
+736	076	thinking/number	OK	high	900		1000-100=900，等于r12 Total Gross Profit c1=900	请计算 Total Revenue 减 Total COGS 后的 Total Gross Profit。
+737	076	thinking/number	OK	high	-700		r15-17为(300)/(250)/(150)，按extract负值口径合计-700，等于r18 '(700)'	请计算 Sales & Marketing、Research & Development、General & Administrative 三项经营费用合计。
+738	076	thinking/string	OK	high	15.0%		150/1000=0.15即15.0%，与r26印值15.0%一致	请用 Net Income 除以 Total Revenue 计算净利率。
+739	077	structure/json	UNSURE	mid	{"row_count":1,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]}	{"row_count":1,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]} | {"row_count":1,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2020","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2019","row":0,"col":3,"rowspan":1,"colspan":1}]}	题面/hint为文档级名，77含三表：Balance Sheets表头1×3（当前，与Table1 r0全一致），Income Statement/Cash Flows为1×4（空加2021/2020/2019），所指表未定	请恢复 77.pdf 中“Monster Beverage consolidated financial statements”的表头行结构。
+740	077	extract/number	OK	high	7804784		Table1 r16 Total Assets c1(2021)=7804784	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2021 Total Assets。
+741	077	extract/number	OK	high	749988		Table1 r25 Total current liabilities c2(2020)=749988，六项和勾稽	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2020 Total current liabilities。
+742	077	extract/number	OK	high	5541352		Table2 r1 NET SALES c1(2021)=5541352	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2021 NET SALES。
+743	077	extract/number	OK	high	2.03		Table2 r12 Diluted（每股）c3(2019)=2.03，非r15加权股数546608	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2019 Diluted EPS。
+744	077	extract/number	OK	high	1155741		Table3 r22 Net cash provided by operating activities c1(2021)=1155741	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2021 Net cash provided by operating activities。
+745	077	extract/number	OK	high	797957		Table3 r39 end of year c3(2019)=797957（r38c2同为2020期初值）	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year。
+746	077	thinking/number	OK	high	1602068		Table1 r16c1-c2：7804784-6202716=1602068	请计算 2021 Total Assets 与 2020 Total Assets 的差值。
+747	077	thinking/number	OK	high	3108513		Table2 r1-r2 c1：5541352-2432839=3108513，等于r3 GROSS PROFIT	请计算 2021 NET SALES 减 2021 COST OF SALES。
+748	077	thinking/number	OK	high	3894904		Table2 r9：1377475+1409594+1107835=3894904	请计算 2021、2020、2019 三年 NET INCOME 合计。
+749	078	structure/json	OK	high	{"row_count":2,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}		078 表头2行与extract一致：r0c0空rowspan2、'Year Ended December 31,' colspan3、r1 2015/2016/2017	请恢复 78.png 中“Amazon consolidated statements of operations”的表头行结构。
+750	078	extract/number	OK	high	118573		r2 Net product sales c3(2017)=118573	请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Net product sales。
+751	078	extract/number	OK	high	41322		r3 Net service sales c2(2016)=41322	请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net service sales。
+752	078	extract/number	OK	high	107006		r4 Total net sales c1(2015)=107006	请从 78.png 的“Amazon consolidated statements of operations”中提取：2015 Total net sales。
+753	078	extract/number	OK	high	111934		r6 Cost of sales c3(2017)=111934	请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Cost of sales。
+754	078	extract/number	OK	high	2371		r21 Net income c2(2016)=2371	请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net income。
+755	078	extract/number	OK	high	6.15		r23 Diluted earnings per share c3(2017)=6.15	请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Diluted earnings per share。
+756	078	thinking/number	OK	high	4106		r4c3-r12c3：177866-173760=4106	请计算 2017 Total net sales 减 2017 Total operating expenses。
+757	078	thinking/number	OK	high	6000		r21c1-c3：596+2371+3033=6000	请计算 2015-2017 三年 Net income 合计。
+758	078	thinking/number	OK	high	59280		r2c3-r3c3：118573-59293=59280	请计算 2017 Net product sales 与 Net service sales 的差值。
+759	079	structure/json	OK	high	{"row_count":2,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}		079 表头2行与extract一致：r0c0空rowspan2、'Year Ended December 31,' colspan3、r1年度列	请恢复 79.png 中“Amazon consolidated statements of cash flows”的表头行结构。
+760	079	extract/number	OK	high	14557		r2 BEGINNING OF PERIOD c1(2015)=14557	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2015 beginning cash and cash equivalents。
+761	079	extract/number	OK	high	18434		r17 经营净额 c3(2017)=18434	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by operating activities。
+762	079	extract/number	OK	high	-7756		r23 Purchases of marketable securities c2(2016)='(7756)'转-7756	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2016 Purchases of marketable securities。
+763	079	extract/number	OK	high	-27819		r24 投资净额 c3(2017)='(27819)'转-27819	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash used in investing activities。
+764	079	extract/number	OK	high	9860		r30 筹资净额 c3(2017)=9860	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by financing activities。
+765	079	extract/number	OK	high	20522		r33 END OF PERIOD c3(2017)=20522	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 ending cash and cash equivalents。
+766	079	thinking/number	OK	high	1188		r33c3-r2c3：20522-19334=1188，等于r32c3	请计算 2017 期末现金减期初现金。
+767	079	thinking/number	OK	high	1642		r37c1-c3：273+412+957=1642	请计算 2015-2017 三年 Cash paid for income taxes 合计。
+768	079	thinking/number	UNSURE	mid	23765	23765 | -3789	r22c3=9988，r23c3='(13777)'；括号取负则9988-(-13777)=23765（当前），按绝对值口径9988-13777=-3789，符号口径未决	请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。
+769	080	thinking/number	OK	mid	45		Balance Cash(r16)与Closing Cash Balance(r45)六年度值一致；extract行号0基为45（1基46）	请恢复 80.png 中 Balance 表的 Cash 行，对应在 CashFlow 表的哪一行？
+770	080	extract/number	OK	high	181210		r45 Closing Cash Balance c2(2013)=181210	请从 80.png 的“Historical Results financial statements”中提取：2013 Closing Cash Balance。
+771	080	extract/number	OK	high	158311		r2 Revenue c6(2017)=158311	请从 80.png 的“Historical Results financial statements”中提取：2017 Revenue。
+772	080	extract/number	OK	high	2474		r13 Net Earnings c1(2012)=2474（r32同值）	请从 80.png 的“Historical Results financial statements”中提取：2012 Net Earnings。
+773	080	extract/number	OK	high	295951		r20 Total Assets c5(2016)=295951	请从 80.png 的“Historical Results financial statements”中提取：2016 Total Assets。
+774	080	extract/number	OK	high	37505		r35 Cash from Operations c3(2014)=37505	请从 80.png 的“Historical Results financial statements”中提取：2014 Cash from Operations。
+775	080	extract/number	OK	high	293627		r28 Shareholder's Equity c6(2017)=293627；r25同名分区行六列均为空	请从 80.png 的“Historical Results financial statements”中提取：2017 Shareholder’s Equity。
+776	080	thinking/number	OK	high	99736		158311-58575=99736，等于r4 Gross Profit c6	请计算 2017 Revenue 减 2017 COGS。
+777	080	thinking/number	OK	high	13239		r45c2-c1：181210-167971=13239，等于r43c2	请计算 2013 Closing Cash Balance 与 2012 Closing Cash Balance 的差值。
+778	080	thinking/string	OK	high	2017		r13 2012-2017依次2474/11791/21075/26713/28227/33346，最高2017	请找出 2012-2017 年 Net Earnings 最高的年份。
+779	081	structure/json	OK	high	{"row_count":2,"col_count":5,"cells":[{"text":"SCHOOL","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"BOARD","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"CLASSES","row":0,"col":2,"rowspan":1,"colspan":3},{"text":"CLASS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"STRENGTH","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"SPORTS","row":1,"col":4,"rowspan":1,"colspan":1}]}		Table1 表头 row0-1 共 5 列：SCHOOL/BOARD rowspan=2，CLASSES colspan=3 下辖 CLASS/STRENGTH/SPORTS，逐格与 extract 一致	请恢复 81.png 中“School board classes table”的表头行结构。
+780	081	extract/string	OK	high	CBSE		Table1 r2c1 ABC Public School 的 BOARD=CBSE（rowspan=2 覆盖 XI/XII 两行），一致	请从 81.png 的“School board classes table”中提取：ABC Public School 的 Board。
+781	081	extract/number	OK	high	65		Table1 r2c3 ABC/XI/STRENGTH=65，一致	请从 81.png 的“School board classes table”中提取：ABC Public School XI 的 Strength。
+782	081	extract/string	OK	high	Sports facility is not available for this class		Table1 r3c4 ABC/XII/SPORTS=Sports facility is not available for this class，逐字一致	请从 81.png 的“School board classes table”中提取：ABC Public School XII 的 Sports。
+783	081	extract/number	OK	high	45		Table1 r4c3 XYZ/X/STRENGTH=45，一致	请从 81.png 的“School board classes table”中提取：XYZ Public School X 的 Strength。
+784	081	extract/number	OK	high	82		Table1 r6c3 XYZ/XII/STRENGTH=82；r4c3 的 45 属 X 班，未跨行误取，一致	请从 81.png 的“School board classes table”中提取：XYZ Public School XII 的 Strength。
+785	081	extract/string	OK	high	Sports facility is available for this class		Table1 r5c4 XYZ/XI/SPORTS=Sports facility is available for this class，一致	请从 81.png 的“School board classes table”中提取：XYZ Public School XI 的 Sports。
+786	081	thinking/number	OK	high	105		65(r2c3)+40(r3c3)=105，ABC 仅 XI/XII 两班，算术正确	请计算 ABC Public School 两个班级的 Strength 合计。
+787	081	thinking/number	OK	high	165		45(r4c3)+38(r5c3)+82(r6c3)=165，XYZ 为 X/XI/XII 三班，算术正确	请计算 XYZ Public School 三个班级的 Strength 合计。
+788	081	thinking/string	OK	high	XYZ Public School XII		全表 STRENGTH 最大 82 位于 r6 XYZ Public School/XII，次高 65(ABC XI)，判定正确	请找出 Strength 最大的学校和班级。
+789	082	structure/json	OK	high	{"row_count":2,"col_count":12,"cells":[{"text":"序号","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"项目编码","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"项目名称","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"项目特征描述","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"计量单位","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"工程量","row":0,"col":5,"rowspan":2,"colspan":1},{"text":"综合单价(元)","row":0,"col":6,"rowspan":2,"colspan":1},{"text":"合价(元)","row":0,"col":7,"rowspan":2,"colspan":1},{"text":"其中","row":0,"col":8,"rowspan":1,"colspan":3},{"text":"备注","row":0,"col":11,"rowspan":2,"colspan":1},{"text":"人工费","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"机械费","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"管理费","row":1,"col":10,"rowspan":1,"colspan":1}]}		Table1 表头 row0-1 共 12 列，「其中」colspan=3 下辖人工费/机械费/管理费，其余列 rowspan=2，逐格一致	请恢复 82.png 中“表1-2 分部分项工程量清单及计价表（号清单）”的表头行结构。
+790	082	extract/string	OK	high	表1-2 分部分项工程量清单及计价表（ 号清单）		其他文字：标题「表1-2 分部分项工程量清单及计价表（ 号清单）」，含括号内空格，逐字一致	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：表格标题。
+791	082	extract/string	OK	high	第 7 页 共 10 页		其他文字：表头上方右侧页码「第 7 页 共 10 页」（第 8 页为底部续页表头），一致	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：页码标识。
+792	082	extract/string	OK	high	现浇构件钢筋		Table1 r2 序号24 项目名称=现浇构件钢筋（特征 HRB400），一致	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的项目名称。
+793	082	extract/number	OK	high	2.238		Table1 r2c5 序号24 工程量=2.238（单位 t），一致	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的工程量。
+794	082	extract/string	OK	high	塑料管		Table1 r7 序号28 项目名称=塑料管，一致	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号28的项目名称。
+795	082	extract/number	OK	high	82809		Table1 r6「污水」小计行 c7 合价=82809，一致	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：污水小计行的合价。
+796	082	thinking/number	OK	high	12786		合价 10260(r2)+619(r3)+1329(r4)+578(r5)=12786，未误含小计 82809，正确	请计算序号24、25、26、27 四行合价合计。
+797	082	thinking/number	OK	high	16196		污水小计 r6：人工费 12403(c8)+机械费 3793(c9)=16196，正确	请计算污水小计行人工费与机械费之和。
+798	082	thinking/string	OK	high	污水		Table1 r6 仅名称列有值「污水」，其余序号/编码/工程量等列空，分组小计行判定正确	请找出显示在名称列中作为分组小计的类别名称。
+799	083	structure/json	OK	high	{"row_count":2,"col_count":7,"cells":[{"text":"Form name","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"A","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"B","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total fields (X = A × B)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Fields with errors (Y)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Error rate* (Y/X) × 100 (%)","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"X/Y","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"%age","row":1,"col":6,"rowspan":1,"colspan":1}]}		Table1 表头 row0-1 共 7 列，Error rate colspan=2 下辖 X/Y 与 %age，其余 rowspan=2，逐格一致	请恢复 83.png 中“The Error Rate on Different Forms”的表头行结构。
+800	083	extract/number	OK	high	35184		Table1 r3 Breast pathology c3 Total fields=35184（48×733），一致	请从 83.png 的“The Error Rate on Different Forms”中提取：Breast pathology 的 Total fields。
+801	083	extract/number	OK	high	2		Table1 r4 Clinical follow-up c4 Fields with errors=2，一致	请从 83.png 的“The Error Rate on Different Forms”中提取：Clinical follow-up 的 Fields with errors。
+802	083	extract/number	OK	high	0.26		Table1 r5 Patient consent c6 %age=0.26；c5 X/Y=0.0026 未混列，一致	请从 83.png 的“The Error Rate on Different Forms”中提取：Patient consent 的 %age。
+803	083	extract/number	OK	high	20		Table1 r7 Demographics c1 A=20，一致	请从 83.png 的“The Error Rate on Different Forms”中提取：Demographics 的 A。
+804	083	extract/number	OK	high	63		Table1 r8 Specimen accession c4 Fields with errors=63，一致	请从 83.png 的“The Error Rate on Different Forms”中提取：Specimen accession 的 Fields with errors。
+805	083	extract/number	OK	high	81714		Table1 r9 Total 行 c3 Total fields=81714，一致	请从 83.png 的“The Error Rate on Different Forms”中提取：Total 行的 Total fields。
+806	083	thinking/number	OK	high	201		188(r3)+2(r4)+11(r5)=201，均为 High Risk Errors 三个子项的 c4 值，正确	请计算 High Risk Errors 三个子项的 Fields with errors 合计。
+807	083	thinking/number	OK	high	25636		6960(r7)+18676(r8)=25636，均为 Low Risk Errors 两个子项的 c3 值，正确	请计算 Low Risk Errors 两个子项的 Total fields 合计。
+808	083	thinking/string	OK	high	Breast pathology		c6 %age 各表单 0.53/0.01/0.26/0.13/0.34，最大 0.53=Breast pathology（Total 0.33 非表单），正确	请找出 %age 最高的表单名称。
+809	084	structure/json	OK	high	{"row_count":1,"col_count":12,"cells":[{"text":"Chemical name","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"International number","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Vendor","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Resistance index","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Density g/m³","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Viscosity m²/s","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Freezing point °C","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Packaging","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Pack size","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Unit","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Price $","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Last update","row":0,"col":11,"rowspan":1,"colspan":1}]}		Table1 表头 1 行 12 列，单位并入列名（Density g/m³、Viscosity m²/s 等），与 extract 逐格一致	请恢复 84.png 中“Catalog of chemicals”的表头行结构。
+810	084	extract/string	OK	high	Formosa		Table1 r5 Ferric Nitrate c2 Vendor=Formosa，一致	请从 84.png 的“Catalog of chemicals”中提取：Ferric Nitrate 的 Vendor。
+811	084	extract/number	OK	high	4535.26		Table1 r6 n-Pentane c4 Density g/m³=4535.26，一致	请从 84.png 的“Catalog of chemicals”中提取：n-Pentane 的 Density。
+812	084	extract/number	OK	high	250		Table1 r7 Glycol Ether PM c8 Pack size=250.00，当前 250 仅尾零格式差异（单位 kg 在 c9），不判错	请从 84.png 的“Catalog of chemicals”中提取：Glycol Ether PM 的 Pack size。
+813	084	extract/string	OK	high	LG Chem.		Table1 r9 Zinc Oxide USP c2 Vendor=LG Chem.，一致	请从 84.png 的“Catalog of chemicals”中提取：Zinc Oxide USP 的 Vendor。
+814	084	extract/number	OK	high	95.91		Table1 r10 Ortho-Dichlorobenzene c5 Viscosity=95.91，一致	请从 84.png 的“Catalog of chemicals”中提取：Ortho-Dichlorobenzene 的 Viscosity。
+815	084	extract/string	OK	high	April 25, 2017		Table1 r14 Phosphoric Acid 85% c11 Last update=April 25, 2017，一致	请从 84.png 的“Catalog of chemicals”中提取：Phosphoric Acid 85% 的 Last update。
+816	084	thinking/number	OK	high	4899.3		364.04(r5c4)+4535.26(r6c4)=4899.30，当前 4899.3 为尾零格式差异，数值正确	请计算 Ferric Nitrate 的 Density 与 n-Pentane 的 Density 之和。
+817	084	thinking/string	UNSURE	mid	Stearalkonium Chloride, Guar Gum	Stearalkonium Chloride, Guar Gum | Stearalkonium Chloride	c3 最大值 0.9658 并列两行：r8 Stearalkonium Chloride 与 r13 Guar Gum；gold 取单名或全部无法由 extract 确定	请找出可见行中 Resistance index 最高的化学品。
+818	084	thinking/number	OK	high	205		105.00(r10c8)+100.00(r11c8)=205.00，当前 205 为尾零格式差异，数值正确	请计算 Ortho-Dichlorobenzene 的 Pack size 与 Ethoxylated Fatty Acid 的 Pack size 合计。
+819	085	structure/json	OK	high	{"row_count":1,"col_count":9,"cells":[{"text":"Chemicals by producer","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Status","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Planned MT","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Produced MT","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Ordered MT","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Sold, Europe M$","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Sold, Asia M$","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Sold, Americas M$","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Sold, Total M$","row":0,"col":8,"rowspan":1,"colspan":1}]}		Table1 表头 1 行 9 列，单位 MT/M$ 并入列名，与 extract 逐格一致	请恢复 85.png 中“Production and distribution”的表头行结构。
+820	085	extract/string	OK	high	Warning		Table1 r1 DowDuPont 汇总行 c1 Status=Warning，一致	请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Status。
+821	085	extract/number	OK	high	244.97		Table1 r1 DowDuPont 汇总行 c2 Planned MT=244.97，一致	请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Planned。
+822	085	extract/number	OK	high	61.67		Table1 r2 Ammonium Persulfate c3 Produced MT=61.67（c2 Planned 38.48 未混列），一致	请从 85.png 的“Production and distribution”中提取：Ammonium Persulfate 的 Produced。
+823	085	extract/string	OK	high	Warning		Table1 r3 Caustic Potash c1 Status=Warning，一致	请从 85.png 的“Production and distribution”中提取：Caustic Potash 的 Status。
+824	085	extract/number	OK	high	11026.43		Table1 r6 Formosa 汇总行 c8 Sold Total M$=11026.43，一致	请从 85.png 的“Production and distribution”中提取：Formosa 汇总行 Sold Total。
+825	085	extract/string	OK	high	Risk		Table1 r10 LG Chem. 汇总行 c1 Status=Risk，一致	请从 85.png 的“Production and distribution”中提取：LG Chem. 汇总行 Status。
+826	085	thinking/number	OK	high	36.49		r1 DowDuPont：Produced 281.46 − Planned 244.97 = 36.49，方向与数值正确	请计算 DowDuPont 汇总行 Produced 减 Planned。
+827	085	thinking/number	OK	high	33761.56		r6 Formosa：Sold Europe 15712.75 + Sold Asia 18048.81 = 33761.56，正确	请计算 Formosa 汇总行 Sold Europe 与 Sold Asia 合计。
+828	085	thinking/string	OK	high	DowDuPont		三个生产商汇总行 Planned：DowDuPont 244.97 > LG Chem. 212.62 > Formosa 191.89，EDTA Plant 76.51 更低，正确	请找出可见汇总行中 Planned 最大的生产商。
+829	086	structure/json	OK	high	{"row_count":1,"col_count":5,"cells":[{"text":"id","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"entry_id","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"field_id","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"slug","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"value","row":0,"col":4,"rowspan":1,"colspan":1}]}		Table1 表头 1 行 5 列 id/entry_id/field_id/slug/value，无合并无单位行，逐格一致	请恢复 86.png 中“entry field value table”的表头行结构。
+830	086	extract/string	OK	high	Sandeep		Table1 r1（id=45）slug=first_name，value=Sandeep，一致	请从 86.png 的“entry field value table”中提取：第45行 first_name 的 value。
+831	086	extract/string	OK	high	Singh		Table1 r2（id=46）slug=last_name，value=Singh，一致	请从 86.png 的“entry field value table”中提取：第46行 last_name 的 value。
+832	086	extract/string	OK	high	kamboj@yahoo.com		Table1 r3（id=47）entry_id=5 且 slug=email_id，value=kamboj@yahoo.com，一致	请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 email_id。
+833	086	extract/string	OK	high	India		Table1 r6（id=50）entry_id=5 且 slug=country，value=India，一致	请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 country。
+834	086	extract/string	OK	high	Nitin		Table1 r12（id=56）entry_id=6 且 slug=first_name，value=Nitin，一致	请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 first_name。
+835	086	extract/string	OK	high	343242423432		Table1 r15（id=59）entry_id=6 且 slug=phone_number，value=343242423432，一致	请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 phone_number。
+836	086	thinking/string	OK	high	Sandeep Singh		entry_id=5：first_name r1c4=Sandeep 与 last_name r2c4=Singh 拼接，顺序正确	请把 entry_id=5 的 first_name 和 last_name 拼成全名。
+837	086	thinking/number	OK	high	11		entry_id=5 为 r1-r11（id 45-55）共 11 行；entry_id=6 为 r12-r16 共 5 行，计数正确	请计算截图中 entry_id=5 可见记录行数。
+838	086	thinking/string	OK	high	example@gmail.com		Table1 r14（id=58）entry_id=6 且 slug=email_id，value=example@gmail.com，一致	请找出 entry_id=6 可见的 email_id。
+839	087	structure/json	OK	high	{"row_count":1,"col_count":13,"cells":[{"text":"Fruit","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Data1-Precision","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Data1-Recall","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Data1-F1","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Precision","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Recall","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Data2-Orig-F1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Precision","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Recall","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-F1","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Precision","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Recall","row":0,"col":11,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-F1","row":0,"col":12,"rowspan":1,"colspan":1}]}		087表头1行13列：Fruit+12个Data指标，r0逐格与extract一致，rowspan/colspan均1	请恢复 87.png 中“Classification Results Heatmap”的表头行结构。
+840	087	extract/number	OK	high	0.91		Apple×Data1-Recall=r1c2=0.91	请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data1-Recall 的值。
+841	087	extract/number	OK	high	0.86		Banana×Data2-Orig-Precision=r2c4=0.86	请从 87.png 的“Classification Results Heatmap”中提取：Banana 在 Data2-Orig-Precision 的值。
+842	087	extract/number	OK	high	0.28		Grapes×Data2-Exp3-Recall=r3c8=0.28	请从 87.png 的“Classification Results Heatmap”中提取：Grapes 在 Data2-Exp3-Recall 的值。
+843	087	extract/number	OK	high	0.87		Mango×Data2-Orig-Precision=r4c4=0.87	请从 87.png 的“Classification Results Heatmap”中提取：Mango 在 Data2-Orig-Precision 的值。
+844	087	extract/number	OK	high	0.18		Orange×Data1-F1=r5c3=0.18	请从 87.png 的“Classification Results Heatmap”中提取：Orange 在 Data1-F1 的值。
+845	087	extract/number	OK	high	0.87		Apple×Data2-Exp4-F1=r1c12=0.87	请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data2-Exp4-F1 的值。
+846	087	thinking/number	OK	high	0.76		(Data1-Precision 0.61+Data1-Recall 0.91)/2=0.76	请计算 Apple 的 Data1-Precision 与 Data1-Recall 的平均值。
+847	087	thinking/string	OK	high	Orange		Data1-F1列0.71/0.36/0.76/0.45/0.18，最低为Orange(r5c3)	请找出 Data1-F1 最低的水果。
+848	087	thinking/number	OK	high	0.73		Banana Data2-Orig三项(0.86+0.81+0.53)/3=0.7333→0.73	请计算 Banana 在前三个 Data2-Orig 指标的平均值，保留两位小数。
+849	088	structure/json	OK	high	{"row_count":2,"col_count":9,"cells":[{"text":"Games by Continent","row":0,"col":0,"rowspan":1,"colspan":9},{"text":"","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Place","row":1,"col":2,"rowspan":1,"colspan":3},{"text":"Dates","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"","row":1,"col":8,"rowspan":1,"colspan":1}]}		088表头2行9列：标题跨9列、r1c0-1空、Place c2-4、Dates c5-7、c8空，逐格一致	请恢复 88.png 中“Games by Continent”的表头行结构。
+850	088	extract/string	OK	high	Oceania		r5 Oceania行首为展开箭头，其余大洲均收起	请从 88.png 的“Games by Continent”中提取：展开的大洲。
+851	088	extract/string	OK	high	Melbourne		展开子表r7 Summer/16，City=r7c3=Melbourne	请从 88.png 的“Games by Continent”中提取：Summer 16 的 City。
+852	088	extract/string	OK	high	Australia		r7 Country=r7c4=Australia	请从 88.png 的“Games by Continent”中提取：Summer 16 的 Country。
+853	088	extract/string	OK	high	22 November		r7 From=r7c6=22 November	请从 88.png 的“Games by Continent”中提取：Summer 16 的 From 日期。
+854	088	extract/string	OK	high	Sydney		r8 Summer/27，City=r8c3=Sydney	请从 88.png 的“Games by Continent”中提取：Summer 27 的 City。
+855	088	extract/string	OK	high	1 October		r8 To=r8c7=1 October	请从 88.png 的“Games by Continent”中提取：Summer 27 的 To 日期。
+856	088	thinking/number	OK	high	2		Oceania展开块仅r7(Melbourne1956)、r8(Sydney2000)两行	请计算可见的 Oceania 奥运记录数量。
+857	088	thinking/number	OK	high	44		2000(r8c5)-1956(r7c5)=44	请计算 Sydney 年份减 Melbourne 年份。
+858	088	thinking/number	OK	high	27		Year较晚为r8(2000)，其Number=r8c1=27	请找出 Year 较晚的一行的 Season Number。
+859	089	thinking/json	OK	mid	{"count":10}		颜色说明红255,0,0共10块=编号1/8/15+7空白；题问一共多少取10（另一口径仅编号块=3）	请恢复 89.png 中红色的方块一共有多少个？
+860	089	extract/number	OK	high	1		r0c0红色合并块rowspan3，文本=1	请从 89.png 的“colored merged-cell layout”中提取：最上方左侧红色合并块编号。
+861	089	extract/number	UNSURE	low	9	3 | 9	extract黄=255,255,0为3(r2)/10(r9)/17(r17)，最上为3；但同文档Q866把9、10并称黄色编号，若指紫色块旁成对小块则上方为9（当前值）	请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。
+862	089	extract/json_array	UNSURE	low	[10]	[10] | [9, 10]	按extract纯色9为橙255,192,0、仅10为黄则[10]（当前值）；按同文档Q866口径9、10均为紫色块内黄色小块则[9,10]	请从 89.png 的“colored merged-cell layout”中提取：紫色大块内黄色小块编号。
+863	089	extract/number	OK	high	18		底部r18绿色横条，c0编号=18	请从 89.png 的“colored merged-cell layout”中提取：底部绿色横条编号。
+864	089	extract/number	OK	high	8		中部r7c3红色大块rowspan3，编号=8	请从 89.png 的“colored merged-cell layout”中提取：中部红色大块编号。
+865	089	extract/number	OK	high	13		最大蓝色块r12c0 rowspan5 colspan3深蓝0,112,192，编号=13	请从 89.png 的“colored merged-cell layout”中提取：蓝色大块编号。
+866	089	thinking/number	OK	high	19		题面已明示9和10，9+10=19	请计算紫色区域内黄色编号 9 和 10 的和。
+867	089	thinking/number	OK	high	33		绿块4(r3c0)+11(r10c0)+18(r18c0)=33	请计算所有绿色块编号 4、11、18 的和。
+868	089	thinking/json_array	OK	high	[1, 4, 5, 6, 7, 11, 12, 13, 17, 18]		col0自上而下1,4,5,6,7,11,12,13,17,18，与extract坐标一致	请按从上到下列出最左列可见编号。
+869	090	structure/json	OK	high	{"row_count":10,"col_count":6,"cells":[{"text":"A","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"B","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"C","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"D","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"F","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Row 1","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":2,"col":2,"rowspan":1,"colspan":2},{"text":"ColumnSpan=\"2\"","row":2,"col":4,"rowspan":1,"colspan":2},{"text":"Row 2","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"RowSpan=\"3\" ColumnSpan=\"2\"","row":3,"col":2,"rowspan":3,"colspan":2},{"text":"RowSpan=\"5\" ColumnSpan=\"2\"","row":3,"col":4,"rowspan":5,"colspan":2},{"text":"Row 3","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"","row":4,"col":1,"rowspan":1,"colspan":1},{"text":"Row 4","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"RowSpan=\"5\"","row":5,"col":1,"rowspan":5,"colspan":1},{"text":"Row 5","row":6,"col":0,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":6,"col":2,"rowspan":1,"colspan":2},{"text":"Row 6","row":7,"col":0,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":7,"col":2,"rowspan":1,"colspan":2},{"text":"Row 7","row":8,"col":0,"rowspan":1,"colspan":1},{"text":"","row":8,"col":2,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":8,"col":3,"rowspan":1,"colspan":2},{"text":"","row":8,"col":5,"rowspan":1,"colspan":1},{"text":"Row 8","row":9,"col":0,"rowspan":1,"colspan":1},{"text":"","row":9,"col":2,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":9,"col":3,"rowspan":1,"colspan":2},{"text":"","row":9,"col":5,"rowspan":1,"colspan":1}]}		整表10×6共36格，与extract逐格一致（含A-F列标行与全空行1）	请恢复 90.png 中的整个表格。
+870	090	extract/string	UNSURE	low	Row 1	Row 1 | ColumnSpan="2"	A2=Row 1，但同行C2:D2、E2:F2亦为绿色且文本ColumnSpan="2"；Q873/Q874同类题取注记文本，GT可能为ColumnSpan="2"	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 1 中绿色区域显示的文本。
+871	090	extract/string	OK	high	RowSpan="3" ColumnSpan="2"		C3:D5黄色纵向合并，文本RowSpan="3" ColumnSpan="2"	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 3-5 中黄色纵向合并区域显示的文本。
+872	090	extract/string	OK	high	RowSpan="5"		B5:B9左侧金色纵向合并覆盖行5-9(含6-8)，文本RowSpan="5"	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 6-8 左侧黄色纵向合并区域显示的文本。
+873	090	extract/string	OK	mid	ColumnSpan="2"		蓝色行D8:E8合并格，文本ColumnSpan="2"（若按行标签口径则Row 7，不符合同类题）	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 7 蓝色区域显示的文本。
+874	090	extract/string	OK	mid	ColumnSpan="2"		灰色行D9:E9合并格，文本ColumnSpan="2"（若按行标签口径则Row 8，不符合同类题）	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 8 灰色区域显示的文本。
+875	090	extract/number	OK	mid	9		图中行号1-9完整可见、第10行仅露边，取9；JSON row_count=10含顶部列标行	请从 90.png 的“merged-cell spreadsheet example”中提取：可见总行数。
+876	090	thinking/number	OK	mid	8		两个同时含RowSpan+ColumnSpan的区域C3:D5(3行)+E3:F7(5行)=8；按字面RowSpan="3"仅1个区域=3	请计算包含 RowSpan="3" 的两个合并区域覆盖的行数合计。
+877	090	thinking/string	OK	high	Yes		C3:D5与E3:F7同时跨行跨列，存在	请判断是否存在同时跨行和跨列的合并单元格。
+878	090	thinking/number	OK	high	4		Row1行2个(C2:D2、E2:F2)+Row7行1个(D8:E8)+Row8行1个(D9:E9)=4	请计算 Row 1、Row 7、Row 8 中标注 ColumnSpan="2" 的区域数量。
+879	091	structure/json	OK	high	{"row_count":3,"col_count":9,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Predicted","row":0,"col":1,"rowspan":1,"colspan":8},{"text":"Count","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Overall Percent","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Row Percent","row":1,"col":5,"rowspan":1,"colspan":2},{"text":"Column Percent","row":1,"col":7,"rowspan":1,"colspan":2},{"text":"Actual","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":8,"rowspan":1,"colspan":1}]}		091表头3行9列共15格，逐格与extract一致（含r0c0 rowspan2与Predicted colspan8）	请恢复 91.png 中“Actual vs Predicted confusion/percent table”的表头行结构。
+880	091	extract/number	OK	high	34		Actual Fail×Predicted Fail Count=r3c1=34	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Fail 的 Count。
+881	091	extract/number	OK	high	9		Actual Fail×Predicted Pass Count=r3c2=9	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Pass 的 Count。
+882	091	extract/number	OK	high	6		Actual Pass×Predicted Fail Count=r4c1=6	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Fail 的 Count。
+883	091	extract/number	OK	high	35		Actual Pass×Predicted Pass Count=r4c2=35	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Pass 的 Count。
+884	091	extract/number	OK	high	85.4		Pass行Row Percent组Pass列=r4c6=85.4%	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 行的 Row Pass。
+885	091	extract/number	OK	high	85		Fail行Column Percent组Fail列=r3c7=85.0%	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 行的 Column Fail。
+886	091	thinking/number	OK	high	84		34+9+6+35=84	请计算 Count 四个单元格总和。
+887	091	thinking/number	OK	high	69		预测正确为对角格34+35=69	请计算预测正确的 Count 合计。
+888	091	thinking/string	OK	high	20.9%		9/(34+9)=20.93%→20.9%，与图中Row Percent Fail行20.9%一致	请计算 Actual Fail 行 Count 的 Pass 占该行总数的百分比，保留一位小数。
+889	092	structure/json	OK	high	{"row_count":6,"col_count":13,"cells":[{"text":"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES","row":0,"col":0,"rowspan":1,"colspan":13},{"text":"Account Manager","row":1,"col":0,"rowspan":1,"colspan":3},{"text":"Debaljit Mukherjee","row":1,"col":3,"rowspan":1,"colspan":10},{"text":"","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"1","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"2","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"3","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"4","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"5","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"6","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"7","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"8","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"9","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"10","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"11","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"12","row":2,"col":12,"rowspan":1,"colspan":1},{"text":"","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"ANNUAL TARGET","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"AVG CONTRACT VALUE(CURRENT AVG VALUE)","row":3,"col":2,"rowspan":1,"colspan":1},{"text":"NO. OF CONTRACTS REQUIRED","row":3,"col":3,"rowspan":1,"colspan":1},{"text":"TOTAL MEETINGS TO BE DONE PER MONTH","row":3,"col":4,"rowspan":1,"colspan":1},{"text":"DISCUSSION TO PROPOSAL CONVERSION RATIO(CURRENT RATIO)","row":3,"col":5,"rowspan":1,"colspan":1},{"text":"# PROPOSALS TO BE GENERATED PER MONTH","row":3,"col":6,"rowspan":1,"colspan":1},{"text":"PIPELINE VALUE PER MONTH","row":3,"col":7,"rowspan":1,"colspan":1},{"text":"PROPOSAL TO ORDERBOOK(CURRENT RATIO)","row":3,"col":8,"rowspan":1,"colspan":1},{"text":"# CONTRACTS GENERATED PER MONTH","row":3,"col":9,"rowspan":1,"colspan":1},{"text":"ORDER BOOK VALUE GENERATED PER MONTH","row":3,"col":10,"rowspan":1,"colspan":1},{"text":"AVG TARGET PER MONTH","row":3,"col":11,"rowspan":1,"colspan":1},{"text":"SHORTFALL / SURPLUS","row":3,"col":12,"rowspan":1,"colspan":1},{"text":"ANNUAL","row":4,"col":0,"rowspan":1,"colspan":13},{"text":"DATA FROM","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"TARGET SHEET","row":5,"col":1,"rowspan":1,"colspan":1},{"text":"APRIL TO JAN CONTRACT AVG","row":5,"col":2,"rowspan":1,"colspan":1},{"text":"STEP 1 / STEP 2","row":5,"col":3,"rowspan":1,"colspan":1},{"text":"ACCOUNT MANAGEMENT PLAN","row":5,"col":4,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / DISCUSSION %)","row":5,"col":5,"rowspan":1,"colspan":1},{"text":"STEP 4 * STEP 5","row":5,"col":6,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 2","row":5,"col":7,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / BUSINESS GENERATED %)","row":5,"col":8,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 8","row":5,"col":9,"rowspan":1,"colspan":1},{"text":"STEP 9 * STEP 2","row":5,"col":10,"rowspan":1,"colspan":1},{"text":"STEP 1 / 12","row":5,"col":11,"rowspan":1,"colspan":1},{"text":"STEP 10- STEP 11","row":5,"col":12,"rowspan":1,"colspan":1}]}		092表头6行13列共43格逐格一致：Account Manager colspan3、Debaljit Mukherjee colspan10、DATA FROM	请恢复 92.jpg 中“Funnel management plan conversion rates”的表头行结构。
+890	092	extract/string	OK	high	Debaljit Mukherjee		r1 Account Manager标签的取值=Debaljit Mukherjee(colspan10)	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Account Manager。
+891	092	extract/number	OK	high	16000000		2016-17行Annual Target=r6c1=16000000	请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Annual Target。
+892	092	extract/number	OK	high	500000		Rework行Avg Contract Value=r7c2=500000	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Avg Contract Value。
+893	092	extract/number	OK	high	32		Rework行Contracts Required=r7c3=32（16000000/500000）	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Contracts Required。
+894	092	extract/number	OK	high	-1108907		2016-17行Shortfall/Surplus=r6c12=-1108907（224426-1333333）	请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Shortfall/Surplus。
+895	092	extract/string	OK	high	84%		Individual Best Average行Proposal to Orderbook=r10c8=84%	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Individual Best Average 的 Proposal to Orderbook Ratio。
+896	092	thinking/number	OK	high	8999997.75		6.75(r7c9)×1333333(r7c11)=8999997.75	请计算 Rework 行 Contracts Generated per Month 与 Avg Target per Month 的乘积。
+897	092	thinking/number	OK	high	3150574		2041667(r7c12)-(-1108907)(r6c12)=3150574	请计算 Rework 行 Shortfall/Surplus 减 2016-17 行 Shortfall/Surplus。
+898	092	thinking/string	OK	high	Yes		Rework行col12=2041667>0，为正向surplus	请判断 Rework 行是否达到正向 surplus。
+899	093	structure/json	OK		{"row_count":2,"col_count":3,"cells":[{"text":"XXX","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Summary","row":0,"col":1,"rowspan":1,"colspan":2},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Description","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"Variable Names(units)","row":1,"col":2,"rowspan":1,"colspan":1}]}		extract 表头 2 行裁剪 3 列：XXX；Summary colspan=2；空 Description Variable Names(units)，与当前逐格一致	请恢复 93.jpg 中“ASCII Summary records table”的表头行结构。
+900	093	extract/string	OK		XXX		r0c0=XXX	请从 93.jpg 的“ASCII Summary records table”中提取：左上角标题。
+901	093	extract/string	OK		Summary		r0c1 Summary colspan=2	请从 93.jpg 的“ASCII Summary records table”中提取：右上角标题。
+902	093	extract/string	OK		Note: The following records relate to first pass		r2 整行 colspan=3 Note: The following records relate to first pass	请从 93.jpg 的“ASCII Summary records table”中提取：说明文字。
+903	093	extract/string	OK		NNN,NNN1,NNN2,NNNNNN2,XYZDDD,SOURCE,TARGET		r3c2 变量名 7 个，逗号后无空格，与原单元格一致	请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 basic structure 的变量名。
+904	093	extract/string	OK		REDS,XXX,NNN,LLL,LLLL		r4c2 REDS,XXX,NNN,LLL,LLLL	请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 local structure perturbations 的变量名。
+905	093	extract/json_array	OK		["basic structure","local structure perturbations"]		col1 r3/r4 两格 basic structure / local structure perturbations	请从 93.jpg 的“ASCII Summary records table”中提取：中间列的两个 Description。
+906	093	thinking/number	OK		7		NNN/NNN1/NNN2/NNNNNN2/XYZDDD/SOURCE/TARGET 共 7 个	请计算 basic structure 变量名列表中的变量个数。
+907	093	thinking/number	OK		5		REDS/XXX/NNN/LLL/LLLL 共 5 个	请计算 local structure perturbations 变量名列表中的变量个数。
+908	093	thinking/string	OK		Yes		extract 其他文字：全部 ASCII + - | 画线，无普通边框，Yes 正确	请判断该表是否使用 ASCII 线框而非普通表格线。

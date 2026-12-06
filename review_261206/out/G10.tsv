@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+539	OK		high	大标题＝其他文字「芯片公司这么挣钱，员工能拿到多少？」，与 Table1 标题同文
+540	OK		high	其他文字语言项「简体中文为主，夹带英文/外文（CEO、SK、Wind…）」，当前表述同义
+541	OK		high	Table1 col_count=5（公司名/年份/CEO总薪酬/人均工资/人均奖金）
+542	OK		mid	Table1 r0 仅 c2-c4 有文字，c0/c1 空白，最左非空表头 r0c2=CEO总薪酬；备选为左侧栏标「澎湃·美数课」
+543	OK		high	Table1 r0c4=人均奖金，即最右表头
+544	OK		high	Table1 r2c4「单位：万美元」；其他文字亦记「单位：万美元」
+545	OK		high	Table1 r3c3=30.1（英伟达 2025 行 × 人均工资列）
+546	OK		high	Table1 r3c2=4986.6（英伟达 2025 行 × CEO总薪酬列）
+547	OK		high	Table1 r6c4=1.8（阿斯麦 2025 行 × 人均奖金列）
+548	OK		high	r10c4=3.6、r15c4=47.7、r20c4=39.3；公司数量 5（英伟达/阿斯麦/台积电/SK海力士/三星电子）
+549	OK		high	Table1 r0 六格与 extract 表头逐格一致：r0c0 空、c1 Benchmark (Metric)、c2 # Shots、c3-c5 三模型
+550	OK		high	Table1 r1c3/c4/c5 均为 MoE（Architecture 行三模型列）
+551	OK		high	Table1 r3c5=1.6T（# Total Params × DeepSeek-V4-Pro Base 列）
+552	OK		high	Table1 r4c3/c4/c5=80.1/82.6/83.1（AGIEval (EM)）
+553	OK		high	Table1 r7c5=73.5（MMLU-Pro (EM) × V4-Pro Base 列）
+554	OK		high	Table1 r22c3/c4/c5=62.8/69.5/76.8（HumanEval (Pass@1)）
+555	OK		high	Table1 r27c4=44.7（LongBench-V2 (EM) × V4-Flash Base 列）
+556	OK		high	Table1 r7c5 73.5 − r7c3 65.5 = 8.0，当前 8 数值等价
+557	OK		high	AGIEval r4 三值 80.1/82.6/83.1，最高 83.1 在 c5＝DeepSeek-V4-Pro Base 列
+558	OK		high	C-Eval r9c5 93.1 ＋ CMMLU r10c5 90.8 = 183.9
+559	OK		high	Table1 r0 八格与 extract 表头一致：r0c0 空、c1 Benchmark (Metric)、c2-c7 六模型列
+560	OK		high	Table1 r2 c2-c7=46.2/45.3/75.6/36.9/38.1/57.9（SimpleQA-Verified Pass@1）
+561	OK		high	Table1 r7c7=3206（Codeforces (Rating) × DS-V4-Pro Max 列）
+562	OK		high	Table1 r11c7=90.2（Apex Shortlist (Pass@1) × DS-V4-Pro Max 列）
+563	OK		high	Table1 r14c3=75.1（Terminal Bench 2.0 × GPT-5.4 xHigh 列）
+564	OK		high	Table1 r20c2=1619（GDPval-AA (Elo) × Opus-4.6 Max 列）
+565	OK		high	Table1 r22c6=40.7（Toolathlon (Pass@1) × GLM-5.1 Thinking 列）
+566	OK		high	Table1 r4c4 94.3 − r4c7 90.1 = 4.2（GPQA Diamond 分差）
+567	OK		high	Table1 r10 c2-c7=34.5/54.1/60.9/24.0/11.5/38.3，最大 60.9
+568	OK		high	Table1 r18：(85.9＋83.2＋79.3)/3=82.80，当前 82.8 数值等价
+569	OK		high	Table1 r0 九格与 extract 一致：Difficulty/Category/#/Agent Win/RAG Win/Tie/Agent%/RAG%/Tie%，仅 1 行
+570	OK		high	Table1 r5（Total）c2-c5=869/536/159/174
+571	OK		high	Table2 r1c1=16.2（V4 Agentic Search 的 Tool Calls）
+572	OK		high	Table2 r2c2=10453（V4 Retrieval Augmented Search 的 Prefill tokens）
+573	OK		high	Table3 r5c2=289（Objective Q&A Subtotal 的 # 列）
+574	OK		high	Table3 r13c6=28.5（Subjective Q&A Subtotal 的 V4%），非 r5c6=27.3
+575	OK		high	Table3 r14c8=61.5（TOTAL 行 tie%）；c5 tie=588 为计数非百分比
+576	OK		high	Table1 r5：Agent Win 536 − RAG Win 159 = 377
+577	OK		high	Table2 r1c3 1526 − r2c3 1308 = 218（Output tokens）
+578	OK		high	Table3 r14c3 269 ＋ r14c4 99 = 368（TOTAL 行 V4 win 与 V3.2 win）
+579	OK		high	extract 表头 2 行×9 列：前三列 rowspan=2、Internal Evaluation colspan=6、六个子列，逐格一致
+580	UNSURE	["Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52] | [1349,879,436,34,65.16,32.32,2.52]	mid	Table12 r11＝c1「Subtotal (小计)」+c2-c8 1349/879/436/34/65.16/32.32/2.52；题面未说是否含行标签，8 项/7 项两口径
+581	OK		high	Table12 r5c6=73.29（Email & Letter 的 DS%）
+582	OK		high	Table12 r13c4=98（Ad Copy 的 Gem win）；r12c4=101 属 Social Media
+583	OK		high	Table12 r23c3=68（Reflection 的 DS win）；r21c3=54 属 Congratulatory
+584	OK		high	Table12 r30c6=40.00（Dialogue 的 DS%）；c7 Gem%=60.00 为易混列
+585	OK		high	Table12 r44c2=3170（Total 行的 # 列）
+586	OK		high	Table12 r2c3 350 − r2c4 162 = 188（Report 的 DS win−Gem win）
+587	OK		high	Table12 Everyday 子类 DS%＝53.47/71.00/75.56/80.00/77.27，最高 r24 Review (介绍评价)
+588	OK		high	Table12 r20c3 386 ＋ r20c4 256 = 642（Media Writing Subtotal）
+589	OK		high	extract 表头 2 行×14 列：两列组各 colspan=6、组内 DS/Gem/Tie/DS%/Gem%/Tie%，逐格一致
+590	OK		high	Table13 r2c1=836（Fiction (小说故事) 的 #）；r3c1=662 属 General Fiction
+591	OK		high	Table13 r12c5=26.67（Lyrics 指令遵循 DS%）；写作质量组 DS% 在 c11=53.33
+592	OK		high	Table13 r10c2/c3/c4=24/24/0（Classical Poetry 指令遵循 DS/Gem/Tie）
+593	OK		high	Table13 r9c11=76.79（Writing Style 写作质量 DS%）；指令遵循组 c5=72.32
+594	OK		high	Table13 r15c6=52.17（General Narrative 指令遵循 Gem%）；写作质量组 c12=34.78
+595	OK		high	Table13 r17c8/c9/c10=4/2/0（Creative Writing 写作质量 DS/Gem/Tie）
+596	OK		high	Table13 r2c8 672 − r2c9 157 = 515（Fiction 写作质量 DS−Gem）
+597	OK		high	Table13 指令遵循 DS% 列 c5 遍历 r2-r19，仅 Lyrics 26.67＜30（Total 60.03 不计）
+598	OK		high	Table13 r4c2 253 ＋ r4c8 338 = 591（Fan Fiction 两处 DS win 之和）

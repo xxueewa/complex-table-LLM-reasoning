@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+119	OK		high	013extract 其他文字：表内无英文总标题，hint 即文档级标题 Air conditioner specification
+120	OK		mid	表上方阿拉伯语标题 + 表内全英文，属语言组合；若按正文口径为英语，当前更贴合题干
+121	OK		mid	规格区本体最细一层 5 列（8 列仅为兼容表头信息行的建模网格），与人工读图一致
+122	OK		high	Table1 r0c0 表头信息行最左字段 Item No
+123	OK		high	Table1 r0c7 表头信息行最右字段 Each（Qty 列单位）
+124	OK		high	Table1 r0c3 Item Name 对应值 Air condition 2 ton（colspan=2）
+125	OK		high	Table1 r0c5 Qty 值空，单位取 r0c7 Each
+126	OK		high	Table1 r6 Outdoor unit 制冷 (18)C°-(55)C°，17C° 低于下限 18C°，故 No
+127	OK		high	Table1 r7c0 Compressor type → r7c2 Rotary（colspan=3）
+128	OK		mid	r17c2 AC≥ (220)V/(50)Hz；r11c2 Available；无室内机颜色字段取 N/A；保修 r23c2+r23c3
+129	OK		high	hint 即文档标题 Lot No.1；页内抬头为阿拉伯语 خامس: المواصفات الفنية
+130	OK		mid	014extract 语言行：阿拉伯语标题 + 英语正文，与当前组合一致
+131	OK		high	Table1 col_count=2（字段名|取值）
+132	OK		high	Table1 r1c0 正文首个字段 Stitch type
+133	OK		mid	extract 指定 Q133=Table1 r1c1 Lock stitch；右列无独立表头，备选 Warranty
+134	OK		high	Table1 r0c0「1.1 Straight sewing machine Qty 200 Each」
+135	OK		high	Table2 r0c0「1.2 Straight and Zig-Zag sewing machine Qty 150 Each」
+136	OK		high	Table3 r0c0「1.3 Hair steamer Qty 50 Each」
+137	OK		high	Table4 r0c0「1.4 Manual steam press iron machine Qty 100 Each」
+138	UNSURE	["Drop feed","≥ 5 mm","2 year","≥ 2500 spm"] | ["Drop feed","≥ 5 mm","2 year","≥ 1800 spm"]	mid	Table2 r2 Straight stitch ≥2500 spm 为该机最高速，r3 才是 Zig-Zag ≥1800；「最大速度」口径分歧，extract 对照取 2500
+139	OK		high	hint 即标题 Circular Coil and Electric Fan；页内仅三个 Item 子表
+140	OK		high	015extract 语言行：英语
+141	OK		high	Table1（Circular Coil）col_count=2
+142	OK		high	Table1 r2c0 正文首个字段 No. Of Turns
+143	OK		mid	Table1 r1c0 Component & Specification 跨两列，即最右列唯一表头；取值列无独立列名
+144	OK		high	Table1 r0c0 Item Name = Circular Coil
+145	OK		high	Table2 r0c0 Item No 1.2 Item Name = Conical Conductor
+146	OK		high	Table1 r8c1「Up to 12 volts」→ 12
+147	OK		high	Table1 r3 Turns Material. = Copper.；Aluminum 仅在 Table2 r3c2（Conical Conductor）
+148	OK		mid	无颜色字段取 N/A；页脚 Page 37 of 81→37；Table1/Table3 r1c0 均为 Component & Specification
+149	OK		high	hint 即文档标题；页内为 Item 1.21/1.22 两子表
+150	OK		high	016extract 语言行：英语
+151	OK		high	Table2/Table3 正文两列；Table1 为上页续表（最细 3 列）
+152	UNSURE	Component & Specification | Socket	mid	主表 Table2 r1c0 跨列为 Component & Specification，但 extract 对照标注 Q152=Socket（续表 r0c0），原备注依据与 extract 不符
+153	OK		mid	Table2 r1c0 Component & Specification 跨两列覆盖最右列；取值列本身无表头文字
+154	OK		high	Table2 r0c0 Item No 1.21 = Photoelectric effect apparatus with solar cell
+155	OK		high	Table3 r0c0 Item No 1.22 = Leads Set (Banana)
+156	OK		mid	Table3 Leads Set 字段下 r2c1/r3c1/r4c1 三项；另一口径 r6「set of (9) pieces consist of」为长度项
+157	OK		high	Table3 r5 Material → Copper.
+158	UNSURE	pieces | set of (9) pieces	mid	表内无 Qty 行，唯一数量文字为 r6「set of (9) pieces consist of」；仅取单位 pieces，extract 对照取整串
+159	OK		high	017extract 页顶深蓝大标题 Overall Rankings by District
+160	OK		high	017extract 语言行：英语
+161	OK		high	Table1/Table2 col_count=5
+162	OK		high	Table1 r1c0 Ranking
+163	OK		high	Table1 r1c4 CC?
+164	OK		high	Table1 r2c2（Ranking 1.，Pts 313）
+165	OK		high	Table1 r3c2（Ranking 2.，Pts 222）
+166	OK		high	Table1 r4c2（Ranking 3.，Pts 167）
+167	OK		high	Table2 r2c2（Ranking 1.，Pts 250）
+168	OK		mid	Table2 r3c2 Idaho State University；Table1 r2c1=313；Table2 r2c1=250；页脚右 Page 13
+169	OK		mid	018 其他文字条款标题 ART. 03.- DATOS DE CONSUMO ESTIMADOS，与 hint 同指一题
+170	OK		high	Table4 表头 Partida/Servicio/Consumo 为西班牙语
+171	OK		high	Table4 col_count=3（Partida/Servicio/Consumo）
+172	OK		high	Table4 r0c0 Partida
+173	OK		high	Table4 r0c2 Consumo
+174	OK		high	Table4 r2c2 = 10200（334.06 Teatro Principal，原图 10.200）
+175	OK		high	Table4 r12c2 = 16000（920.03 Casa Consistorial）
+176	OK		high	Table4 r13c2 = 10000（920.03 Nuevas oficinas）
+177	OK		high	920.03 Servicios generales 组含 Casa Consistorial、Nuevas oficinas 共 2 项
+178	OK		mid	黄色行 334.06 Teatro Principal；蓝色块 920.03 Servicios generales；页脚 Página 5 de 14；页脚左 PCT gasóleo C

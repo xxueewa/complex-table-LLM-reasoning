@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+839	OK		high	087 Table1表头1行13列：r0c0=Fruit、c1-c12为Data1-Precision…Data2-Exp4-F1，逐格与extract的row0一致，跨度均为1
+840	OK		high	087 Table1 Apple行r1、Data1-Recall列c2=0.91，与extract一致
+841	OK		high	087 Table1 Banana行r2、Data2-Orig-Precision列c4=0.86
+842	OK		high	087 Table1 Grapes行r3、Data2-Exp3-Recall列c8=0.28
+843	OK		high	087 Table1 Mango行r4、Data2-Orig-Precision列c4=0.87
+844	OK		high	087 Table1 Orange行r5、Data1-F1列c3=0.18
+845	OK		high	087 Table1 Apple行r1、Data2-Exp4-F1列c12=0.87
+846	OK		high	087 Apple r1c1=0.61、r1c2=0.91，(0.61+0.91)/2=0.76
+847	OK		high	087 Data1-F1列c3五值0.71/0.36/0.76/0.45/0.18，最小为Orange(r5c3)
+848	OK		high	087 Banana r2c4-c6=0.86/0.81/0.53，和2.20除3=0.7333，两位小数0.73
+849	OK		high	088表头2行9列：r0标题跨9列；r1 c0-1空、Place c2跨度3、Dates c5跨度3、c8空，逐格与extract一致
+850	OK		high	088 extract第5行Oceania行首为向下箭头（展开），其余大洲行首向上箭头（收起）
+851	OK		high	088展开子表r7=Summer/16，City=r7c3=Melbourne
+852	OK		high	088 r7 Country=r7c4=Australia
+853	OK		high	088 r7 From=r7c6=22 November
+854	OK		high	088 r8=Summer/27，City=r8c3=Sydney
+855	OK		high	088 r8 To=r8c7=1 October
+856	OK		high	088 Oceania展开块内数据行仅r7(Melbourne 1956)、r8(Sydney 2000)两行
+857	OK		high	088 r8c5 Year=2000减r7c5 Year=1956得44
+858	OK		high	088 Year较晚为r8(2000,Sydney)，其Number=r8c1=27
+859	OK		mid	089颜色说明：红255,0,0共10块=编号1(r0-2,c0)/8(r7-9,c3)/15(r14,c3)加7个空白块；题问"一共"取10
+860	OK		high	089最上方左侧红色合并块r0c0跨度3行，块内文本=1
+861	UNSURE	3 | 9	low	extract黄色块为3(r2,c1-2)/10(r9,c1)/17(r17,c0)，9(r8c1)实为橙255,192,0；纯黄最上方为3（不含2格宽3则为10）；按Q866成对口径取9
+862	UNSURE	[9,10] | [10]	low	extract中9为橙255,192,0、10(r9c1)为纯黄；但同文档Q866把9、10并称黄色且本题为json_array，疑应为[9,10]；严格纯色则仅[10]
+863	OK		high	089底部绿色横条r18，c0块内编号=18
+864	OK		high	089中部红色大块r7c3跨度3行，文本=8
+865	OK		high	089最大蓝色块r12c0跨度5行3列（深蓝0,112,192），文本=13
+866	OK		high	089题面已给9与10：r8c1=9、r9c1=10，和为19
+867	OK		high	089绿色块编号4(r3c0)+11(r10c0)+18(r18c0)=33
+868	OK		high	089 col0自上而下编号块1,4,5,6,7,11,12,13,17,18，与extract坐标一致
+869	OK		high	090 Table1整表10行6列共36格（含A-F列标行、全空第1行及C3:D5等合并跨度），与extract逐格一致
+870	UNSURE	ColumnSpan="2" | Row 1	low	图中第2行整行绿色146,208,80：A2=Row 1，但C2:D2、E2:F2亦为绿且文本ColumnSpan="2"；Q873/Q874同类题取合并格文本
+871	OK		high	090 C3:D5黄色纵向合并块文本RowSpan="3" ColumnSpan="2"（extract r3c2）
+872	OK		high	090左侧纵向合并B5:B9（覆盖电子表格行6-8）文本RowSpan="5"（extract r5c1）
+873	OK		mid	090行标签Row 7（电子表格第8行）浅蓝合并D8:E8文本ColumnSpan="2"（extract r8c3）
+874	OK		mid	090行标签Row 8（第9行）灰色合并D9:E9文本ColumnSpan="2"（extract r9c3）
+875	OK		mid	090图中行号1-9完整可见、第10行仅露边无内容，取9；extract row_count=10含顶部列标行
+876	OK		mid	090同时含RowSpan与ColumnSpan的两个区域C3:D5(3行)+E3:F7(5行)=8
+877	OK		high	090 C3:D5(跨度3行2列)与E3:F7(跨度5行2列)同时跨行跨列，故为Yes
+878	OK		high	090 Row1行C2:D2、E2:F2共2个，Row7行D8:E8一个，Row8行D9:E9一个，合计4
+879	OK		high	091表头3行9列：r0c0空跨度2行、Predicted跨度8列；r1四组各跨度2列；r2 Actual加8个Fail/Pass，与extract一致
+880	OK		high	091 Actual Fail行r3，Predicted Fail的Count=r3c1=34
+881	OK		high	091 Actual Fail行r3，Predicted Pass的Count=r3c2=9
+882	OK		high	091 Actual Pass行r4，Predicted Fail的Count=r4c1=6
+883	OK		high	091 Actual Pass行r4，Predicted Pass的Count=r4c2=35
+884	OK		high	091 Pass行Row Percent组Pass列=r4c6=85.4%
+885	OK		high	091 Fail行Column Percent组Fail列=r3c7=85.0%，数值即85（尾零属格式差异）
+886	OK		high	091 Count四格34+9+6+35=84
+887	OK		high	091预测正确为对角格r3c1=34与r4c2=35，合计69
+888	OK		high	091 9/(34+9)=20.93%取一位小数20.9%，与r3c6的20.9%一致
+889	OK		high	092表头6行13列共43格逐格一致：Account Manager跨度3、Debaljit Mukherjee跨度10、序号1-12、12指标名、ANNUAL、DATA FROM
+890	OK		high	092 r1c0为Account Manager标签，其取值r1c3=Debaljit Mukherjee（跨度10列）
+891	OK		high	092 2016-17行r6，Annual Target=r6c1=16000000
+892	OK		high	092 Rework行r7，Avg Contract Value=r7c2=500000
+893	OK		high	092 Rework行NO. OF CONTRACTS REQUIRED=r7c3=32（16000000/500000）
+894	OK		high	092 2016-17行SHORTFALL/SURPLUS=r6c12=-1108907（224426-1333333）
+895	OK		high	092 Individual Best Average行r10，PROPOSAL TO ORDERBOOK=r10c8=84%
+896	OK		high	092 Rework r7c9=6.75乘r7c11=1333333得8999997.75
+897	OK		high	092 r7c12=2041667减r6c12=-1108907得3150574
+898	OK		high	092 Rework行col12=2041667大于0，为正向surplus，Yes

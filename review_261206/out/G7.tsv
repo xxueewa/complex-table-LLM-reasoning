@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+359	OK		high	037 其他文字：表格上方居中标题「课程表」，位于表格顶边框之上，与答案一致
+360	OK		high	037 其他文字「语言：简体中文（时间为阿拉伯数字）」，无其他语言
+361	OK		high	037 Table1 col_count=7（时段+节次+星期一至五），网格自检 14x7 无空洞
+362	OK		high	037 Table1 r0c0 表头为「上午」，为第 0 列
+363	OK		high	037 Table1 r0c6 表头为「星期五」，为最右列
+364	OK		high	037 星期一=col2，第一节=r1，r1c2=班会
+365	OK		high	037 星期二=col3，第一节=r1，r1c3=语文
+366	OK		high	037 星期五=col6，第一节=r1，r1c6=数学
+367	OK		high	037 第三节=r5（9:55-10:30），星期一=col2，r5c2=体育
+368	OK		high	037 r5c4=数学（周三第三节）、r11c5=音乐（周四第六节）、上午5节/下午2节见其他文字节次统计
+369	OK		high	038 Table1 Coded name=x3 同行 r4c0=Initial dye concentration (mg L⁻¹)
+370	OK		high	038 其他文字「文档语言：英文」，Table1–4 全英文无中文
+371	OK		mid	038 Table1（主表）按最细一层计 6 列；扁平化 Table2 因多行号列才是 7 列，取主表 6 合理
+372	OK		high	038 Table1 r0c0=Factor 跨 2 列；extract 元数据明确「最左侧表头: Factor」
+373	OK		high	038 Table1 r0c2=Levels 跨 4 列覆盖至最右列；extract 元数据明确「最右侧表头: Levels」
+374	OK		high	038 Table1 Temperature 行 r2c3–c5 三水平为 25、30、35
+375	OK		high	038 Table1 pH 行 r3c3–c5 三水平为 4、6、8
+376	OK		high	038 Table1 Initial dye concentration 行 r4c3–c5 为 4、6、8
+377	OK		high	038 Table1 Mesh size 行 r5c3–c5 为 50、100、150
+378	OK		high	038 Table3 HCMM 行 r1c2=8.635、r1c3=84.172；表头 Coded name；因素 x1–x4 共 4 个
+379	OK		high	039 收入四档系数 r7–r10 c2 为 0.1019/0.0841/0.0999/0.1065，非单调下降，故 No 正确
+380	OK		high	039 其他文字「文档语言：英文」，表内无中文
+381	OK		high	039 Table1 col_count=6（Variable、Category 各1列+4个叶子列）
+382	OK		high	039 Table1 r0c0=Variable（rowspan=2）
+383	OK		mid	039 最右顶层表头 r0c4=Utility decrement associated with moderate AD health state（跨2列）；叶子层最右为 Bootstrap SE*
+384	OK		high	039 Age/Years 行 EQ-5D 系数 r3c2=-0.0014（减值模型列为 -0.0035，未选错）
+385	OK		high	039 Gender/Female versus male 行 r4c2=0.0170，数值一致（仅小数位格式差异）
+386	OK		high	039 Income: $60 to 80 K 行 r9c2=0.0999
+387	OK		high	039 EQ-5D 系数四档最高为 $80 K and + 档 0.1065（r10c2），高于 0.1019
+388	OK		mid	039 r13c2=0.1028、r14c2=0.0877（EQ-5D 模型）；减值模型对应 0.1415/0.1208，题未指明取首块模型
+389	OK		high	040 Table1 Current smoker 行 r5c1=132（Control N 列）
+390	OK		high	040 其他文字「文档语言：英文」
+391	OK		high	040 Table1 可见主表列数 6（行名列+Control N+%+Case N+%+P）
+392	OK		mid	040 Table1 第0列表头为空，最左非空表头 r0c1=Control N = 938 N（竖排 Control/N=938/N）
+393	OK		high	040 Table1 r0c5=P，最右列表头
+394	OK		high	040 Table1 r0c1 表头「Control N = 938 N」载样本量 938
+395	OK		high	040 Table1 r0c3 表头「Case N = 962 N」载样本量 962
+396	OK		high	040 Table1 Women 行 r1c1=343（Control 人数）
+397	OK		high	040 Table1 Women 行 r1c3=363（Case 人数）
+398	OK		high	040 r5c2=14.1、r5c4=18.0（18 为格式差）；Table2 r1c1=54.5、r1c3=55.1（Age 均值）
+399	OK		high	041 Table1 Young/Total 行接触面积 A=142.877、B=131.852、C=142.342，A 均值最大
+400	OK		high	041 其他文字「文档语言：英文」
+401	OK		high	041 extract 明示可见主表列数 8（Subjects+Mask+3+3）；四块合并计 14 为非主表口径
+402	OK		high	041 Table1 r0c0=Subjects（rowspan=2）
+403	OK		mid	041 Table1 最右顶层表头 r0c5=Maximum force (N)（跨3列）；叶子层最右为 C，下半块最右为 Maximum mean pressure
+404	OK		high	041 Table1 r2c2=142.877±6.584（Young/Total Contact area A）
+405	OK		high	041 Table1 r2c3=131.852±10.934（Young/Total Contact area B）
+406	OK		high	041 Table1 Elderly/Total 行 r6c5=592.178±95.362（Maximum force A）
+407	OK		high	041 Table2 r2c2=270.869±70.830（Young/Total Peak pressure A）
+408	OK		high	041 Table2 r6c4=213.564±45.475（Elderly/Total Peak pressure C）；分组2、面罩3、指标区4
+409	OK		high	043 分类=应用能力（r8–r9）下辖一级 r8c1=应用广度、r9c1=应用深度
+410	OK		high	043 其他文字「文档语言：中文（简体），无英文」
+411	OK		high	043 Table1 表头 分类|一级|二级，col_count=3
+412	OK		high	043 Table1 r0c0=分类
+413	OK		high	043 Table1 r0c2=二级
+414	OK		mid	043「一级」列去重 6 项（模型能力/工具平台能力/开放性/应用广度/应用深度/应用生态）；「分类」列仅 3 项
+415	OK		high	043 产品能力 rowspan=7（r1–r7）下辖一级 模型能力、工具平台能力、开放性
+416	OK		high	043 应用能力 r8c1=应用广度（另一项 r9c1=应用深度）
+417	OK		high	043 生态能力 r10–r11 下辖唯一一级 r10c1=应用生态（rowspan=2）
+418	OK		high	043 r3c2=功能丰富度；开放性第二项 r7c2=对用户数据隐私保护、数据安全措施；r8c2=已覆盖的行业数

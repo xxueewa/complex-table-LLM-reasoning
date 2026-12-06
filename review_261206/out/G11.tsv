@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+599	OK		high	Table1 表头 r0 共 11 格，文本/row/col/rowspan/colspan 与 extract 逐格一致（含空首格、*Rain distrib.）
+600	OK		high	Table1 Traralgon Ck (Vic) r1c1 Area=8700
+601	OK		high	Table1 Redhill (NSW) r2c2 Species=P. radiata
+602	OK		high	Table1 Pine Ck (Vic) r3c3 % Area planted=100
+603	OK		high	Table1 Glendhu 2 (NZ) r5c9 BFI=0.64
+604	OK		high	Table1 Cathedral Peak 3 r7c4=1504（Cathedral Peak 2 r6c4=1436 未误取）
+605	OK		high	Table1 Lambrechtbos B r9c6 Pre-treatment=17（Forest age r9c7=20 未误取）
+606	OK		high	1436(r6c4)+1504(r7c4)=2940
+607	OK		high	BFI 列 c9 最大 0.87，对应 Lambrechtbos B (SA)
+608	OK		high	8700(r1c1)−27(r10c1)=8673
+609	OK		high	Table5 表头 2 行 7 列，Estimated from Fig. 4 跨 c5-c6，逐格与 extract 一致
+610	OK		high	Table5 Cathedral Peak 2 r2c1 Year=21
+611	OK		high	Table5 Lambrechtsbos B Published low flow c4=78（Estimated c6=63 未取）
+612	OK		high	Table5 Redhill Estimated low flow c6=100
+613	OK		high	Table5 Biesievlei r6c2 原文即 1388 (+6)
+614	OK		high	Table5 Stewarts Ck 5 Published total c3=69
+615	OK		mid	Table5 r9 Average reduction 行 Estimated 组 c5=32、c6=35
+616	OK		mid	Published total 66(r7c3)−Estimated total 75(r7c5)=−9，按题面先后顺序
+617	OK		high	Published low flow 列 c4：48/53/34/78/62/100/空/<20，最大 100 在 Redhill
+618	OK		high	CP2 r2c5=57、CP3 r3c5=62（原文62d），(57+62)/2=59.5
+619	OK		high	Table1 表头 r0 共 6 格，文本与 extract 完全一致
+620	OK		high	Table1 营业收入 r1c3(2024E)=21021
+621	OK		high	Table1 净利润 r3c4(2025E)=2764
+622	OK		high	Table1 每股收益 r5c5(2026E)=0.63
+623	OK		high	Table1 EBIT Margin r6c3(2024E)=15.5%
+624	OK		high	Table1 市盈率 r8c2(2023)=8.4
+625	OK		mid	值在 Table2 基础数据 r2c1=6.50 - 7.00 元，与当前一致（空格属格式差异）
+626	OK		high	24601(r1c5)−21021(r1c3)=3580 百万元
+627	OK		high	2397+2764+3002=8163（Table1 净利润 r3 c3/c4/c5）
+628	OK		high	PE 行 r8：11.3/8.4/11.3/9.8/9.0，最低 8.4 对应 2023
+629	OK		high	图7 表头 r0 共 10 格（含空首格，2022A…2024H2），与 extract 逐格一致
+630	OK		mid	图7 收入金额 r1 c3/c4/c5=21021/22776/24601（表单位百万元）；若gold按亿元则为210.2/227.8/246.0
+631	OK		mid	表内无前值行，取正文1「前值 220.2/247.7/275.3 亿元」，与当前一致
+632	OK		high	毛利率 r13 c3/c4/c5=44.4%/44.6%/44.6%
+633	OK		high	销售费用 r20c3(2024E)=22.6%，正文3 印证
+634	OK		high	净利润率 r30c4(2025E)=12.1%，正文4 归母净利率印证
+635	OK		mid	表内无前值行，取正文「归母净利润前值 28.5/32.7/36.2 亿元」，与当前一致
+636	OK		mid	前值 275.3−调整后 246.0=29.3 亿元；用 24601 得 29.29，属精度差异
+637	OK		mid	22.6%(r20c3)−21.5%(正文前值 2024E)=1.1 百分点
+638	UNSURE	8163 | 81.6	low	口径分歧：表 r28 c3-c5 合计8163百万元；正文调整后24.0/27.6/30.0亿元合计81.6；题面未给单位
+639	OK		high	Table4 关键财务与估值指标表头 6 格与 extract 逐格一致
+640	OK		high	资产负债表 资产总计 r10c5(2026E)=39270
+641	OK		high	利润表 营业收入 r1c3(2024E)=21021
+642	OK		high	利润表 销售费用 r4c4(2025E)=4897
+643	OK		high	现金流量表 净利润 r1c1(2022)=2155
+644	OK		high	资产负债表 负债合计 r18c5(2026E)=22388（21023+1365）
+645	OK		high	资产负债表 股东权益 r20c2(2023)=16050（33713−17675+12）
+646	OK		high	39270(r10c5)−22388(r18c5)=16882
+647	OK		high	24601(利润表 r1c5)−21021(r1c3)=3580
+648	OK		high	2155+2952+2397+2764+3002=13270（利润表 r15 c1-c5）
+649	OK		high	Table2 表头 2 行 10 列，Before 跨 5 列、After 跨 4 列，逐格与 extract 一致
+650	OK		high	TABLEFORMERLARGE inter r11 Before test c2=81.6
+651	OK		high	TAPASBASE r4 After Perturb test c6=71.2（Before c2=72.3 未取）
+652	OK		high	Eisenschlos et al. (2020) testsimple Before c3=92.3（After c7 为 –）
+653	OK		high	Table3 WTQ TABLEFORMERLARGE inter-sqa r10c2(test)=52.6
+654	OK		high	Table3 WTQ TAPASLARGE inter-sqa r9c1(dev)=49.9
+655	OK		high	TABLEFORMERBASE inter r9 testcomplex c4=73.1（After c8 同为73.1）
+656	OK		high	80.6(r10c2)−79.2(r10c6)=1.4
+657	OK		high	Table3 test 列最大 52.6（r10 TABLEFORMERLARGE inter-sqa），高于 50.4
+658	OK		high	93.3(r11c7)−75.9(r11c8)=17.4

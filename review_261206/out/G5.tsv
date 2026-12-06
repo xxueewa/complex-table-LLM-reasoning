@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+239	OK		high	025 r2 Sample Size：Residential Total c3=297、Small Commercial Total c6=300，顺序住宅→商业一致
+240	OK		mid	025 r9 Never 行 Residential Inland c1 原格=36（未印%）；取值一致，仅百分号格式差异
+241	UNSURE	-- | 0 | ""	low	025 r3c2 原格印为 --（无数据）；number 题型下 0 / 空串 / -- 三种口径均可能，无法确定
+242	OK		high	025 r4 Two times a year：c1=9、c2=7%、c3=8、c4=14、c5=17、c6=16，顺序与题面一致
+243	OK		high	025 Residential Total(c3)：r5 Once a year=15、r9 Never=33 均≥15；其余 1/8/10/10/13/2 不足 15
+244	OK		high	025 c3 最大值 r9 Never=33；Sample Size 行 297 不属频率选项，已排除
+245	OK		high	025 c3 列 r6 Once every two years=10、r7 Once every three years=10，列内无其他 10
+246	OK		high	025 r10 Don't know/Refused：Residential Total c3=2 < Small Commercial Total c6=4，商业更高
+247	OK		mid	025 Sample Size：236+61=297（住宅）、235+65=300（商业），全样本合计 597；六格直加 1194 重复计 Total
+248	OK		high	025 Small Commercial Total(c6)：r6=6、r7=2、r8=5、r10=4 低于 10%；19/16/23/25 及 n/a 不计
+249	OK		high	026 Wrong Dose r2：1Q2017=3、2Q2017=1，3Q/4Q 为空单元格；题面 2027 实为表内 2017
+250	OK		high	026 其他文字：语言 English，无其他语言混排
+251	OK		high	026 Table1 col_count=8：空白行名列+Units+Baseline 4Q2016+1Q~4Q2017+YTD
+252	UNSURE	Units | Target	mid	026 r0c0 为空白表头，最左有字表头 r0c1=Units（备选首列首个字段 Target）；同批 040/056/057 均取最左有字表头，空串可疑
+253	OK		high	026 表头 r0c7=YTD
+254	OK		high	026 Total 行 r15c2=11（各差错行 baseline 1+1+7+1+1=11）
+255	OK		high	026 Total 行 r15c3=30（3+2+3+2+10+1+8+1=30）
+256	OK		high	026 Total 行 r15c4=12（1+2+5+3+1=12）
+257	OK		high	026 Total 行 r15c5=8（Wrong Dose 3 + Omission 5）
+258	OK		high	026 r15c6=1、r15c7=51；Wrong Patient r9c7=4；Procedure Not Followed r12c7=14
+259	WRONG	OCR benchmark table	mid	027 图内无标题，extract 其他文字明载主表标题（按 hint）=OCR benchmark table；同批无标题的 021/022 亦取 hint，空串不应是答案
+260	OK		high	027 其他文字：中英混合（模型名/基准名英文，类别标签中文）
+261	OK		high	027 Table1 col_count=8（1 个空白列名 + 7 个模型列）
+262	OK		mid	027 r0c0 空白，最左有字表头 r0c1=GLM-OCR；与 040/056/057 取最左有字表头同口径
+263	OK		high	027 表头 r0c7=GPT-5.2-2025-12-11
+264	OK		high	027 r3 OmniDocBench v1.5 行 GLM-OCR 列 c1=94.6
+265	OK		mid	027 r5 OCRBench (Text) GLM-OCR c1=94.0；输出 94 仅去小数位，属格式差异
+266	OK		high	027 r7 UniMERNet GLM-OCR c1=96.5
+267	OK		high	027 r9 PubTabNet GLM-OCR c1=85.2
+268	OK		high	027 GLM-OCR(c1)：r10 TEDS_TEST=86.0、r12 Nanonets-KIE=93.7、r13 Handwritten-Forms=86.1；突出显示为蓝绿框 GLM-OCR
+269	UNSURE	学期课程表 | 20  -20  学期第 学期课程表	low	028 表框上方标题原文「20  -20  学期第   学期课程表」（年份/学期留空），hint 为「学期课程表」；两者不一致，空格与下划线无法确定
+270	OK		high	028 其他文字：中文为主，课程名含 windows 等英文技术词
+271	OK		high	028 Table1 col_count=6（时间+周一至周五），网格 11×6 全覆盖
+272	OK		high	028 表头 r0c0=时间
+273	OK		high	028 表头 r0c5=星期五
+274	OK		high	028 表框上方「院系：计算机网络工程」
+275	OK		high	028 表框上方「专业：计算机网络技术」
+276	OK		high	028 表框上方「班级：XX网络1班」
+277	OK		mid	028 r1c1=r2c1=windows网络服务搭建配置与管理(1-15周)，两节各写一遍，文本与答案一致
+278	OK		high	028 r1c3/r2c3=大学生心理健康教育(1-4周)；r9c5/r10c5=网络设备及应用(1-16周)；表中无午休行取空串；星期列 5
+279	OK		high	029 Table1 col_count=3（Fag/Antall endelig valg/Antall grupper）
+280	OK		high	029 其他文字：挪威语（Norsk），无中文
+281	OK		high	029 两张表均 3 列，extract 其他文字可见主表列数=3
+282	OK		mid	029 Table1 r0c0=Fag；Table2 首列表头为空白，题未指定表故取第一张表
+283	OK		high	029 Table1 r0c2=Table2 r0c2=Antall grupper
+284	OK		high	029 Table1 r1 Matematikk R1 列 c1=33
+285	OK		high	029 Table1 r9 Rettslære 1 列 c1=60
+286	OK		high	029 Table1 r10 Sosiologi og sosialentr. 列 c1=61
+287	OK		high	029 Table2 r1 Matematikk R2 列 c1=10
+288	OK		high	029 Table2 r16c1=0、r19c1=11、r20c1=21；两表 Antall endelig valg 最大 61=r10 Sosiologi og sosialentr.
+289	OK		high	030 无独立标题行，表标题即首列表头 r0c0=Povinnosti výrobcu
+290	OK		high	030 其他文字：斯洛伐克语（slovenčina）
+291	OK		high	030 Table1 col_count=3
+292	OK		high	030 表头 r0c0=Povinnosti výrobcu
+293	OK		high	030 表头 r0c2=Komentár
+294	UNSURE	9 | 8	mid	030 数据行 8（义务1.–8.）、含表头共 9（row_count=9）；「行数」未限定，同文档列数题按可见主表计，故 9 更可能
+295	OK		high	030 r1c0「1. vrátiť prevádzkovateľovi…」首个动词为 vrátiť
+296	OK		high	030 r2c0「2. predložiť PDS potvrdenie…」首个动词为 predložiť
+297	OK		mid	030 r3c0 期限句 najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky；po 15. auguste 属适用条件
+298	OK		high	030 r5c0=15. apríla、r6c0=15. augustu、r8c0=31.12.、法律依据列名 r0c1=Prislúchajúci právny predpis

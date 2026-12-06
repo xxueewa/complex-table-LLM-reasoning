@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+419	OK		mid	extract Table1 标题即「中标项目表」；图内无caption，按hint取表名，与答案一致
+420	OK		high	Table1 全表简体中文，仅编号与百分比含字母数字，判「中文」正确
+421	OK		high	Table1 col_count=7（编号/名称/中标单位/项目经理/中标价/工期/签订时间），与答案7一致
+422	OK		high	Table1 r0c0 原文「标段（包）编号」，全角括号，与答案逐字一致
+423	OK		high	Table1 r0c6「合同签订时间」（图中折为「合同签订时」「间」），答案正确
+424	OK		high	Table1 r1c0 原文 A3304810620000488001001（图中折两行），与答案一致
+425	OK		high	Table1 r1c1「新昌县水利水电局2023-2024年度小额（水利）工程」，逐字一致
+426	OK		high	Table1 中标单位列第1数据行 r1c2「浙江前卫建设有限公司」，一致
+427	OK		high	Table1 r2c2 第2家「新昌县佳泰市政园林建设有限公司」，一致
+428	OK		mid	Table1 r1：中标价10.41%、工期文字说明、项目经理王永平、签订2023年4月12日，4项顺序与题面一致
+429	OK		mid	图内无caption，取hint表名「FinTabNet and PubTabNet results」，与extract Table1名一致
+430	OK		high	Table1 列名与方法名全英文，无中文，判「英文」正确
+431	OK		high	Table1 col_count=4（Methods/Training Dataset/S-TEDS/TEDS），与答案4一致
+432	OK		high	Table1 r1c0「Methods」为列名行最左，一致
+433	OK		high	Table1 r1c3「TEDS」为列名行最右，一致
+434	OK		high	Table1 r6（FinTabNet组 VAST）c2=98.63，一致
+435	OK		high	Table1 r6 c3=98.21，一致
+436	OK		mid	r8（TabStructNet [31]）c3=90.10，答案90.1仅数值格式差异，语义正确
+437	OK		mid	r9（FLAG-Net [20]）c3=95.10，答案95.1为同值格式差异
+438	OK		mid	r20c3=96.31、r18c2=97.50、训练数据集PTN（多数且该两行均为PTN）、分组数FinTabNet+PubTabNet=2，顺序一致
+439	OK		high	Table1 r5c5「上海工业园区88号」（Pick-Up Locations 接送地点），一致
+440	OK		mid	字段名均为「English 中文」并列（如Vehicle department 用车部门），判中英双语合理
+441	OK		high	按第0行最细层3字段名+3取值=6列，与答案6一致
+442	OK		high	Table1 r0c0「Vehicle department 用车部门」，一致
+443	OK		high	第0行最右字段名「Number of passengers 乘车人数」（其右为取值14人），一致
+444	OK		high	Table1 r0c1=合合信息，一致
+445	OK		high	Table1 r0c3=2020年5月20日，一致
+446	OK		high	Table1 r0c5=14人，一致
+447	OK		high	r1c1（colspan=5）「上海静安区市北 · 云立方A座」，逐字一致
+448	OK		high	r5c3=021-88888888与司机姓名同块为司机联系电话；Car reason=公务出行；r5c0沪M888888；合小安，顺序一致
+449	OK		mid	r3c1「1534914xxxx」末4位为x，按「几位被加密」口径=4，与答案一致
+450	OK		mid	全篇中文为主，仅E-mail/PS/CAD/Adobe等英文夹杂，判「中文」合理
+451	OK		mid	最细层9列（姓名/雅资/…/1992.5+最右空白照片栏），与答案9及extract一致
+452	OK		high	Table1 r0c0「姓名」，一致
+453	OK		high	r0c6「出生日期」为第0行最右字段名（其右为取值1992.5与空白照片栏），一致
+454	OK		high	Table1 r0c1「雅资」，一致
+455	OK		high	Table1 r0c3「男」，一致
+456	OK		high	Table1 r0c7「1992.5」，一致
+457	OK		high	r1c5「湖北」（字段名r1c4籍贯），一致
+458	OK		high	学历专科(r2c3)、毕业院校三峡大学(r2c5)、联系电话1534914xxxx(r3c1)、求职意向园林设计师(r4c1)，顺序一致
+459	UNSURE	资产负债表 | 合并资产负债表 | （空字符串）	mid	图内无表标题行，顶部仅一行被裁切的文字残留；extract表名为「合并资产负债表」，空串是否命中gold无法确定
+460	OK		high	科目名全中文+阿拉伯数字金额，无英文，判「中文」正确
+461	OK		high	Table1 col_count=3（项目/期末余额/年初余额），一致
+462	OK		high	Table1 r0c0「项目」，一致
+463	OK		high	Table1 r0c2「年初余额」，一致
+464	OK		high	r2c1=5288011738.39（图5,288,011,738.39），一致
+465	OK		high	r2c2=2629981089.49（图2,629,981,089.49），一致
+466	OK		high	r8c1=389409537.65（图389,409,537.65），一致
+467	OK		high	r9c2=509510514.92（图509,510,514.92），一致
+468	OK		high	r21c1=7059703916.00、r21c2=4428852485.11、r29c1=11211345599.37、r30c1=344034065.45，逐项一致
+469	OK		mid	Table1第0行为「商品名称 | NIKE SB COACHES 樱花粉 男女教练夹克」，首行标题取字段名「商品名称」，一致
+470	OK		mid	中文为主，商品名与介绍含NIKE SB COACHES、Nike SB Shield等英文，与extract表述相符
+471	UNSURE	4 | 6	mid	商品信息区最细4列（x约9/97/325/412/642），商品数据区6列；「主表」指向不明，6可能应为4
+472	OK		mid	Table1 最左字段名 r0c0「商品名称」，一致
+473	OK		mid	Table1 第3行最右字段名「注意事项」（第1、2行最右为产地1/产地2），extract标注Q473即此
+474	OK		high	Table1 r1c1「耐克」，一致
+475	OK		high	Table1 r2c1「聚酯纤维」，一致
+476	OK		high	Table1 r1c3「中国 829510 -678」原样含空格，逐字一致
+477	OK		high	Table1 r2c3「印尼 829509 -678」原样含空格，逐字一致
+478	OK		high	洗涤建议r3c1冷水机洗；Table2 XL=c5、M=c3：衣长r2c5=77、胸围r3c3=95、适合身高r4c5=175-185，顺序一致

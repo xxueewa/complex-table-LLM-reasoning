@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+479	OK		high	Table3 r0 四格：特殊关系确认：否/价格影响确认：否/支付特许权使用费确认：否/自报自缴：，逐项一致
+480	OK		high	051extract 其他文字：简体中文为主，含英文/数字（FOB、ROSSINKA、84818090.00），答案同义
+481	UNSURE	8 | 9	mid	051extract 标可见主表列数 8（按表头区 r4 八列）；但同版式 052 取商品明细表 9 列并经核验，8/9 口径冲突
+482	OK		high	Table1 r1c0=境外收货人（r0/r2 最左格为空，extract 已标 Q482 取此）
+483	OK		high	Table1 r4c7=杂费，即最细一行最右字段名
+484	WRONG	Yes	mid	extract 其他文字：页面左上角有海关徽标图标，并标 Q484 含图标、不含二维码；当前答案为空，应填 Yes
+485	OK		high	Table2 项号 1-5 为明细行，答案 Yes 正确
+486	OK		high	Table2 仅 5 项明细，全表无合计/总计行，答案 No 正确
+487	OK		high	extract：图片 landscape 2048×1448 横向扫描，Yes 正确
+488	OK		high	无税率列（仅征免列）、有出口日期与申报日期、有申报单位及海关批注签章，[No,Yes,Yes] 正确
+489	OK		high	Table2 r1c2=注塑机MA3200ⅡS/1700、r2c2=注塑机MA860/260G，顺序一致
+490	OK		high	extract 语言项：简体中文为主，夹带英文与数字（SOUTH MANILA/PALLETS/CIF/USD），一致
+491	OK		high	Table2 表头 9 列（项号至征免），extract 标可见主表 9 列
+492	OK		high	Table2 r0c0=项号
+493	OK		high	Table2 r0c8=征免
+494	OK		high	Table3 r0：报关人员、报关人员证号、电话、海关批注及盖章，属审核签字栏，Yes
+495	OK		high	仅有 HS 商品编号 8477101090，无企业内部物料编码，No 正确
+496	OK		high	Table2 c2 列名即商品名称及规格型号，值含 MA3200ⅡS/1700，Yes
+497	OK		high	Table2 c3 数量及单位，值 1 台，Yes
+498	OK		high	单价列存在（值打码）、总价及运费50保费82.06、2 行明细、页面纵向非横向，[Y,Y,Y,N] 正确
+499	OK		high	Table1 r0 colspan=2 标题行=Nutrition Facts
+500	OK		high	053 全表纯英文（Serving Size、Amount Per Serving、% Daily Value）
+501	OK		high	Table1 col_count=2（营养素名+含量），维矿区同网格并排
+502	OK		high	无独立表头行，左列首个字段名 r1c0=Serving Size（r0c0 为标题），与他卷取法一致
+503	OK		mid	右列为含量列，r12 有 % Daily Value 标题（r2 值列无表头），取此与右列定位自洽
+504	OK		high	Table1 r1c1=About 1/4 cup (7g)
+505	OK		high	Table1 r2c1=About 4
+506	OK		high	Table1 r4c1 Calories=25
+507	OK		high	Table1 r5c1 Total Fat=0g
+508	OK		high	r7c1=0mg、r8c1=6g、r10c1=4g、r11c1=0g，顺序一致
+509	OK		high	extract 其他文字：标题 Voeding / Nutrition（表内 r0 为 Gemiddelde waarden per…）
+510	OK		high	行名荷法并列：Vetten / Matières grasses、Eiwitten / Protéines、Zout / Sel
+511	OK		high	Table1 col_count=4（项目/100 g/125 g/% RI* % AR**）
+512	OK		high	Table1 r0c0=Gemiddelde waarden per: Valeurs moyennes pour :
+513	OK		high	Table1 r0c3=% RI* % AR**
+514	OK		high	Table1 r1c1=255 kJ 60 kcal
+515	OK		high	Table1 r1c2=319 kJ 75 kcal
+516	OK		high	Table1 r2c1=0 g（Vetten/脂肪×100 g）
+517	OK		high	Table1 r4c1=3,5 g（逗号为小数点，原样保留）
+518	OK		high	r4c2=4,4 g、r7c1=12 g、r7c2=14 g、r8c1=0,11 g，顺序一致
+519	OK		high	extract 其他文字：页面顶部居中标题=套餐表
+520	OK		high	extract 语言项原文：简体中文为主，夹带英文/型号与单位（DDR4、i7-8750H、P2000）
+521	OK		high	Table1 col_count=13（套餐至活动价）
+522	OK		high	Table1 r0c0=套餐
+523	OK		high	Table1 r0c12=活动价
+524	OK		mid	Table1 r1c0=官方标配(原封)，为套餐列首个分类值；题面为「之一」，可接受
+525	OK		high	extract：红色文字=套餐A/B/C/E/F(定制)、加内存/加机械硬盘(定制)及固态硬盘部分容量，是
+526	OK		high	内存列 8G DDR4/16G DDR4，r10/r11 备注仅限DDR4，是
+527	OK		high	c11 价格、c12 活动价 两列存在，是
+528	OK		high	活动价最小 399（加1000G机械硬盘行）、最大 79999（套餐H）；注2 免费换新属退换规则；注1/2/3 共 3 条
+529	UNSURE	6 | 8	mid	正文蓝色标签 6 个（Day2 上午/下午两块、Day3、Day5 上午/下午）；若含 Day1 机会发现、Day6 路演与成果两表头标签则为 8
+530	OK		high	extract 语言项：简体中文为主，夹带英文术语（AI、MVP、Vibe Coding、Pitch Deck）
+531	OK		high	主表 7 列（1 时间列+Day1-Day6），r0 共 7 格
+532	OK		mid	r0c0 无文字；最左有文字表头为 r0c1 Day 1/机会发现（原文 Day 1 / 机会发现，双行），与 051/053 空首格取法一致
+533	OK		high	Table1 r0c6=Day 6 / 路演与成果
+534	OK		high	extract 其他文字：天数 6（Day 1-Day 6）
+535	OK		high	时间轴 9:30|12:00 至 22:00，覆盖上午/中午/下午/傍晚/晚间分区，是
+536	OK		high	r1c6 项目路演（Day6 上午）、r5c5 路演演练，是
+537	OK		high	r3c3 MVP AI开发实战、r5c3 MVP开发推进，是
+538	OK		high	自由调整 2 处（r2/r4）、评审记录 3 处（r5 c2/c4/c5）、复盘 2 处；末行时段 r7=22:00
