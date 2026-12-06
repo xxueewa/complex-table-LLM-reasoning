@@ -25,7 +25,7 @@ id	answer	confidence	note
 592	[24,24,0]	low	Table 13 Classical Poetry r10c2/c3/c4 = 指令遵循组 DS/Gem/Tie 三值；脚本草稿[24,24,0,50,50,0]把同组 DS%/Gem%/Tie% 也带上，取值个数口径待定（备选[24,24,0,50.00,50.00,0.00]）
 593	76.79	high	Table 13 Writing Style (文笔) r9c11 = 写作质量组 DS%；指令遵循组 DS% 在 r9c5=72.32
 594	52.17	high	Table 13 General Narrative (泛记叙文) r15c6 = 指令遵循组 Gem%；写作质量组 Gem% 在 r15c12=34.78
-595	[4,2,0]	low	Table 13 Creative Writing r17c8/c9/c10 = 写作质量组 DS/Gem/Tie 三值（勿取指令遵循组 r17c2/c3/c4=2,4,0）；脚本草稿[4,2,0,66.67,33.33,0]多带百分比，个数口径待定（备选[4,2,0,66.67,33.33,0.00]）
+595	[4,2,0]	high	经人工核验 062extract.md：Table13 Creative Writing r17 写作质量组 DS/Gem/Tie=4/2/0；答案确认
 596	515	high	写作质量组 DS r2c8 672 − 写作质量组 Gem r2c9 157 = 515；脚本草稿 349 用了指令遵循组 DS r2c2 504，属跨组错配
 597	Lyrics (歌词)	high	Table 13 指令遵循组 DS% 列 c5，遍历子类 r2–r19：60.58/55.67/62.32/54.95/67.25/66.94/66.07/72.32/50.00/53.49/26.67/74.07/62.50/47.83/55.56/33.33/100.00/50.00，仅 Lyrics 26.67<30；Total r20 60.03 不计
 598	591	high	Table 13 Fan Fiction r4：指令遵循组 DS r4c2 253 + 写作质量组 DS r4c8 338 = 591

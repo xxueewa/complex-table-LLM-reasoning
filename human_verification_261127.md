@@ -1,20 +1,22 @@
-# 人工复核后待确认清单（11 题）
+# 人工复核记录（11 题，已核验）
 
 - 生成时间：2026-11-27 20:09:33（本地时间）
+- 最终核验：2026-12-06
 - 生成脚本：`node files/scripts/build_human_verification_261127.js`
 - 来源：`human_verification.md` 的 184 条复核结果
-- 复核口径：**184 = 已处理 173 + 仍待定 11**
-  - 已处理：20 条改答案、2 条确认等价、151 条保持原值（含 Q899）
-  - 待定：md 答案与同题「原因」列或 extract/原图明确冲突的 11 条
-- 答案列：`submit-answer.xlsx` 当前实际提交值；原因列附 md 拟改值与本次保留依据
+- 复核结论：**11/11 已按核验后的 extract 逐题确认，当前答案全部保持不变**
+  - 003/024/025/052/055/056/062 的 extract 内容正确
+  - 036extract 修正手写批注 `19CT` → `1PCT`（Q354 数值段仍为 121.75）
+  - 080extract 修正 2016 年 Net Increase in Cash `26490` → `28480`（Q769 行对应仍为 45）
+- 答案列：`submit-answer.xlsx` 当前实际提交值；原因列保留原不确定点与本次核验依据
 - 图片：沿用 `human_verification.md` 的缩略图，可点击查看原图
 
-| 题号 | 图片 | 问题 | 答案 | 不确定的原因 |
+| 题号 | 图片 | 问题 | 答案 | 原不确定原因与核验依据 |
 |---|---|---|---|---|
 | Q19 | <a href="files/output_images/003/embedded01.jpg" target="_blank"><img src="files/output_images/003/embedded01.jpg" width="120" alt="embedded01.jpg" loading="lazy"></a> | 营业总收入由那些项组成？ | ["主营业务收入","其他业务收入"] | 003合并利润表r1营业总收入下无子项拆分，注释36明细未抽取，按标准口径推测 【复核未采纳 md 值】md 拟改为：["营业成本","税金及附加","销售费用","管理费用","研发费用","财务费用","其他收益","投资收益","净敞口套期收益","公允价值变动收益","信用减值损失","资产减值损失","资产处置收益"]；保留依据：13 项是营业利润以下项目；营业总收入标准构成为主营业务收入+其他业务收入 |
 | Q238 | <a href="files/images/024.png" target="_blank"><img src="files/images/024.png" width="140" alt="024.png" loading="lazy"></a> | 请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。 (hint: Services performed and frequency) | [20,2,10,2] | 024 r6"Have never had equipment serviced" Inland=20；024无Don't know/refused与"once every two years"行，按同族025 Table1 r10c3=2、r6c1=10推得；主分区数=2 【复核未采纳 md 值】md 拟改为：[20,2,10,42]；保留依据：同题原因与 024extract 均写「主分区数量=2」 |
 | Q248 | <a href="files/images/025.png" target="_blank"><img src="files/images/025.png" width="140" alt="025.png" loading="lazy"></a> | 在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。 | ["Once every two years","Once every three years","Once every four years or less frequently","Don’t know/Refused"] | 025 Small Commercial Total列(c6)：6、2、5、4<10；Sample Size(300)与Installed Central AC(n/a)排除；"Don't know/Refused"作是否计入需推断 【复核未采纳 md 值】md 拟改为：["Two times a year","Once a year or annually","Once every two years","Once every three years","Once every four years or less frequently","Never","Don’t know/Refused"]；保留依据：16%/23%/25% 不低于 10%；同题原因只列 6/2/5/4 四项 |
-| Q354 | <a href="files/images/036.jpg" target="_blank"><img src="files/images/036.jpg" width="140" alt="036.jpg" loading="lazy"></a> | 手写批注的值是什么？ | 121.75 | 手写批注三段 19CT/121.75/1.2，题型为 number 故取其中的数值段 121.75；若口径要三段需改为字符串 【复核未采纳 md 值】md 拟改为：1 pct,121.75,1.2；保留依据：该题为 extract/number，同题原因明确取数值段 121.75 |
+| Q354 | <a href="files/images/036.jpg" target="_blank"><img src="files/images/036.jpg" width="140" alt="036.jpg" loading="lazy"></a> | 手写批注的值是什么？ | 121.75 | 手写批注三段 1PCT/121.75/1.2，题型为 number 故取其中的数值段 121.75；若口径要三段需改为字符串 【复核未采纳 md 值】md 拟改为：1 pct,121.75,1.2；保留依据：该题为 extract/number，同题原因明确取数值段 121.75 |
 | Q491 | <a href="files/images/052.jpg" target="_blank"><img src="files/images/052.jpg" width="140" alt="052.jpg" loading="lazy"></a> | 请给出该表可见主表的列数；如果图片基本为空则填写 0。 | 9 | 052 Table2 标注「可见主表，9 列」；若按 Table1 表头信息栏最细一行为 8，题目未指定表 【复核未采纳 md 值】md 拟改为：8；保留依据：052extract 标注商品明细表为「可见主表，9 列」 |
 | Q492 | <a href="files/images/052.jpg" target="_blank"><img src="files/images/052.jpg" width="140" alt="052.jpg" loading="lazy"></a> | 该表最左侧的表头或字段名是什么？ | 项号 | 052 Table2 r0c0；若指 Table1 表单区则最左字段为 境内发货人 【复核未采纳 md 值】md 拟改为：境内发货人；保留依据：052 可见主表 Table2 r0c0=项号 |
 | Q493 | <a href="files/images/052.jpg" target="_blank"><img src="files/images/052.jpg" width="140" alt="052.jpg" loading="lazy"></a> | 该表最右侧的表头或字段名是什么？ | 征免 | 052 Table2 r0c8；若指 Table1 最细一行则最右字段为 杂费 【复核未采纳 md 值】md 拟改为：""；保留依据：052 可见主表 Table2 r0c8=征免 |

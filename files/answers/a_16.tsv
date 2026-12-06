@@ -1,5 +1,5 @@
 id	answer	confidence	note
-769	45	low	080 Table1（46 行单表）：Balance 段 Cash=row16，六值 167971/181210/183715/211069/239550/272530 与 Cash Flow 段 Closing Cash Balance=row45 逐格相同。题型 number，故给 0 基行号 45（行标签为 Closing Cash Balance；若按 1 基则为 46）
+769	45	high	经人工核验 080extract.md：Balance Cash 六年度值与 CashFlow Closing Cash Balance row45 完全一致；0基行号 45；答案确认
 770	181210	high	080 Table1 row45 "Closing Cash Balance" col2(2013)=181210
 771	158311	high	080 Table1 row2 "Revenue" col6(2017)=158311
 772	2474	high	080 Table1 row13 "Net Earnings"(Income) col1(2012)=2474（row32 CashFlow Net Earnings 同值）
@@ -47,5 +47,5 @@ id	answer	confidence	note
 814	95.91	high	084 Table1 row10 Ortho-Dichlorobenzene col5 Viscosity m²/s=95.91
 815	April 25, 2017	high	084 Table1 row14 Phosphoric Acid 85% col11 Last update=April 25, 2017
 816	4899.3	high	084 Table1 col4 Density：Ferric Nitrate 364.04(row5) + n-Pentane 4535.26(row6) = 4899.30
-817	Stearalkonium Chloride	low	084 Table1 col3 Resistance index 可见 15 行最大值 0.9658 并列出现两次：Stearalkonium Chloride(row8) 与 Guar Gum(row13)；按表内先后取首行，若 gold 要求全部则应含 Guar Gum
+817	Stearalkonium Chloride, Guar Gum	high	同步自已提交 73.7 版人工修订（原 TSV 值: Stearalkonium Chloride）；人工复核最大值并列，保留两个化学品
 818	205	high	084 Table1 col8 Pack size：Ortho-Dichlorobenzene 105.00(row10) + Ethoxylated Fatty Acid 100.00(row11) = 205

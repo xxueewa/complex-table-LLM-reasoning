@@ -39,7 +39,7 @@ id	answer	confidence	note
 456	1992.5	high	047 Table1 r0c7
 457	湖北	high	047 Table1 r1c5（字段名 r1c4 籍贯）
 458	["专科","三峡大学","1534914xxxx","园林设计师"]	high	047 Table1 学历r2c3、毕业院校r2c5、联系电话r3c1、求职意向r4c1（按表中顺序）
-459	资产负债表	low	048 Table1 图内无caption行，最上方仅表头「项目|期末余额|年初余额」；图片顶端y<5有一行被裁切文字残留不可辨读，按报表科目性质推定为资产负债表，gold也可能取「项目」或hint「资产负债表（资产部分）」
+459		high	同步自已提交 73.7 版人工修订（原 TSV 值: 资产负债表）；人工复核图内无 caption，按空串
 460	中文	high	048 Table1 科目名全中文 + 阿拉伯数字金额，无英文
 461	3	high	048 Table1 col_count=3：项目/期末余额/年初余额
 462	项目	high	048 Table1 r0c0
