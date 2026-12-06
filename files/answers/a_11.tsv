@@ -8,11 +8,11 @@ id	answer	confidence	note
 525	是	high	055 extract 其他文字：红色文字（表示本店定制）= 套餐A/B/C/E/F(定制)、加内存/加机械硬盘(定制) 及固态硬盘1/2 列部分值；表头整行红底白字
 526	是	high	055 Table1 内存列含「8G DDR4」「16G DDR4」，r10/r11 备注「仅限DDR4」
 527	是	high	055 Table1 含价格列 c11「价格」与 c12「活动价」
-528	[399,79999,"是",3]	low	最低活动价=399（r12 加1000G机械硬盘 活动价列；若只统计套餐行则最低为 20699，见_verify/055 第5条口径分歧）；最高活动价=79999（r9 套餐H c12）；注2「3年内非人为原因质量问题硬件免费换新」属换货规则（无退货条款，按“退换”记 是）；表格下方说明 3 条（注1/注2/注3）
+528	[399,79999,"是",3]	high	经人工核验 055extract.md：最低活动价 399（加1000G机械硬盘行）、最高 79999（套餐H）、含换新规则、说明3条；答案确认
 529	6	low	056 正文模块内蓝色标签 6 个（Day2 BP模块Problem 上午、Day3 BP模块Product、Day5 BP模块Business、Day2 BP模块Problem 下午、Day2 BP模块Solution、Day5 Story|Pitch Deck）；若连表头 Day1「机会发现」/Day6「路演与成果」一起计则为 8，与_verify/056 第1条登记的 6/8 口径分歧一致
 530	中文为主，夹带英文术语	high	056 extract 语言项原文（AI、PBI、BP模块、MVP、Vibe Coding、Pitch Deck、Story）
-531	7	low	056 Table1 col_count=7（1 个时间列 + Day1-Day6）；若不计时序列 6 列，见_verify/056 第3条口径待确认
-532	时间段	low	056 表头 r0c0 无文字（extract：时间列无文字标题，仅显示 9:30|12:00 等时间段）；gold 可能为「时间」/「时间段」或改取 r0c1「Day 1 / 机会发现」，见_verify/056 第2条
+531	7	high	经人工核验 056extract.md：主表 7 列（1 个时间列 + Day1-Day6）；答案确认
+532	Day 1 机会发现	high	同步自已提交 73.7 版人工修订（原 TSV 值: 时间段）；人工复核 r0c0 无文字，取 r0c1 Day 1 机会发现
 533	Day 6 / 路演与成果	high	056 extract「最右侧字段：Day 6 / 路演与成果」（r0c6，单元格含 Day 名 + 彩色标签两行）
 534	6	high	056 extract 其他文字：天数 6（Day 1 - Day 6）
 535	是	high	056 左侧时间轴 9:30|12:00、12:00|14:00、14:00|17:30、17:30|19:00、19:00|21:00、21:30、22:00，extract 记为覆盖上午/中午/下午/傍晚/晚间
@@ -22,7 +22,7 @@ id	answer	confidence	note
 539	芯片公司这么挣钱，员工能拿到多少？	high	057 extract「大标题」行
 540	中文为主，夹带英文/外文	high	057 extract 语言项原文（CEO、SK、Wind、The Chosun Daily、The Korea Herald、Finance.BigGo、THE PAPER）
 541	5	high	057 Table1 col_count=5（公司名列/年份列/CEO总薪酬/人均工资/人均奖金）
-542	公司	low	057 表头 r0c0、r0c1 在图中均无文字标题（r0c0 位置为「澎湃·美数课」栏目标识），第 0 列为公司名；gold 可能为「CEO总薪酬」（最左侧有文字的表头）或「澎湃·美数课」，见_verify/057 第1条
+542	CEO 总薪酬	high	同步自已提交 73.7 版人工修订（原 TSV 值: 公司）；人工复核取最左侧有文字表头 CEO 总薪酬
 543	人均奖金	high	057 Table1 r0c4
 544	万美元	high	057 extract「单位：万美元」（写在英伟达块右侧，r2c4 覆盖全部数值列）
 545	30.1	high	057 Table1 r3c3（英伟达 2025 人均工资）

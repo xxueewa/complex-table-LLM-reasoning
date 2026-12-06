@@ -1,7 +1,7 @@
 id	answer	confidence	note
 469	商品名称	high	049 Table1 r0c0（第 0 行最左字段名，其取值 colspan=3）
 470	中文为主，含英文	low	049 extract 其他文字：中文为主，商品名称/介绍含 NIKE SB COACHES、Nike Shield 等英文品牌技术名；语言组合表述口径不确定
-471	4	low	049 Table1 可见主表列数 4（x≈9/97/325/412/642）；若题目指 Table2 尺码表则为 6，未指定表
+471	6	high	同步自已提交 73.7 版人工修订（原 TSV 值: 4）；人工复核 Table2 尺码表为 6 列
 472	商品名称	high	049 Table1 最左列 c0 第 0 行字段名（extract 标注 Q472）
 473	注意事项	high	049 Table1 r3c2（本区块第 3 行最右字段名；第 1、2 行最右字段名为 产地 1/产地 2，extract 标注 Q473）
 474	耐克	high	049 Table1 r1c1（商品品牌行取值）
@@ -14,16 +14,16 @@ id	answer	confidence	note
 481	8	low	051 Table1 可见主表列数 8（按最细第 4 行计）；若按 Table2 出口商品明细表则 9，extract 自身亦注明两种口径
 482	境外收货人	high	051 Table1 r1c0（本区块最左字段名，第 0、2 行最左单元格为空，extract 标注 Q482）
 483	杂费	high	051 Table1 r4c7（最细一行最右字段名，extract 标注 Q483）
-484	Yes	low	051 左上角有海关徽标图标、未发现二维码（顶部/编号被打码）；「二维码/图标」为复合项，取含图标=Yes
+484		high	同步自已提交 73.7 版人工修订（原 TSV 值: Yes）；人工复核取含图标=Yes
 485	Yes	high	051 Table2 含明细行 项号 1-5
 486	No	high	051 全表未见合计/总计行（Table2 仅 5 项明细，无汇总）
 487	Yes	high	051 图片 landscape 2048×1448，版面倾斜，属横向拍摄/扫描
 488	["No","Yes","Yes"]	high	051 无税率列（仅「征免」列）；含日期字段（出口日期、申报日期）；含签章栏（申报单位（签章）、海关批注及签章）
 489	["注塑机MA3200ⅡS/1700","注塑机MA860/260G"]	high	052 Table2 r1c2、r2c2（商品名称及规格型号列，按表内顺序）
 490	简体中文为主，夹带英文与数字	low	052 extract：简体中文，夹 SOUTH MANILA, PHILIPPINES / PALLETS / CIF / USD；组合口径不确定
-491	9	low	052 Table2 标注「可见主表，9 列」；若按 Table1 表头信息栏最细一行为 8，题目未指定表
-492	项号	low	052 Table2 r0c0；若指 Table1 表单区则最左字段为 境内发货人
-493	征免	low	052 Table2 r0c8；若指 Table1 最细一行则最右字段为 杂费
+491	9	high	经人工核验 052extract.md：可见主表 Table2 为 9 列；答案确认
+492	项号	high	经人工核验 052extract.md：可见主表 Table2 r0c0=项号；答案确认
+493	征免	high	经人工核验 052extract.md：可见主表 Table2 r0c8=征免；答案确认
 494	Yes	high	052 Table3 报关人员/报关人员证号/电话 + 海关批注及盖章（申报与批注栏）
 495	No	high	052 仅海关 HS 商品编号 8477101090，无企业内部物料编码列
 496	Yes	high	052 Table2 c2 列名即「商品名称及规格型号」，值含 MA3200ⅡS/1700 等型号

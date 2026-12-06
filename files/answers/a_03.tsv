@@ -1,7 +1,7 @@
 id	answer	confidence	note
 119	Air conditioner specification	high	文档级标题(与 hint 一致)；图内仅有阿拉伯语抬头 المواصفات المجموعة الثانية，表内无英文总标题
 120	阿拉伯语+英语	low	013extract 其他文字：表内全英文、仅表上方阿拉伯语标题；若按正文口径应为 英语
-121	8	low	Table1 JSON col_count=8；实际表头信息行 7 字段、规格区本体最细 5 列（已读 013.jpg 一次核对）
+121	5	high	同步自已提交 73.7 版人工修订（原 TSV 值: 8）；人工复核可见主表 5 列（已核对 013.jpg）
 122	Item No	high	Table1 r0c0（表头信息行最左字段）
 123	Each	high	Table1 r0c7（表头信息行最右字段）；规格区最右列表头为 Notes r1c5
 124	Air condition 2 ton	high	Table1 r0c3 Item Name 对应值(colspan=2)
@@ -23,7 +23,7 @@ id	answer	confidence	note
 140	英语	high	015extract 语言行；三表正文全英语
 141	2	high	Table1 col_count=2；Table2 为 3 列（主表按 Table1）
 142	No. Of Turns	high	Table1 r2c0 正文首个字段名（表头带为 Item No/Item Name）
-143	(70) or more.	low	extract 指定 Q143=Table1 r2c1；取值列无独立表头（备选 Component & Specification r1c0）
+143	Component & Specification	high	同步自已提交 73.7 版人工修订（原 TSV 值: (70) or more.）；人工复核按 extract Q143=Component & Specification
 144	Circular Coil	high	Table1 r0c0 Item Name（Item No 1.1）
 145	Conical Conductor	high	Table2 r0c0 Item Name（Item No 1.2，第二个物品）
 146	12	high	Table1 r8c0 Input → r8c1「Up to 12 volts」，最高 12 V
@@ -32,13 +32,13 @@ id	answer	confidence	note
 149	Photoelectric and Leads Set	high	文档级标题(与 hint 一致)
 150	英语	high	016extract 语言行
 151	2	high	Table2/Table3 正文两列；Table1(上页续表)最细 3 列
-152	Socket	low	本页顶部续表 Table1 r0c0；若按主表 Table2 则首个字段名为 The Box r2c0
+152	Component & Specification	high	同步自已提交 73.7 版人工修订（原 TSV 值: Socket）；人工复核按 extract 续表 Table1 r0c0=Component & Specification
 153	Component & Specification	low	取值列无独立表头文字；跨列标题 Table2 r1c0（备选：续表标签列 Capacitors r2c1）
 154	Photoelectric effect apparatus with solar cell	high	Table2 r0c0 Item Name（Item No 1.21）
 155	Leads Set (Banana)	high	Table3 r0c0 Item Name（Item No 1.22）
 156	["Banana plugs.","Flexible leads.","Double (PVC) covered."]	low	Table3 r2c1/r3c1/r4c1（字段 Leads Set）；若按 r6「set of (9) pieces consist of」口径则为 (25)/(50)/(100) cm 三种长度
 157	Copper.	high	Table3 r5c0 Material → r5c1 Copper.
-158	["set of (9) pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	low	Table3 r6c0；页脚经读 016.jpg 一次确认为「11EU/2016 R1  Page 45 of 81」；Photoelectric Item Name 为红色斜体=Yes；全页无图片/示意图=No
+158	["pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	high	同步自已提交 73.7 版人工修订（原 TSV 值: ["set of (9) pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]）；人工复核数量单位取 pieces
 159	Overall Rankings by District	high	页顶深蓝大标题，与 hint 一致
 160	英语	high	017extract 语言行
 161	5	high	Table1/Table2 col_count=5

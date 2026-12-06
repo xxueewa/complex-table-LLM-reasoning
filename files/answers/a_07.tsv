@@ -34,7 +34,7 @@ id	answer	confidence	note
 351	8	low	主表取 Table1 报关单表头信息区 col_count=8；若"主表"指 Table2 商品明细表则=10
 352	境内发货人	low	表头行数为0，Table1 r0c0；跨三个表存在歧义
 353	备案号	low	Table1 顶行最右字段 r0c6(colspan2)；若以商品明细表为主表则为「征免」
-354	121.75	low	手写批注三段 19CT/121.75/1.2，题型为 number 故取其中的数值段 121.75；若口径要三段需改为字符串
+354	121.75	high	经人工核验 036extract.md：手写批注为 1PCT | 121.75 | 1.2；extract/number 题取数值段 121.75；已修正 19CT→1PCT
 355	是	high	其他文字记载黑色墨水手写批注三段（y≈700–880）
 356	否	high	其他文字「多级表头：无」
 357	8539500000	high	Table2 r1c1

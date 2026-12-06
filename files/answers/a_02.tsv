@@ -54,7 +54,7 @@ id	answer	confidence	note
 103	学分（Credits）	high	Table1 r1c5，第1行最右字段名（extract 亦明确）
 104	trial	high	Table1 r1c1（课程代码的值）
 105	3	high	Table1 r1c5（学分/Credits 的值，整数）
-106	生物信息学算法原理	low	Table1 r2c1「中文：生物信息学算法原理」；同字段 r3c1 为英文「Algorithms in computational biology」，答案是否含英文名不确定
+106	生物信息学算法原理/Algorithms in computational biology	high	同步自已提交 73.7 版人工修订（原 TSV 值: 生物信息学算法原理）；人工复核保留中英文全名；英文拼写修正为 Algorithms
 107	培养计划课程	high	Table1 r4c1（课程性质/Course Type 的值）
 108	["双语/全英文（Chinese or English）","生命科学技术学院（School of Life Sciences and Biotechnology）","概率统计（Probability and Statistics）","韦朝春"]	high	Table1 r6c1、r7c1、r8c1、r9c1 依次为授课语言/开课院系/先修课程/授课教师
 109	(B) Co- Scholastic Achievement	low	extract 其他文字：Table 1 上方小节标题逐字为「(B) Co- Scholastic Achievement :」；是否需去括号编号与冒号不确定
