@@ -1,0 +1,90 @@
+id	answer_json	confidence	basis
+570	[869,536,159,174]	high	060 Table9 Total row r5: #869 AgentWin536 RAGWin159 Tie174
+571	16.2	high	060 Table10 V4 Agentic Search Tool Calls r1c1
+572	10453	high	060 Table10 V4 Retrieval Augmented Prefill r2c2
+573	289	high	060 Table11 Objective Q&A Subtotal # r5c2
+574	28.5	high	060 Table11 Subjective Subtotal V4% r13c6
+575	61.5	high	060 Table11 TOTAL tie% r14c8
+576	377	high	536-159=377 (Table9 Total AgentWin-RAGWin)
+577	218	high	1526-1308=218 (Table10 Output tokens)
+578	368	high	269+99=368 (Table11 TOTAL V4 win + V3.2 win)
+579	{"row_count":45,"col_count":9,"cells":[{"text":"Category","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Subcategory","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Internal Evaluation (内部综合评估)","row":0,"col":3,"rowspan":1,"colspan":6},{"text":"DS win","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Gem win","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":8,"rowspan":1,"colspan":1}]}	high	061 Table12 header rows0-1: Category/Subcategory/# + Internal Evaluation group
+580	[1349,879,436,34,65.16,32.32,2.52]	high	061 Table12 Business Writing Subtotal r11
+581	73.29	high	061 Table12 Email & Letter DS% r5c6
+582	98	high	061 Table12 Ad Copy Gem win r13c4
+583	68	high	061 Table12 Reflection DS win r23c3
+584	40	high	061 Table12 Dialogue DS% r30c6 = 40.00
+585	3170	high	061 Table12 Total (总计) # r44c2
+586	188	high	350-162=188 (Report DS win - Gem win)
+587	"Review (介绍评价)"	high	Everyday Writing DS%: Review 80.00 highest (others 53.47/71.00/75.56/77.27)
+588	642	high	386+256=642 (Media Writing Subtotal DS+Gem win)
+589	{"row_count":21,"col_count":14,"cells":[{"text":"Subcategory (文体)","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Instruction Following(指令遵循)","row":0,"col":2,"rowspan":1,"colspan":6},{"text":"Writing Quality (写作质量)","row":0,"col":8,"rowspan":1,"colspan":6},{"text":"DS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"DS","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":10,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":13,"rowspan":1,"colspan":1}]}	high	062 Table13 header rows0-1: Subcategory/# + Instruction Following 6col + Writing Quality 6col
+590	836	high	062 Table13 Fiction # r2c1
+591	26.67	high	062 Table13 Lyrics 指令遵循 DS% r12c5
+592	[24,24,0]	high	062 Table13 Classical Poetry 指令遵循 DS/Gem/Tie r10c2-c4
+593	76.79	high	062 Table13 Writing Style 写作质量 DS% r9c11
+594	52.17	high	062 Table13 General Narrative 指令遵循 Gem% r15c6
+595	[4,2,0]	high	062 Table13 Creative Writing 写作质量 DS/Gem/Tie r17c8-c10
+596	515	high	672-157=515 (Fiction 写作质量 DS win - Gem win)
+597	"Lyrics (歌词)"	high	Only subcategory with 指令遵循 DS% <30 (26.67)
+598	591	high	Fan Fiction 指令DS 253 + 写作DS 338 = 591
+599	{"row_count":11,"col_count":11,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Area (ha)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Species","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"% Area planted","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Mean annual rainfall (mm)","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"*Rain distrib.","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Pre-treatment (years)","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Forest age (years)","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Mean soil depth (m)","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"BFI","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Key references","row":0,"col":10,"rowspan":1,"colspan":1}]}	high	063 Table1 header row0: 11 cols, first col empty
+600	8700	high	063 Traralgon Ck Area r1c1
+601	"P. radiata"	high	063 Redhill Species r2c2
+602	100	high	063 Pine Ck % Area planted r3c3
+603	0.64	high	063 Glendhu 2 BFI r5c9
+604	1504	high	063 Cathedral Peak 3 Mean annual rainfall r7c4
+605	17	high	063 Lambrechtbos B Pre-treatment years r9c6
+606	2940	high	1436+1504=2940 (CP2+CP3 rainfall)
+607	"Lambrechtbos B (SA)"	high	Max BFI 0.87 at Lambrechtbos B row9
+608	8673	high	8700-27=8673 (Traralgon Ck - Biesievlei Area)
+609	{"row_count":10,"col_count":7,"cells":[{"text":"Catchment","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Rainfalla (mm)","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total flow reduction (%)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Low flow reduction (%)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Estimated from Fig. 4","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"Total flow reduction (%)b","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Low flow reduction (%)c","row":1,"col":6,"rowspan":1,"colspan":1}]}	high	064 Table5 header rows0-1 with Estimated from Fig.4 span2
+610	21	high	064 Cathedral Peak 2 Year r2c1
+611	78	high	064 Lambrechtsbos B Low flow reduction (%) r5c4
+612	100	high	064 Redhill Estimated low flow reduction r7c6
+613	"1388 (+6)"	high	064 Biesievlei Rainfall r6c2
+614	69	high	064 Stewarts Ck 5 Published total flow reduction r8c3
+615	[32,35]	high	064 Average reduction row estimated total/low flow r9c5-c6
+616	-9	medium	66-75=-9 (Redhill published total - estimated total)
+617	"Redhill"	high	Max published low flow reduction 100 at Redhill row7
+618	59.5	high	(57+62)/2=59.5 (CP2/CP3 estimated total)
+619	{"row_count":11,"col_count":6,"cells":[{"text":"盈利预测和财务指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	high	065 header row0: 指标 + 2022/2023/2024E/2025E/2026E
+620	21021	high	065 营业收入 2024E r1c3
+621	2764	high	065 净利润 2025E r3c4
+622	0.63	high	065 每股收益 2026E r5c5
+623	"15.5%"	high	065 EBIT Margin 2024E r6c3
+624	8.4	high	065 市盈率(PE) 2023 r8c2
+625	"6.50 - 7.00 元"	high	065 基础数据 合理估值 r2c1
+626	3580	high	24601-21021=3580 (2026E-2024E 营业收入)
+627	8163	high	2397+2764+3002=8163 净利润合计
+628	"2023"	high	PE 11.3/8.4/11.3/9.8/9.0 -> min 8.4 in 2023
+629	{"row_count":31,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022A","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023A","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"2023H1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"2023H2","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"2024H1","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"2024H2","row":0,"col":9,"rowspan":1,"colspan":1}]}	high	066 图7 header row0: blank + 2022A..2026E + 2023H1..2024H2
+630	[210.2,227.8,246]	medium	066 text: 调整后收入 210.2/227.8/246.0 亿元 (图7 收入金额 21021/22776/24601 百万元)
+631	[220.2,247.7,275.3]	medium	066 text: 收入前值 220.2/247.7/275.3 亿元
+632	[44.4,44.6,44.6]	medium	066 text/图7 毛利率 2024-2026 调整后
+633	"22.6%"	high	066 销售费用率 2024E 调整后 22.6% (前值21.5%)
+634	"12.1%"	high	066 归母净利率 2025E 调整后 12.1%
+635	[28.5,32.7,36.2]	medium	066 text: 归母净利润前值 28.5/32.7/36.2 亿元
+636	29.3	high	275.3-246.0=29.3 亿元
+637	1.1	high	22.6-21.5=1.1 百分点
+638	81.6	medium	24.0+27.6+30.0=81.6 亿元 (表内 2397+2764+3002=8163 百万元)
+639	{"row_count":16,"col_count":6,"cells":[{"text":"关键财务与估值指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	high	067 header row0 of 关键财务与估值指标
+640	39270	high	067 资产负债表 资产总计 2026E r10c5
+641	21021	high	067 利润表 营业收入 2024E r1c3
+642	4897	high	067 利润表 销售费用 2025E r4c4
+643	2155	high	067 现金流量表 净利润 2022 r1c1
+644	22388	high	067 资产负债表 负债合计 2026E r18c5
+645	16050	high	067 资产负债表 股东权益 2023 r20c2
+646	16882	high	39270-22388=16882
+647	3580	high	24601-21021=3580
+648	13270	high	2155+2952+2397+2764+3002=13270
+649	{"row_count":12,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":5},{"text":"After Perturb","row":0,"col":6,"rowspan":1,"colspan":4},{"text":"dev","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":9,"rowspan":1,"colspan":1}]}	high	068 Table2 header rows0-1: Before Perturb 5col / After Perturb 4col
+650	81.6	high	068 Table2 TABLEFORMERLARGE inter Before test r11c2
+651	71.2	high	068 Table2 TAPASBASE After test r4c6
+652	92.3	high	068 Table2 Eisenschlos 2020 Before testsimple r2c3
+653	52.6	high	068 Table3 WTQ TABLEFORMERLARGE inter-sqa test r10c2
+654	49.9	high	068 Table3 TAPASLARGE inter-sqa dev r9c1
+655	73.1	high	068 Table2 TABLEFORMERBASE inter Before testcomplex r9c4
+656	1.4	high	80.6-79.2=1.4 (TAPASLARGE inter Before-After test)
+657	"TABLEFORMERLARGE inter-sqa"	high	WTQ test max 52.6 (r10c2)
+658	17.4	high	93.3-75.9=17.4 (After testsimple - testcomplex)

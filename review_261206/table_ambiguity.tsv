@@ -1,0 +1,906 @@
+id	doc	type	format	answer	tables_with_answer	tables_in_doc	hint	question
+1	001	structure	json	{"row_count":11,"col_count":4,"cells":[{"text":"公司名称","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"工具名称","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"国别","row":0,"col":2,"rowspan":1,"colspan":1}]}	0	1		恢复一下 第一行 和 前3列的表格结构
+2	001	extract	string	全场景低代码开发平台，支持拖拽式工作流设计。	1	1		扣子的产品功能是什么？
+3	001	thinking	number	6	1	1		属于美国的产品有多少个？
+4	001	thinking	number	3	1	1		属于Openai的产品有多少个？
+5	002	extract	json_array	[188661393.95,"","",46023324.74]	1	2		应收账款,应收票据,应收款项融资,其他应收款项 上期末各是多少？
+6	002	extract	number	18945194.71	1	2		长期股权投资本期末金额是多少
+7	002	extract	json_array	[95250987.68,"","","",881323.23,"","","",15401527.35,10540766.93,""]	1	2		列出所有非流动负债的本期金额
+8	002	extract	json_array	["","","",17663778.06,"","",24132677.69,908086512.30,26653628.18,"","",3907669.91,105814633.66,"",135604327.01,3531360.81,25088416.69,161613200.00]	1	2		列出所有非流动资产的上期末金额
+9	002	thinking	json_array	[2794275324.10,2918275906.82]	2	2		本期和上期的资产合计分别是多少？
+10	002	thinking	number	13	2	2		流动资产有几项
+11	002	thinking	number	18	2	2		非流动资产有几项
+12	002	thinking	number	13	2	2		流动负债有几项
+13	002	thinking	number	200037797.59	0	2		应收账款+应收票据+应收款项融资+其他应收款项 本期合计金额
+14	002	thinking	json_array	["优先股","永续债"]	1	2		负债中的应付债券包括那几部分？
+15	002	thinking	json_array	[135088205.15]	1	2		本期末去除归属母公司股东权益的股东权益有多少
+16	003	extract	number	942209081.95	1	1		本期末，营业成本是多少
+17	003	extract	json_array	[-5323072.70,-9220946.25]	1	1		本期和上期，信用减值损失分别是多少？
+18	003	extract	json_array	[40864603.30,41567841.56]	1	1		本期和上期，管理费用各是多少？
+19	003	thinking	json_array	["营业成本","税金及附加","销售费用","管理费用","研发费用","财务费用","其他收益","投资收益","净敞口套期收益","公允价值变动收益","信用减值损失","资产减值损失","资产处置收益"]	1	1		营业总收入由那些项组成？
+20	003	thinking	number	236222873.52	1	1		不计算投资收入，本期净利润是多少？
+21	005	extract	json_array	[407166999.88,407166999.88,452817690.44]	2	2		上年末，本年初和本年末，未分配利润各是多少？
+22	005	thinking	json_array	["专项储备","未分配利润","少数股东权益","股东权益合计"]	2	2		那些项，今年有增减变动？
+23	005	thinking	json_array	["本期提取","本期使用"]	2	2		专项储备，本年度增减是由那些变动引起的？
+24	005	thinking	json_array	["股本","其他权益工具","资本公积","减：库存股","其他综合收益","专项储备","盈余公积","未分配利润"]	2	2		归属母公司股东权益的包含那些部分？
+25	006	structure	json	{"row_count":10,"col_count":3,"cells":[{"text":"账龄","row":0,"col":0,"rowspan":1,"colspan":1}]}	0	7		应收账款表，恢复一下 第一行 和 前1列的表格结构
+26	006	extract	json_array	[160112139.83,180032578.58]	1	7	应收账款表	应收账款表，1年以内账款，期末与期初余额是多少？
+27	006	extract	json_array	[13470966.56,17184279.22]	1	7	应收账款表	应收账款表，5年以上账款，期末与期初余额是多少？
+28	006	thinking	number	-19920438.75	0	7	应收账款表	应收账款表，1年以内账款，本期变动是多少？
+29	006	thinking	number	-3713312.66	0	7	应收账款表	应收账款表，5年以上账款，本期变动是多少？
+30	006	thinking	number	1882715.86	0	7	应收账款表	应收账款表，2年以内账款，本期变动是多少？
+31	006	thinking	number	-61840.95	0	7	应收账款表	应收账款表，3年以内账款，本期变动是多少？
+32	006	structure	json	{"row_count":7,"col_count":6,"cells":[{"text":"类别","row":0,"col":0,"rowspan":2,"colspan":1}]}	0	7	坏账表中	坏账表中，恢复前2行和第一列的表格结构
+33	006	extract	json_array	[12851007.45,59.03]	2	7	坏账表中	坏账表中，期末余额中单项计提坏账准备的金额和计提比例是分别是多少？
+34	006	extract	number	32239502.3	3	7	坏账表中	坏账表中，期末余额中坏账准备总计是多少
+35	006	extract	json_array	[7586126.44,24653375.86]	4	7	坏账表中	坏账表中，期末余额中坏账准备中，各个分类的金额是多少
+36	006	extract	json_array	[4881245.42,100.00]	5	7	坏账表中	坏账表中，期初余额中单项计提坏账准备的金额和计提比例是分别是多少？
+37	006	extract	number	30650191.7	3	7	坏账表中	坏账表中，期初余额中坏账准备总计是多少
+38	006	extract	json_array	[4881245.42,25768946.28]	2	7	坏账表中	坏账表中，期初余额中坏账准备，各个分类的金额是多少
+39	006	thinking	number	7969762.03	0	7	坏账表中	坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？
+40	006	thinking	number	7969762.03	0	7	坏账表中	坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？
+41	006	thinking	number	-27003325.59	0	7	坏账表中	坏账表中，按组合计提坏账准备的应收账款的金额期末余额与期初余额的插值是多少？
+42	006	thinking	json_array	["单项计提坏账准备的应收账款","按组合计提坏账准备的应收账款"]	5	7	坏账表中	坏账表中，坏账的分类有哪些？
+43	006	structure	json	{"row_count":7,"col_count":5,"cells":[{"text":"单位名称","row":0,"col":0,"rowspan":2,"colspan":1}]}	0	7	单项计提坏账准备表	单项计提坏账准备表，恢复前两行和第一列
+44	006	extract	json_array	["新疆蓝海新能源有限公司","新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]	1	7	单项计提坏账准备表	单项计提坏账准备表，所有应收账款的公司有哪些？
+45	006	extract	number	1987509.8	1	7	单项计提坏账准备表	单项计提坏账准备表，新疆海联三邦投资有限公司的坏账准备是多少?
+46	006	extract	number	7586126.44	3	7	单项计提坏账准备表	单项计提坏账准备表，坏账准备总计是多少?
+47	006	thinking	string	新疆蓝海新能源有限公司	1	7	单项计提坏账准备表	单项计提坏账准备表，坏账准备最高的是哪家公司?
+48	006	thinking	number	57.94	0	7	单项计提坏账准备表	单项计提坏账准备表，新疆蓝海新能源有限公司和新疆海联三邦投资有限公司合计后，计提比例是多少？
+49	006	thinking	number	2321245.42	0	7	单项计提坏账准备表	单项计提坏账准备表，预计无法回收的账款总计多少？
+50	006	thinking	json_array	["新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]	1	7	单项计提坏账准备表	单项计提坏账准备表，预计无法回收的公司包括？
+51	007	structure	json	{"row_count":29,"col_count":7,"cells":[{"text":"项目","row":0,"col":0,"rowspan":1,"colspan":1}]}	0	3	固定资产情况表	恢复固定资产情况表的第一行，第一列表结构。
+52	007	thinking	number	79954740.25	0	3	固定资产情况表	固定资产期初账面价值合计比期末账面价值合计多多少？
+53	007	thinking	number	386382973.78	0	3	固定资产情况表	固定资产中房屋及建筑物和机器设备的期末账面价值合计是多少？
+54	007	thinking	string	管网设备	1	3	固定资产情况表	固定资产期末账面价值最高的资产类别是什么？
+55	007	thinking	number	120704863.24	1	3	固定资产情况表	固定资产累计折旧本期计提合计是多少？
+56	007	thinking	number	5	3	3	固定资产情况表	固定资产情况表中有几个资产类别？不含“合计”
+57	007	extract	json_array	[311640136.81,1502429632.12,802815549.18,33551089.51,24711347.91]	1	3	固定资产情况表	固定资产情况表中账面原值期末余额按资产类别列出。
+58	007	extract	json_array	["","",81371.67,1876349.13,1767848.19]	1	3	固定资产情况表	固定资产情况表本期购置的各分类资产金额是多少？
+59	007	extract	json_array	["","",1876349.13]	1	3	固定资产情况表	固定资产情况表本期购置的房屋及建筑，官网设备，运输工具分别是多少？
+60	008	extract	json_array	["新疆东方环宇投资（集团）有限公司","昌吉环宅世纪城房地产开发有限公司","昌吉市德声房地产经纪有限公司"]	3	4	关联租赁情况	关联租赁情况表中出租方有哪些？
+61	008	extract	json_array	["房屋","房屋","房屋"]	1	4	关联租赁情况	关联租赁情况表中租赁资产种类是什么？
+62	008	extract	number	92197.53	1	4	关联租赁情况	关联租赁情况表合计行中，承担的租赁负债利息支出本期发生额是多少？
+63	008	关键管理人员薪酬本期发生额和上期发生额分别是多少？	json_array	[5130725.03,6087088.05]	1	4	关键管理人员薪酬	关键管理人员薪酬本期发生额和上期发生额分别是多少？
+64	008	thinking	number	956363.02	0	4	关联租赁情况	关键管理人员薪酬本期比上期减少多少？
+65	008	thinking	number	3	4	4	关联租赁情况	关联租赁情况表中有多少个出租方？
+66	008	thinking	string	昌吉市德声房地产经纪有限公司	3	4	关键管理人员薪酬	本期支付租金最高的出租方是哪一个？
+67	008	extract	number	140330.21	1	4	本公司应收关联方款项	应收账款中昌吉高新明德燃气有限责任公司的期末账面余额是多少？
+68	008	extract	number	28066.04	1	4	本公司应收关联方款项	应收账款中昌吉高新明德燃气有限责任公司的期末坏账准备是多少？
+69	008	thinking	number	2	4	4	本公司应收关联方款项	本公司应收关联方款项表中出现了几类项目名称？
+70	008	thinking	number	105000	0	4	本公司应收关联方款项	其他应收款中两家关联方的期末账面余额合计是多少？
+71	010	thinking	string	晚间休息	1	1		此营最后一个活动是什么？
+72	010	extract	string	机会发现	1	1		Day 1 的主题是什么？
+73	010	extract	string	产品开发推进；完成可运行版本；成果：产品原型v2.0	1	1		Day 4 上午 9:30-12:00 的任务是什么？
+74	010	thinking	number	30	1	1		复盘的持续时间是多少分钟？
+75	010	extract	json_array	["发布成果与成长","家长结营交接"]	1	1		Day 6 下午 14:00-17:30 包含哪些事项？
+76	010	extract	string	产品原型v1.0	1	1		Day 3 晚上 19:00-21:00 的产出是什么？
+77	010	extract	string	Day 6	1	1		哪一天有“项目路演”？
+78	010	thinking	number	120	0	1		“自由调整 + 午餐”持续多少分钟
+79	010	thinking	number	0.5	0	1		“阶段复盘 + 明确次日目标”持续多少小时？
+80	010	thinking	string	晚间休息	1	1		每天晚上 22:00 后安排的事项是什么？
+81	010	thinking	number	4	1	1		Day 2 有几个正式学习/项目任务卡片？不含午餐、晚餐、复盘、休息。
+82	010	thinking	json_array	["Day 2","Day 4","Day 5"]	1	1		哪些天包含“评审记录”？
+83	010	thinking	json_array	["Day 1","Day 3","Day 4","Day 5","Day 6"]	1	1		哪些天包含绿色“成果”标签？
+84	010	thinking	number	6	1	1		这张营期日程表一共包含几天？
+85	010	extract	string	迭代与表达	1	1		Day 5 的主题是什么？
+86	010	extract	string	路演与成果	1	1		Day 6 的主题是什么？
+87	010	extract	string	AI应用商业探索；PBI+实地走访获取真实用户反馈；BP模块：Problem	1	1		Day 2 上午 9:30-12:00 的任务是什么？
+88	010	extract	string	BP模块：Business	1	1		Day 5 上午 9:30-12:00 的 BP 模块是什么？
+89	010	extract	json_array	["用户验证实验","基于数据分析"]	1	1		Day 4 下午 14:00-17:30 包含哪两个任务？
+90	010	extract	json_array	["发布成果与成长","家长结营交接"]	1	1		Day 6 下午 14:00-17:30 包含哪两个事项？
+91	010	thinking	number	120	0	1		从 12:00 到 14:00 的“自由调整 + 午餐”持续多少分钟？
+92	010	thinking	number	90	0	1		从 17:30 到 19:00 的“自由调整 + 阶段整理 + 晚餐”持续多少分钟？
+93	010	thinking	json_array	["Day 2","Day 4","Day 5"]	1	1		19:00-21:00 时段中，哪些天有“评审记录”产出？
+94	010	thinking	json_array	["Day 1","Day 3","Day 4","Day 5","Day 6"]	1	1		14:00-17:30 时段中，哪些天的卡片带有绿色“成果”标签？
+95	010	extract	string	开发方案+技术路径	1	1		Day 3 下午的开发实战卡片产出标签是什么？
+96	010	extract	string	成果：产品原型v2.0	1	1		Day 4 上午 9:30-12:00 的成果标签是什么？
+97	010	thinking	number	4	1	1		Day 2 一天内包含几个正式任务卡片？不含午餐、晚餐、复盘和休息。
+98	010	thinking	json_array	["Day 2","Day 3","Day 5"]	1	1		哪些 Day 的上午 9:30-12:00 时段卡片带有 BP 模块标签？
+99	011	extract	string	Course Outline	1	1	Course Outline	该文件中主表或主区域的标题是什么？
+100	011	extract	string	中英文双语	0	1	Course Outline	该表主要使用哪种语言或语言组合？
+101	011	thinking	number	6	1	1	Course Outline	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+102	011	extract	string	课程代码（Course Code）	1	1	Course Outline	该表最左侧的表头或字段名是什么？
+103	011	extract	string	学分（Credits）	1	1	Course Outline	该表最右侧的表头或字段名是什么？
+104	011	extract	string	trial	1	1	Course Outline	请提取“课程代码/Course Code”对应的值。
+105	011	extract	number	3	1	1	Course Outline	请提取“学分/Credits”对应的值。
+106	011	extract	string	生物信息学算法原理/Algorithms in computational biology	1	1	Course Outline	请提取“课程名称/Course Name”对应的值。
+107	011	extract	string	培养计划课程	1	1	Course Outline	请提取“课程类型/Course Type”对应的值。
+108	011	thinking	json_array	["双语/全英文（Chinese or English）","生命科学技术学院（School of Life Sciences and Biotechnology）","概率统计（Probability and Statistics）","韦朝春"]	1	1	Course Outline	请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。
+109	012	extract	string	(B) Co- Scholastic Achievement	1	4	Co-Scholastic Achievement	该文件中主表或主区域的标题是什么？
+110	012	extract	string	英文	1	4	Co-Scholastic Achievement	该表主要使用哪种语言或语言组合？
+111	012	thinking	number	3	4	4	Co-Scholastic Achievement	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+112	012	extract	string	序号	4	4	Co-Scholastic Achievement	请给出该表可见主表的最左侧的表头或字段名是什么？
+113	012	extract	string	证书要求	2	4	Co-Scholastic Achievement	请给出该表可见主表的最右侧的表头或字段名是什么？
+114	012	extract	string	Representing National/SGFI in Sports and Games	1	4	Co-Scholastic Achievement	请提取“第一个体育项目”对应的值。
+115	012	extract	string	Attach copy of certificate	2	4	Co-Scholastic Achievement	请提取“证书要求”对应的值。
+116	012	extract	string	NCC 'C' / 'B' / 'A' Certificate	1	4	Co-Scholastic Achievement	请提取“NCC 项目”对应的值。
+117	012	extract	string	Art/Music/Literature	1	4	Co-Scholastic Achievement	请提取“包含的文化活动”对应的值。
+118	012	thinking	json_array	["3","Chemistry、Biology、Zoology","History、Geography","Yes"]	4	4	Co-Scholastic Achievement	请按表中顺序列出以下字段的答案：数学表的阶段数、科学表包含科目、社会科学表包含科目、是否多级表头。
+119	013	extract	string	Air conditioner specification	1	1	Air conditioner specification	该文件中主表或主区域的标题是什么？
+120	013	extract	string	阿拉伯语+英语	0	1	Air conditioner specification	该表主要使用哪种语言或语言组合？
+121	013	extract	number	5	1	1	Air conditioner specification	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+122	013	extract	string	Item No	1	1	Air conditioner specification	该表最左侧的表头或字段名是什么？
+123	013	extract	string	Each	1	1	Air conditioner specification	该表最右侧的表头或字段名是什么？
+124	013	extract	string	Air condition 2 ton	1	1	Air conditioner specification	请提取“设备名称”对应的值。
+125	013	extract	string	Each	1	1	Air conditioner specification	请提取“数量单位”对应的值。
+126	013	thinking	string	No	1	1	Air conditioner specification	室外机在17度可以制冷么？
+127	013	extract	string	Rotary	1	1	Air conditioner specification	请提取“压缩机类型”对应的值。
+128	013	thinking	json_array	["AC≥ (220)V/(50)Hz","Available","N/A","Compressor (5) Year.  Other parts: ≥ (2) Year"]	1	1	Air conditioner specification	请按表中顺序列出以下字段的答案：电源、过滤网、室内机颜色、保修。
+129	014	extract	string	Lot No.1 sewing and ironing machines	0	4	Lot No.1 sewing and ironing machines	该文件中主表或主区域的标题是什么？
+130	014	extract	string	阿拉伯语+英语	1	4	Lot No.1 sewing and ironing machines	该表主要使用哪种语言或语言组合？
+131	014	extract	number	2	4	4	Lot No.1 sewing and ironing machines	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+132	014	extract	string	Stitch type	1	4	Lot No.1 sewing and ironing machines	该表最左侧的表头或字段名是什么？
+133	014	extract	string	Lock stitch	1	4	Lot No.1 sewing and ironing machines	该表最右侧的表头或字段名是什么？
+134	014	extract	number	200	2	4	Lot No.1 sewing and ironing machines	请提取“直缝纫机数量”对应的值。
+135	014	extract	number	150	2	4	Lot No.1 sewing and ironing machines	请提取“之字形缝纫机数量”对应的值。
+136	014	extract	number	50	4	4	Lot No.1 sewing and ironing machines	请提取“蒸汽烫发机数量”对应的值。
+137	014	extract	number	100	1	4	Lot No.1 sewing and ironing machines	请提取“手动蒸汽压力熨烫机数量”对应的值。
+138	014	thinking	json_array	["Drop feed","≥ 5 mm","2 year","≥ 1800 spm"]	4	4	Lot No.1 sewing and ironing machines	请按表中顺序列出以下字段的答案：直缝纫机送料机构、直缝纫机针距、直缝纫机保修、之字形缝纫机最大速度。
+139	015	extract	string	Circular Coil and Electric Fan	0	3	Circular Coil and Electric Fan	该文件中主表或主区域的标题是什么？
+140	015	extract	string	英语	1	3	Circular Coil and Electric Fan	该表主要使用哪种语言或语言组合？
+141	015	extract	number	2	3	3	Circular Coil and Electric Fan	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+142	015	extract	string	No. Of Turns	1	3	Circular Coil and Electric Fan	该表可见主表最左侧的表头或字段名是什么？
+143	015	extract	string	Component & Specification	3	3	Circular Coil and Electric Fan	该表可见主表最右侧的表头或字段名是什么？
+144	015	extract	string	Circular Coil	2	3	Circular Coil and Electric Fan	请提取“第一个物品名称”对应的值。
+145	015	extract	string	Conical Conductor	2	3	Circular Coil and Electric Fan	请提取“第二个物品名称”对应的值。
+146	015	thinking	number	12	2	3	Circular Coil and Electric Fan	Circular Coil 最高承受的最高电压是多少？
+147	015	thinking	string	No	3	3	Circular Coil and Electric Fan	Circular Coil 含有铝，这个表述对么？
+148	015	thinking	json_array	["N/A","37","Yes","Yes"]	3	3	Circular Coil and Electric Fan	请按表中顺序列出以下字段的答案：电风扇颜色、表格所在页码、圆形线圈表包含规格区、电风扇表包含 Specifications 区。
+149	016	extract	string	Photoelectric and Leads Set	0	3	Photoelectric and Leads Set	该文件中主表或主区域的标题是什么？
+150	016	extract	string	英语	1	3	Photoelectric and Leads Set	该表主要使用哪种语言或语言组合？
+151	016	extract	number	2	3	3	Photoelectric and Leads Set	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+152	016	extract	string	Component	2	3	Photoelectric and Leads Set	该表最左侧的表头或字段名是什么？
+153	016	extract	string	Specification	2	3	Photoelectric and Leads Set	该表最右侧的表头或字段名是什么？
+154	016	extract	string	Photoelectric effect apparatus with solar cell	2	3	Photoelectric and Leads Set	请提取“可见物品之一”对应的值。
+155	016	extract	string	Leads Set (Banana)	1	3	Photoelectric and Leads Set	请提取“可见物品之二”对应的值。
+156	016	extract	string	["Banana plugs.","Flexible leads.","Double (PVC) covered."]	1	3	Photoelectric and Leads Set	请提取“Leads Set 组成”对应的值。
+157	016	extract	string	Copper.	1	3	Photoelectric and Leads Set	请提取“Leads Set 材质”对应的值。
+158	016	thinking	json_array	["pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	2	3	Photoelectric and Leads Set	请按表中顺序列出以下字段的答案：Leads Set 数量单位、第一页脚注格式、Photoelectric 是否带红字标题、Leads Set 是否含图片/示意表。
+159	017	extract	string	Overall Rankings by District	1	2	Overall Rankings by District	该文件中主表或主区域的标题是什么？
+160	017	extract	string	英语	1	2	Overall Rankings by District	该表主要使用哪种语言或语言组合？
+161	017	extract	number	5	2	2	Overall Rankings by District	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+162	017	extract	string	Ranking	2	2	Overall Rankings by District	该表最左侧的表头或字段名是什么？
+163	017	extract	string	CC?	2	2	Overall Rankings by District	该表最右侧的表头或字段名是什么？
+164	017	extract	string	Cal State Fullerton	2	2	Overall Rankings by District	请提取“District 1 第一名学校”对应的值。
+165	017	extract	string	University of Nevada Las Vegas	2	2	Overall Rankings by District	请提取“District 1 第二名学校”对应的值。
+166	017	extract	string	CSU Chico	2	2	Overall Rankings by District	请提取“District 1 第三名学校”对应的值。
+167	017	extract	string	Weber State University	1	2	Overall Rankings by District	请提取“District 2 第一名学校”对应的值。
+168	017	thinking	json_array	["Idaho State University","313","250","Page 13"]	2	2	Overall Rankings by District	请按表中顺序列出以下字段的答案：District 2 第二名学校、District 1 第一名分数、District 2 第一名分数、页脚。
+169	018	extract	string	ART. 03.- DATOS DE CONSUMO ESTIMADOS	1	4	Datos de consumo estimado	该文件中主表或主区域的标题是什么？
+170	018	extract	string	Spanish	0	4	Datos de consumo estimado	该表主要使用哪种语言或语言组合？
+171	018	extract	number	3	4	4	Datos de consumo estimado	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+172	018	extract	string	Partida	1	4	Datos de consumo estimado	该表最左侧的表头或字段名是什么？
+173	018	extract	string	Consumo	1	4	Datos de consumo estimado	该表最右侧的表头或字段名是什么？
+174	018	extract	number	10200	1	4	Datos de consumo estimado	请提取“Teatro principal 消耗”对应的值。
+175	018	extract	number	16000	1	4	Datos de consumo estimado	请提取“Casa Consistorial 消耗”对应的值。
+176	018	extract	number	10000	3	4	Datos de consumo estimado	请提取“Nuevas oficinas 消耗”对应的值。
+177	018	extract	number	2	4	4	Datos de consumo estimado	请提取“Servicios generales 合计项数量”对应的值。
+178	018	thinking	json_array	["Teatro Principal","Servicios generales",5,"PCT gasóleo C"]	3	4	Datos de consumo estimado	请按表中顺序列出以下字段的答案：标黄服务、标蓝分组、表格页码、文件主题。
+179	019	extract	string	2.1. Santechnikos itaisai	0	3	Santykinis ir maksimalusis vandens srautas	该文件中主表或主区域的标题是什么？
+180	019	extract	string	Lithuanian	0	3	Santykinis ir maksimalusis vandens srautas	该表主要使用哪种语言或语言组合？
+181	019	extract	number	3	3	3	Santykinis ir maksimalusis vandens srautas	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+182	019	extract	string	Nr.	3	3	Santykinis ir maksimalusis vandens srautas	该表最左侧的表头或字段名是什么？
+183	019	extract	string	Vandens srautas [l/min.]	2	3	Santykinis ir maksimalusis vandens srautas	该表最右侧的表头或字段名是什么？
+184	019	extract	string	Virtuvės čiaupai	2	3	Santykinis ir maksimalusis vandens srautas	请提取“1.1 表第一个 gaminių pogrupis”对应的值。
+185	019	extract	number	8	2	3	Santykinis ir maksimalusis vandens srautas	请提取“1.1 表第一个水流值”对应的值。
+186	019	extract	string	Virtuvės kriauklės čiaupai	2	3	Santykinis ir maksimalusis vandens srautas	请提取“1.2 表第一个 gaminių pogrupis”对应的值。
+187	019	extract	number	2	3	3	Santykinis ir maksimalusis vandens srautas	请提取“1.2 表第一个水流值”对应的值。
+188	019	thinking	json_array	["Virtuvės kriauklės čiaupai",6,"l/min.",3]	3	3	Santykinis ir maksimalusis vandens srautas	请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。
+189	020	extract	string	Program 1.1: Food regulatory activity and services to the Minister and Parliament	2	2	Program 1.1 financial table	该文件中主表或主区域的标题是什么？
+190	020	extract	string	English	1	2	Program 1.1 financial table	该表主要使用哪种语言或语言组合？
+191	020	extract	number	6	2	2	Program 1.1 financial table	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+192	020	extract	string	Program 1.1: Food regulatory activity and services to the Minister and Parliament	2	2	Program 1.1 financial table	该表最左侧的表头或字段名是什么？
+193	020	extract	string	2015-16 Forward year 3	1	2	Program 1.1 financial table	该表最右侧的表头或字段名是什么？
+194	020	extract	number	22429	1	2	Program 1.1 financial table	请提取“2011-12 Total for Program 1.1”对应的值。
+195	020	extract	number	21572	1	2	Program 1.1 financial table	请提取“2012-13 Total expenses for Outcome 1”对应的值。
+196	020	extract	number	0	2	2	Program 1.1 financial table	请提取“2013-14 Operating deficit (surplus)”对应的值。
+197	020	extract	number	2169	1	2	Program 1.1 financial table	请提取“2015-16 Expenses from own-source income”对应的值。
+198	020	thinking	json_array	[129,129,"$'000",5]	2	2	Program 1.1 financial table	请按表中顺序列出以下字段的答案：2011-12 Average staffing level、2012-13 Average staffing level、列单位、年度列数。
+199	021	extract	string	Material composition limits	1	1	Material composition limits	该文件中主表或主区域的标题是什么？
+200	021	extract	string	English	1	1	Material composition limits	该表主要使用哪种语言或语言组合？
+201	021	extract	number	3	1	1	Material composition limits	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+202	021	extract	string	Material	1	1	Material composition limits	该表最左侧的表头或字段名是什么？
+203	021	extract	string	Si%	1	1	Material composition limits	该表最右侧的表头或字段名是什么？
+204	021	extract	string	≤0.3	1	1	Material composition limits	请提取“ASTM A216-16 WCB C%”对应的值。
+205	021	extract	string	≤0.6	1	1	Material composition limits	请提取“ASTM A216-16 WCB Si%”对应的值。
+206	021	extract	string	≤0.08	1	1	Material composition limits	请提取“ASTM A182-16 F316 C%”对应的值。
+207	021	extract	string	0.38-0.48	1	1	Material composition limits	请提取“ASTM A193-16 B7M C%”对应的值。
+208	021	thinking	json_array	[0.22,0.45,8,16]	1	1	Material composition limits	请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。
+209	022	extract	string	Statement of financial position	1	1	Statement of financial position	该文件中第一个表的标题是什么？
+210	022	extract	string	English	1	1	Statement of financial position	该表主要使用哪种语言或语言组合？
+211	022	extract	number	6	1	1	Statement of financial position	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+212	022	extract	string	ASSETS	1	1	Statement of financial position	该表最左侧的表头或字段名是什么？
+213	022	extract	string	Forward estimate 2015-16	1	1	Statement of financial position	该表最右侧的表头或字段名是什么？
+214	022	extract	number	12884	1	1	Statement of financial position	请提取“2011-12 Total assets”对应的值。
+215	022	extract	number	13178	1	1	Statement of financial position	请提取“2012-13 Total assets”对应的值。
+216	022	extract	number	7615	1	1	Statement of financial position	请提取“2013-14 Total liabilities”对应的值。
+217	022	extract	number	5563	1	1	Statement of financial position	请提取“2015-16 Total equity”对应的值。
+218	022	thinking	json_array	[2806,6485,5735,5]	1	1	Statement of financial position	请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。
+219	023	thinking	number	36.6	1	1	Malaria indicators by area	就诊次数最多的城市，患病率是多少？
+220	023	extract	string	英文	1	1	Malaria indicators by area	该表主要使用哪种语言或语言组合？
+221	023	extract	number	9	1	1	Malaria indicators by area	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+222	023	extract	string	Areas	1	1	Malaria indicators by area	该表最左侧的表头或字段名是什么？
+223	023	extract	string	aOR (95% CI)‡	1	1	Malaria indicators by area	该表最右侧的表头或字段名是什么？
+224	023	extract	number	4992	1	1	Malaria indicators by area	请提取“Total Children”对应的值。
+225	023	extract	number	20827	1	1	Malaria indicators by area	请提取“Total Visits”对应的值。
+226	023	extract	number	5045	1	1	Malaria indicators by area	请提取“Total Malaria visit ITN user”对应的值。
+227	023	extract	number	10189	1	1	Malaria indicators by area	请提取“Total Non-malaria visit ITN user”对应的值。
+228	023	thinking	json_array	[2175,3418,34.7,21]	1	1	Malaria indicators by area	请按表中顺序列出以下字段的答案：Total Malaria visit non-user、Total Non-malaria visit non-user、Total Malaria prevalence、Area 数量。
+229	024	extract	string	Services performed	1	1	Services performed and frequency	该文件中主表或主区域的标题是什么？
+230	024	extract	string	英文	1	1	Services performed and frequency	该表主要使用哪种语言或语言组合？
+231	024	extract	number	7	1	1	Services performed and frequency	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+232	024	extract	string	Services Performed	1	1	Services performed and frequency	该表最左侧的表头或字段名是什么？
+233	024	extract	string	Total	1	1	Services performed and frequency	该表最右侧的表头或字段名是什么？
+234	024	extract	number	236	1	1	Services performed and frequency	请提取“Sample Size residential inland”对应的值。
+235	024	extract	number	65	1	1	Services performed and frequency	请提取“Sample Size small commercial mild”对应的值。
+236	024	extract	string	51%	1	1	Services performed and frequency	请提取“Routine tune up residential total”对应的值。
+237	024	extract	number	61	1	1	Services performed and frequency	请提取 "Routine tune up small commercial mild”对应的值。
+238	024	thinking	json_array	[20,2,10,2]	1	1	Services performed and frequency	请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。
+239	025	extract	json_array	[297,300]	1	1		住宅客户与小型商业客户的总样本量分别是多少？
+240	025	extract	string	36	1	1		住宅客户中，Inland 地区选择“Never”的比例是多少？
+242	025	extract	json_array	[9,7,8,14,17,16]	1	1		提取“Twice times a year”一行的全部数据，并按照“住宅 Inland、住宅 Mild、住宅 Total、商业 Inland、商业 Mild、商业 Total”的顺序返回。
+243	025	extract	json_array	["Once a year or annually","Never"]	1	1		在住宅客户的 Total 列中，哪些频率对应的比例不低于 15%？
+244	025	extract	json_array	["Never",33]	1	1		不考虑 Sample Size，住宅客户 Total 列中比例最高的选项是什么？比例是多少？
+245	025	extract	json_array	["Once every two years","Once every three years"]	1	1		在住宅客户 Total 列中，哪些频率选项的比例相同且均为10%？
+246	025	extract	string	Small Commercial Customers	1	1		对于“Don’t know/Refused”，住宅客户和小型商业客户的 Total，哪类客户更高？
+247	025	thinking	number	597	0	1		所有样本量，总计是多少？
+248	025	thinking	json_array	["Once every two years","Once every three years","Once every four years or less frequently","Don’t know/Refused"]	1	1		在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。
+249	026	extract	json_array	[3,1,"",""]	1	1		2027年各季度，剂量错误的数量是多少？
+250	026	extract	string	英文	1	1		该表主要使用哪种语言或语言组合？
+251	026	extract	number	8	1	1		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+252	026	extract	string	Target	1	1		该表最左侧的表头或字段名是什么？
+253	026	extract	string	YTD	1	1		该表最右侧的表头或字段名是什么？
+254	026	extract	number	11	1	1		请提取“Total Baseline 4Q2016”对应的值。
+255	026	extract	number	30	1	1		请提取“Total 1Q2017”对应的值。
+256	026	extract	number	12	1	1		请提取“Total 2Q2017”对应的值。
+257	026	extract	number	8	1	1		请提取“Total 3Q2017”对应的值。
+258	026	thinking	json_array	[1,51,4,14]	1	1		请按表中顺序列出以下字段的答案：Total 4Q2017、Total YTD、Wrong Patient YTD、Procedure Not Followed YTD。
+260	027	extract	string	中英混合	1	1	OCR benchmark table	该表主要使用哪种语言或语言组合？
+261	027	extract	number	8	1	1	OCR benchmark table	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+262	027	extract	string	GLM-OCR	1	1	OCR benchmark table	该表最左侧的表头或字段名是什么？
+263	027	extract	string	GPT-5.2-2025-12-11	1	1	OCR benchmark table	该表最右侧的表头或字段名是什么？
+264	027	extract	number	94.6	1	1	OCR benchmark table	请提取“GLM-OCR OmniDocBench v1.5”对应的值。
+265	027	extract	number	94	1	1	OCR benchmark table	请提取“GLM-OCR OCRBench (Text)”对应的值。
+266	027	extract	number	96.5	1	1	OCR benchmark table	请提取“GLM-OCR UniMERNet”对应的值。
+267	027	extract	number	85.2	1	1	OCR benchmark table	请提取“GLM-OCR PubTabNet”对应的值。
+268	027	thinking	json_array	[86,93.7,86.1,"GLM-OCR"]	1	1	OCR benchmark table	请按表中顺序列出以下字段的答案：GLM-OCR TEDs_TEST、GLM-OCR Nanonts-KIE、GLM-OCR Handwritten-Forms、突出显示模型。
+269	028	extract	string	20  -20  学期第 学期课程表	1	1	学期课程表	该文件中主表或主区域的标题是什么？
+270	028	extract	string	中文为主，含少量英文	0	1	学期课程表	该表主要使用哪种语言或语言组合？
+271	028	extract	number	6	1	1	学期课程表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+272	028	extract	string	时间	1	1	学期课程表	该表最左侧的表头或字段名是什么？
+273	028	extract	string	星期五	1	1	学期课程表	该表最右侧的表头或字段名是什么？
+274	028	extract	string	计算机网络工程	1	1	学期课程表	请提取“院系”对应的值。
+275	028	extract	string	计算机网络技术	1	1	学期课程表	请提取“专业”对应的值。
+276	028	extract	string	XX网络1班	1	1	学期课程表	请提取“班级”对应的值。
+277	028	extract	string	windows网络服务搭建配置与管理(1-15周)	1	1	学期课程表	请提取“星期一第一二节”对应的值。
+278	028	thinking	json_array	["大学生心理健康教育(1-4周)","网络设备及应用(1-16周)","",5]	1	1	学期课程表	请按表中顺序列出以下字段的答案：星期三第一二节、星期五第九十节、午休行文本、每周列数。
+279	029	extract	number	3	2	2		第一个表格一种多少列
+280	029	extract	string	挪威语	1	2		该表主要使用哪种语言或语言组合？
+281	029	extract	number	3	2	2		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+282	029	extract	string	Fag	2	2		该表最左侧的表头或字段名是什么？
+283	029	extract	string	Antall grupper	2	2		该表最右侧的表头或字段名是什么？
+284	029	extract	number	33	1	2		请提取“Matematikk R1 endelig valg”对应的值。
+285	029	extract	number	60	1	2		请提取“Rettslære 1 endelig valg”对应的值。
+286	029	extract	number	61	2	2		请提取“Sosiologi og sosialentr. endelig valg”对应的值。
+287	029	extract	number	10	2	2		请提取“Matematikk R2 endelig valg”对应的值。
+288	029	thinking	json_array	[0,11,21,"Sosiologi og sosialentr."]	2	2		请按表中顺序列出以下字段的答案：Fransk nivå 3 endelig valg、Spansk 1+2 endelig valg、Tysk 1+2* endelig valg、最高 endelig valg 科目。
+289	030	extract	string	Povinnosti výrobcu	1	1	Povinnosti výrobcu	该文件中主表或主区域的标题是什么？
+290	030	extract	string	斯洛伐克语	1	1	Povinnosti výrobcu	该表主要使用哪种语言或语言组合？
+291	030	extract	number	3	1	1	Povinnosti výrobcu	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+292	030	extract	string	Povinnosti výrobcu	1	1	Povinnosti výrobcu	该表最左侧的表头或字段名是什么？
+293	030	extract	string	Komentár	1	1	Povinnosti výrobcu	该表最右侧的表头或字段名是什么？
+294	030	extract	number	9	1	1	Povinnosti výrobcu	请提取“行数”对应的值。
+295	030	extract	string	vrátiť	1	1	Povinnosti výrobcu	请提取“第一条义务关键词”对应的值。
+296	030	extract	string	predložiť	1	1	Povinnosti výrobcu	请提取“第二条义务关键词”对应的值。
+297	030	extract	string	najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky	1	1	Povinnosti výrobcu	请提取“第三条期限”对应的值。
+298	030	thinking	json_array	["15. apríla","15. augustu","31.12.","Prislúchajúci právny predpis"]	1	1	Povinnosti výrobcu	请按表中顺序列出以下字段的答案：第五条日期、第六条日期、第八条日期、法律依据列名。
+299	031	extract	string	Grupo Especial – Carnaval 2016.2 - Sábado	1	1	Grupo Especial Carnaval 2016.2	该文件中主表或主区域的标题是什么？
+300	031	extract	string	葡萄牙语	1	1	Grupo Especial Carnaval 2016.2	该表主要使用哪种语言或语言组合？
+301	031	extract	number	3	1	1	Grupo Especial Carnaval 2016.2	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+302	031	extract	string	Agremiação	1	1	Grupo Especial Carnaval 2016.2	该表最左侧的表头或字段名是什么？
+303	031	extract	string	Notas por Extenso	1	1	Grupo Especial Carnaval 2016.2	该表最右侧的表头或字段名是什么？
+304	031	extract	number	9.3	0	1	Grupo Especial Carnaval 2016.2	请提取“Império da Formiga nota”对应的值。
+305	031	extract	number	9.4	0	1	Grupo Especial Carnaval 2016.2	请提取“Goianos da Folia nota”对应的值。
+306	031	extract	number	10	1	1	Grupo Especial Carnaval 2016.2	请提取“Polinônios da Vila nota”对应的值。
+307	031	extract	number	10	1	1	Grupo Especial Carnaval 2016.2	请提取“Ninho do Yata nota”对应的值。
+308	031	thinking	json_array	[10,3,10,9.3]	1	1	Grupo Especial Carnaval 2016.2	请按表中顺序列出以下字段的答案：Borboleta Transgênero nota、满分队伍数量、最高分、最低分。
+309	032	extract	string	Excel测试成绩单	1	1	Excel测试成绩单	该文件中主表或主区域的标题是什么？
+310	032	extract	string	简体中文	1	1	Excel测试成绩单	该表主要使用哪种语言或语言组合？
+311	032	extract	number	5	1	1	Excel测试成绩单	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+312	032	extract	string	编号	1	1	Excel测试成绩单	该表最左侧的表头或字段名是什么？
+313	032	extract	string	分数	1	1	Excel测试成绩单	该表最右侧的表头或字段名是什么？
+314	032	extract	string	江凤	1	1	Excel测试成绩单	请提取“第一名学生”对应的值。
+315	032	extract	number	91	1	1	Excel测试成绩单	请提取“张萌分数”对应的值。
+316	032	extract	number	93	1	1	Excel测试成绩单	请提取“最高分”对应的值。
+317	032	extract	string	江凤	1	1	Excel测试成绩单	请提取“最高分姓名”对应的值。
+318	032	thinking	json_array	[70,"黄小云",82,11]	1	1	Excel测试成绩单	请按表中顺序列出以下字段的答案：最低分、最低分姓名、计应10班分数、记录人数。
+319	033	extract	number	116.03	1	1	不动产权信息表	房产面积是多少？
+320	033	extract	string	简体中文	1	1	不动产权信息表	该表主要使用哪种语言或语言组合？
+321	033	extract	number	2	1	1	不动产权信息表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+322	033	extract	string	权利人	1	1	不动产权信息表	该表最左侧的表头或字段名是什么？
+323	033	extract	string	权利其他状况	1	1	不动产权信息表	该表最下侧的表头或字段名是什么？
+324	033	extract	string	共同共有	1	1	不动产权信息表	请提取“共有情况”对应的值。
+325	033	extract	string	国有建设用地使用权/房屋所有权	1	1	不动产权信息表	请提取“权利类型”对应的值。
+326	033	extract	string	出让/商品房	1	1	不动产权信息表	请提取“权利性质”对应的值。
+327	033	extract	string	城镇住宅用地/成套住宅	1	1	不动产权信息表	请提取“用途”对应的值。
+328	033	thinking	json_array	["46768.6㎡","116.03㎡","2077年08月31日止","纵向"]	1	1	不动产权信息表	请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。
+329	034	extract	string	员工信息表	1	5	员工工作信息表	该文件中主表或主区域的标题是什么？
+330	034	extract	string	简体中文	1	5	员工工作信息表	该表主要使用哪种语言或语言组合？
+331	034	extract	number	5	5	5	员工工作信息表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+332	034	extract	string	姓名	2	5	员工工作信息表	该表最左侧的表头或字段名是什么？
+333	034	extract	string	姓名拼音	1	5	员工工作信息表	该表最右侧的表头或字段名是什么？
+334	034	extract	string	王嵩	1	5	员工工作信息表	请提取“姓名”对应的值。
+335	034	extract	string	WS WANG SONG	2	5	员工工作信息表	请提取“姓名拼音”对应的值。
+336	034	extract	string	男	2	5	员工工作信息表	请提取“性别”对应的值。
+337	034	extract	string	2000-04-03	1	5	员工工作信息表	请提取“出生日期”对应的值。
+338	034	thinking	json_array	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司","5"]	5	5	员工工作信息表	请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。
+339	035	thinking	string	Quarkdown	1	1	Markup format comparison	那种工具的功能最多？
+340	035	extract	string	英文	1	1	Markup format comparison	该表主要使用哪种语言或语言组合？
+341	035	extract	number	6	1	1	Markup format comparison	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+342	035	extract	string	Concise and readable	1	1	Markup format comparison	该表最左侧的表头或字段名是什么？
+343	035	extract	string	MDX	1	1	Markup format comparison	该表最右侧的表头或字段名是什么？
+344	035	extract	number	4	1	1	Markup format comparison	请提取“Concise and readable 支持数”对应的值。
+345	035	extract	string	["AsciiDoc","MDX"]	1	1	Markup format comparison	请提取“Full document control 不支持工具”对应的值。
+346	035	extract	string	Partial	1	1	Markup format comparison	请提取“LaTeX Scripting”对应的值。
+347	035	extract	string	Experimental	1	1	Markup format comparison	请提取“Typst Static site export”对应的值。
+348	035	thinking	json_array	["Third-party","HTML, PDF, TXT","HTML, PDF, ePub","HTML"]	1	1	Markup format comparison	请按表中顺序列出以下字段的答案：MDX Book/article export、Quarkdown Targets、AsciiDoc Targets、MDX Targets。
+349	036	extract	string	NINGBO	2	3		出关的城市是哪个？
+350	036	extract	string	简体中文	1	3		该表主要使用哪种语言或语言组合？
+351	036	extract	number	8	3	3		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+352	036	extract	string	境内发货人	1	3		该表最左侧的表头或字段名是什么？
+353	036	extract	string	备案号	2	3		该表最右侧的表头或字段名是什么？
+354	036	extract	number	121.75	1	3		手写批注的值是什么？
+355	036	extract	string	是	1	3		请提取“是否含手写批注”对应的值。
+356	036	extract	string	否	0	3		请提取“是否含多级表头”对应的值。
+357	036	extract	string	8539500000	1	3		商品编号是什么？
+358	036	thinking	json_array	["是","是","否","是"]	1	3		请按表中顺序列出以下字段的答案：是否横向拍摄、是否含金额列、是否含订单号字段、是否含明细行。
+359	037	extract	string	课程表	1	1	课程表	该文件中主表或主区域的标题是什么？
+360	037	extract	string	简体中文	1	1	课程表	该表主要使用哪种语言或语言组合？
+361	037	extract	number	7	1	1	课程表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+362	037	extract	string	上午	1	1	课程表	该表最左侧的表头或字段名是什么？
+363	037	extract	string	星期五	1	1	课程表	该表最右侧的表头或字段名是什么？
+364	037	extract	string	班会	1	1	课程表	请提取“周一第一节”对应的值。
+365	037	extract	string	语文	1	1	课程表	请提取“周二第一节”对应的值。
+366	037	extract	string	数学	1	1	课程表	请提取“周五第一节”对应的值。
+367	037	extract	string	体育	1	1	课程表	请提取“周一第三节”对应的值。
+368	037	thinking	json_array	["数学","音乐","5","2"]	1	1	课程表	请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。
+369	038	extract	string	Initial dye concentration (mg L⁻¹)	2	4		x3对应的因子名称是什么？
+370	038	extract	string	英文	1	4		该表主要使用哪种语言或语言组合？
+371	038	extract	number	6	4	4		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+372	038	extract	string	Factor	3	4		该表最左侧的表头或字段名是什么？
+373	038	extract	string	Levels	3	4		该表最右侧的表头或字段名是什么？
+374	038	extract	string	["25", "30", "35"]	4	4		请提取“Temperature levels”对应的值。
+375	038	extract	string	["4", "6", "8"]	4	4		请提取“pH levels”对应的值。
+376	038	extract	string	["4", "6", "8"]	4	4		请提取“Initial dye concentration levels”对应的值。
+377	038	extract	string	["50", "100", "150"]	2	4		请提取“Mesh size levels”对应的值。
+378	038	thinking	json_array	[8.635, 84.172, "Coded name", 4]	4	4		请按表中顺序列出以下字段的答案：HCMRM total pore volume、HCMRM average particle size、编码列名、设计因素数量。
+379	039	extract	string	No	1	1		 随着收入从 $20-40K 增加到 $80K+，其对“自我评估当前健康状况”的正面影响（系数）呈现持续下降的趋势，是否正确
+380	039	extract	string	英文	1	1		该表主要使用哪种语言或语言组合？
+381	039	extract	number	6	1	1		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+382	039	extract	string	Variable	1	1		该表最左侧的表头或字段名是什么？
+383	039	extract	string	Utility decrement associated with moderate AD health state	1	1		该表最右侧的表头或字段名是什么？
+384	039	extract	string	-0.0014	1	1		请提取“Age utility coefficient”对应的值。
+385	039	extract	number	0.017	1	1		请提取“Gender female coefficient”对应的值。
+386	039	extract	number	0.0999	1	1		请提取“Income $60K to $80K coefficient”对应的值。
+387	039	extract	string	Income: $80 K and +	1	1		“自我评估当前健康状况”的正面系数最高的收入群体是？
+388	039	thinking	json_array	[0.1028, 0.0877]	1	1		请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。
+389	040	extract	number	132	1	2		current smoker 的 control n 对应的值是什么？
+390	040	extract	string	英文	1	2		该表主要使用哪种语言或语言组合？
+391	040	extract	number	6	2	2		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+392	040	extract	string	Control N = 938 N	1	2		该表最左侧的表头或字段名是什么？
+393	040	extract	string	P	2	2		该表最右侧的表头或字段名是什么？
+394	040	extract	number	938	2	2		请提取“Control N”对应的值。
+395	040	extract	number	962	2	2		请提取“Case N”对应的值。
+396	040	extract	number	343	1	2		请提取“Women control count”对应的值。
+397	040	extract	number	363	1	2		请提取“Women case count”对应的值。
+398	040	thinking	json_array	[14.1, 18, 54.5, 55.1]	2	2		请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。
+399	041	extract	string	A	2	2		年轻人的 total contact area，A，B, C 哪组最大？
+400	041	extract	string	英文	1	2		该表主要使用哪种语言或语言组合？
+401	041	extract	number	8	2	2		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+402	041	extract	string	Subjects	2	2		该表最左侧的表头或字段名是什么？
+403	041	extract	string	Maximum force (N)	1	2		该表最右侧的表头或字段名是什么？
+404	041	extract	string	142.877±6.584	2	2		请提取“Young total contact area A”对应的值。
+405	041	extract	string	131.852±10.934	2	2		请提取“Young total contact area B”对应的值。
+406	041	extract	string	592.178±95.362	1	2		请提取“Elderly total maximum force A”对应的值。
+407	041	extract	string	270.869±70.830	1	2		请提取“Young total peak pressure A”对应的值。
+408	041	thinking	json_array	["213.564±45.475", 2, 3, 4]	2	2		请按表中顺序列出以下字段的答案：Elderly total peak pressure C、分组数量、面罩类别数量、指标区块数量。
+409	043	extract	json_array	["应用广度", "应用深度"]	1	1	能力分类表	应用能力包括哪几种？
+410	043	extract	string	中文	1	1	能力分类表	该表主要使用哪种语言或语言组合？
+411	043	extract	number	3	1	1	能力分类表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+412	043	extract	string	分类	1	1	能力分类表	该表最左侧的表头或字段名是什么？
+413	043	extract	string	二级	1	1	能力分类表	该表最右侧的表头或字段名是什么？
+414	043	extract	number	6	1	1	能力分类表	请提取“一级分类数量”对应的值。
+415	043	extract	string	["模型能力", "工具平台能力", "开放性"]	1	1	能力分类表	请提取“产品能力下一级”对应的值。
+416	043	extract	string	应用广度	1	1	能力分类表	请提取“应用能力下一级之一”对应的值。
+417	043	extract	string	应用生态	1	1	能力分类表	请提取“生态能力下一级”对应的值。
+418	043	thinking	json_array	["功能丰富度", "对用户数据隐私保护、数据安全措施", "已覆盖的行业数"]	1	1	能力分类表	请按表中顺序列出以下字段的答案：工具平台能力二级之一、开发性二级说明之二、应用广度二级说明。
+419	044	extract	string	中标项目表	1	1	中标项目表	该文件中主表或主区域的标题是什么？
+420	044	extract	string	中文	1	1	中标项目表	该表主要使用哪种语言或语言组合？
+421	044	extract	number	7	1	1	中标项目表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+422	044	extract	string	标段（包）编号	1	1	中标项目表	该表最左侧的表头或字段名是什么？
+423	044	extract	string	合同签订时间	1	1	中标项目表	该表最右侧的表头或字段名是什么？
+424	044	extract	string	A3304810620000488001001	1	1	中标项目表	请提取“标段编号”对应的值。
+425	044	extract	string	新昌县水利水电局2023-2024年度小额（水利）工程	1	1	中标项目表	请提取“标段名称”对应的值。
+426	044	extract	string	浙江前卫建设有限公司	1	1	中标项目表	请提取“中标单位之一”对应的值。
+427	044	extract	string	新昌县佳泰市政园林建设有限公司	1	1	中标项目表	请提取“中标单位之二”对应的值。
+428	044	thinking	json_array	["10.41%","合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定","王永平","2023年4月12日"]	1	1	中标项目表	请按表中顺序列出以下字段的答案：中标价、工期、项目经理、合同签订时间。
+429	045	extract	string	FinTabNet and PubTabNet results	1	1	FinTabNet and PubTabNet results	该文件中主表或主区域的标题是什么？
+430	045	extract	string	英文	1	1	FinTabNet and PubTabNet results	该表主要使用哪种语言或语言组合？
+431	045	extract	number	4	1	1	FinTabNet and PubTabNet results	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+432	045	extract	string	Methods	1	1	FinTabNet and PubTabNet results	该表最左侧的表头或字段名是什么？
+433	045	extract	string	TEDS	1	1	FinTabNet and PubTabNet results	该表最右侧的表头或字段名是什么？
+434	045	extract	number	98.63	1	1	FinTabNet and PubTabNet results	请提取“FinTabNet VAST S-TEDS”对应的值。
+435	045	extract	number	98.21	1	1	FinTabNet and PubTabNet results	请提取“FinTabNet VAST TEDS”对应的值。
+436	045	extract	number	90.1	1	1	FinTabNet and PubTabNet results	请提取“PubTabNet TabStructNet TEDS”对应的值。
+437	045	extract	number	95.1	1	1	FinTabNet and PubTabNet results	请提取“PubTabNet FLAG-Net TEDS”对应的值。
+438	045	thinking	json_array	[96.31,97.50,"PTN",2]	1	1	FinTabNet and PubTabNet results	请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。
+439	046	extract	string	上海工业园区88号	1	1		接送地点是哪里？
+440	046	extract	string	中英双语	1	1		该表主要使用哪种语言或语言组合？
+441	046	extract	number	6	1	1		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+442	046	extract	string	Vehicle department 用车部门	1	1		该表最左侧的表头或字段名是什么？
+443	046	extract	string	Number of passengers 乘车人数	1	1		该表最右侧的表头或字段名是什么？
+444	046	extract	string	合合信息	1	1		请提取“Vehicle department”对应的值。
+445	046	extract	string	2020年5月20日	1	1		请提取“Transport time”对应的值。
+446	046	extract	string	14人	1	1		请提取“Number of passengers”对应的值。
+447	046	extract	string	上海静安区市北 · 云立方A座	1	1		请提取“Destination”对应的值。
+448	046	thinking	json_array	["021-88888888","公务出行","沪M888888","合小安"]	1	1		请按表中顺序列出以下字段的答案：Driver contact number、Car reason、License plate number、Driver name。
+449	047	thinking	number	4	5	5		联系电话有几位是加密的？
+450	047	extract	string	中文	1	5		该表主要使用哪种语言或语言组合？
+451	047	extract	number	9	3	5		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+452	047	extract	string	姓名	2	5		该表最左侧的表头或字段名是什么？
+453	047	extract	string	出生日期	2	5		该表最右侧的表头或字段名是什么？
+454	047	extract	string	雅资	2	5		请提取“姓名”对应的值。
+455	047	extract	string	男	2	5		请提取“性别”对应的值。
+456	047	extract	string	1992.5	2	5		请提取“出生日期”对应的值。
+457	047	extract	string	湖北	2	5		请提取“籍贯”对应的值。
+458	047	thinking	json_array	["专科","三峡大学","1534914xxxx","园林设计师"]	3	5		请按表中顺序列出以下字段的答案：学历、毕业院校、联系电话、求职意向。
+460	048	extract	string	中文	1	1		该表主要使用哪种语言或语言组合？
+461	048	extract	number	3	1	1		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+462	048	extract	string	项目	1	1		该表最左侧的表头或字段名是什么？
+463	048	extract	string	年初余额	1	1		该表最右侧的表头或字段名是什么？
+464	048	extract	number	5288011738.39	1	1		请提取“货币资金期末余额”对应的值。
+465	048	extract	number	2629981089.49	1	1		请提取“货币资金年初余额”对应的值。
+466	048	extract	number	389409537.65	1	1		请提取“应收账款期末余额”对应的值。
+467	048	extract	number	509510514.92	1	1		请提取“预付款项年初余额”对应的值。
+468	048	thinking	json_array	[7059703916.00,4428852485.11,11211345599.37,344034065.45]	1	1		请按表中顺序列出以下字段的答案：流动资产合计期末余额、流动资产合计年初余额、固定资产期末余额、在建工程期末余额。
+469	049	extract	string	商品名称	2	2		该表第一行的标题是什么？
+470	049	extract	string	中文为主，含英文	0	2		该表主要使用哪种语言或语言组合？
+471	049	extract	number	6	2	2		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+472	049	extract	string	商品名称	2	2		该表最左侧的表头或字段名是什么？
+473	049	extract	string	注意事项	1	2		该表最右侧的表头或字段名是什么？
+474	049	extract	string	耐克	2	2		请提取“商品品牌”对应的值。
+475	049	extract	string	聚酯纤维	2	2		请提取“面料”对应的值。
+476	049	extract	string	中国 829510 -678	2	2		请提取“产地1”对应的值。
+477	049	extract	string	印尼 829509 -678	2	2		请提取“产地2”对应的值。
+478	049	thinking	json_array	["冷水机洗","77","95","175-185"]	2	2		请按表中顺序列出以下字段的答案：洗涤建议、尺码 XL 衣长、尺码 M 胸围、XL 适合身高。
+479	051	extract	string	["特殊关系确认：否","价格影响确认：否","支付特许权使用费确认：否","自报自缴："]	1	3		最后一个表格的表头是什么？
+480	051	extract	string	简体中文为主，含英文和数字	0	3		该表主要使用哪种语言或语言组合？
+481	051	extract	number	9	3	3		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+482	051	extract	string	境外收货人	1	3		该表最左侧的表头或字段名是什么？
+483	051	extract	string	杂费	1	3		该表最右侧的表头或字段名是什么？
+484	051	extract	string	是，页面左上角含海关关徽图标，无二维码	0	3		请提取“是否含二维码/图标”对应的值。
+485	051	extract	string	Yes	0	3		请提取“是否含明细行”对应的值。
+486	051	extract	string	No	0	3		请提取“是否含合计区”对应的值。
+487	051	extract	string	Yes	0	3		请提取“是否横向拍摄”对应的值。
+488	051	thinking	json_array	["No","Yes","Yes"]	0	3		请按表中顺序列出以下字段的答案：是否含税率列、是否含日期字段、是否含签章栏。
+489	052	extract	json_array	["注塑机MA3200ⅡS/1700","注塑机MA860/260G"]	2	3		两种机器的名称及型号是什么？
+490	052	extract	string	简体中文为主，夹带英文与数字	1	3		该表主要使用哪种语言或语言组合？
+491	052	extract	number	9	2	3		请给出该表可见主表的列数；如果图片基本为空则填写 0。
+492	052	extract	string	项号	2	3		该表最左侧的表头或字段名是什么？
+493	052	extract	string	征免	3	3		该表最右侧的表头或字段名是什么？
+494	052	extract	string	Yes	0	3		请提取“是否含审核/签字栏”对应的值。
+495	052	extract	string	No	0	3		请提取“是否含物料编码”对应的值。
+496	052	extract	string	Yes	0	3		请提取“是否含规格型号”对应的值。
+497	052	extract	string	Yes	0	3		请提取“是否含数量列”对应的值。
+498	052	thinking	json_array	["Yes","Yes","Yes","No"]	0	3		请按表中顺序列出以下字段的答案：是否含单价列、是否含金额列、是否含多行明细、是否横向拍摄。
+499	053	extract	string	Nutrition Facts	1	1	Nutrition Facts	该文件中主表或主区域的标题是什么？
+500	053	extract	string	英文	1	1	Nutrition Facts	该表主要使用哪种语言或语言组合？
+501	053	extract	number	2	1	1	Nutrition Facts	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+502	053	extract	string	Serving Size	1	1	Nutrition Facts	该表最左侧的表头或字段名是什么？
+503	053	extract	string	% Daily Value	1	1	Nutrition Facts	该表最右侧的表头或字段名是什么？
+504	053	extract	string	About 1/4 cup (7g)	1	1	Nutrition Facts	请提取“Serving Size”对应的值。
+505	053	extract	string	About 4	1	1	Nutrition Facts	请提取“Servings Per Container”对应的值。
+506	053	extract	number	25	1	1	Nutrition Facts	请提取“Calories”对应的值。
+507	053	extract	string	0g	1	1	Nutrition Facts	请提取“Total Fat”对应的值。
+508	053	thinking	json_array	["0mg","6g","4g","0g"]	1	1	Nutrition Facts	请按表中顺序列出以下字段的答案：Sodium、Total Carbohydrate、Sugars、Protein。
+509	054	extract	string	Voeding / Nutrition	1	1	Voeding / Nutrition	该文件中主表或主区域的标题是什么？
+510	054	extract	string	荷兰语和法语	0	1	Voeding / Nutrition	该表主要使用哪种语言或语言组合？
+511	054	extract	number	4	1	1	Voeding / Nutrition	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+512	054	extract	string	Gemiddelde waarden per: Valeurs moyennes pour :	1	1	Voeding / Nutrition	该表最左侧的表头或字段名是什么？
+513	054	extract	string	% RI* % AR**	1	1	Voeding / Nutrition	该表最右侧的表头或字段名是什么？
+514	054	extract	string	255 kJ 60 kcal	1	1	Voeding / Nutrition	请提取“Energy 100g”对应的值。
+515	054	extract	string	319 kJ 75 kcal	1	1	Voeding / Nutrition	请提取“Energy 125g”对应的值。
+516	054	extract	string	0 g	1	1	Voeding / Nutrition	请提取“Fat 100g”对应的值。
+517	054	extract	string	3,5 g	1	1	Voeding / Nutrition	请提取“Carbohydrates 100g”对应的值。
+518	054	thinking	json_array	["4,4 g","12 g","14 g","0,11 g"]	1	1	Voeding / Nutrition	请按表中顺序列出以下字段的答案：Carbohydrates 125g、Proteins 100g、Proteins 125g、Salt 100g。
+519	055	extract	string	套餐表	2	2	套餐表	该文件中主表或主区域的标题是什么？
+520	055	extract	string	中文为主，夹带英文/型号与单位	1	2	套餐表	该表主要使用哪种语言或语言组合？
+521	055	extract	number	13	2	2	套餐表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+522	055	extract	string	套餐	2	2	套餐表	该表最左侧的表头或字段名是什么？
+523	055	extract	string	活动价	2	2	套餐表	该表最右侧的表头或字段名是什么？
+524	055	extract	string	官方标配(原封)	1	2	套餐表	请提取“套餐分类之一”对应的值。
+525	055	extract	string	是	1	2	套餐表	请提取“是否含红色配置文字”对应的值。
+526	055	extract	string	是	1	2	套餐表	请提取“是否含 DDR4”对应的值。
+527	055	extract	string	是	1	2	套餐表	请提取“是否含价格列”对应的值。
+528	055	thinking	json_array	[399,79999,"是",3]	2	2	套餐表	请按表中顺序列出以下字段的答案：最低活动价、最高活动价、备注中是否含退换规则、表格下方说明条数。
+529	056	extract	string	6个	1	1	夏令营日程表	包含蓝色标签的模块一共有多少个？
+530	056	extract	string	中文为主，夹带英文术语	1	1	夏令营日程表	该表主要使用哪种语言或语言组合？
+531	056	extract	number	7	1	1	夏令营日程表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+532	056	extract	string	Day 1 机会发现	0	1	夏令营日程表	该表最左侧的表头或字段名是什么？
+533	056	extract	string	Day 6 / 路演与成果	1	1	夏令营日程表	该表最右侧的表头或字段名是什么？
+534	056	extract	number	6	1	1	夏令营日程表	请提取“天数”对应的值。
+535	056	extract	string	是	1	1	夏令营日程表	请提取“是否包含上午/中午/下午/晚上分区”对应的值。
+536	056	extract	string	是	1	1	夏令营日程表	请提取“是否包含项目路演”对应的值。
+537	056	extract	string	是	1	1	夏令营日程表	请提取“是否包含 MVP”对应的值。
+538	056	thinking	json_array	["是","是","是","22:00"]	1	1	夏令营日程表	请按表中顺序列出以下字段的答案：是否包含自由调整、是否包含评审记录、是否包含复盘、最后时间段。
+539	057	extract	string	芯片公司这么挣钱，员工能拿到多少？	1	1	芯片公司薪酬图表	该文件中主表或主区域的标题是什么？
+540	057	extract	string	中文为主，夹带英文/外文	1	1	芯片公司薪酬图表	该表主要使用哪种语言或语言组合？
+541	057	extract	number	5	1	1	芯片公司薪酬图表	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+542	057	extract	string	CEO 总薪酬	1	1	芯片公司薪酬图表	该表最左侧的表头或字段名是什么？
+543	057	extract	string	人均奖金	1	1	芯片公司薪酬图表	该表最右侧的表头或字段名是什么？
+544	057	extract	string	万美元	1	1	芯片公司薪酬图表	请提取“单位”对应的值。
+545	057	extract	number	30.1	1	1	芯片公司薪酬图表	请提取“英伟达人均工资2025”对应的值。
+546	057	extract	number	4986.6	1	1	芯片公司薪酬图表	请提取“英伟达CEO总薪酬2025”对应的值。
+547	057	extract	number	1.8	1	1	芯片公司薪酬图表	请提取“阿斯麦人均奖金2025”对应的值。
+548	057	thinking	json_array	[3.6,47.7,39.3,5]	1	1	芯片公司薪酬图表	请按表中顺序列出以下字段的答案：台积电人均奖金2025、SK海力士人均奖金2026E、三星电子人均奖金2026E、公司数量。
+549	058	structure	json	{"row_count":28,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"# Shots","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"DeepSeek-V3.2 Base","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Flash Base","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Pro Base","row":0,"col":5,"rowspan":1,"colspan":1}]}	0	1	Table 1 DeepSeek 基座模型对比	请恢复 58.pdf 中“Table 1 DeepSeek 基座模型对比”的表头行结构。
+550	058	extract	json_array	["MoE","MoE","MoE"]	1	1	Table 1 DeepSeek 基座模型对比	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：Architecture 行三个模型的值。
+551	058	extract	string	1.6T	1	1	Table 1 DeepSeek 基座模型对比	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：DeepSeek-V4-Pro Base 的 # Total Params。
+552	058	extract	json_array	[80.1,82.6,83.1]	1	1	Table 1 DeepSeek 基座模型对比	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：AGIEval (EM) 的三列分数。
+553	058	extract	number	73.5	1	1	Table 1 DeepSeek 基座模型对比	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 的分数。
+554	058	extract	json_array	[62.8,69.5,76.8]	1	1	Table 1 DeepSeek 基座模型对比	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。
+555	058	extract	number	44.7	1	1	Table 1 DeepSeek 基座模型对比	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：LongBench-V2 (EM) 中 DeepSeek-V4-Flash Base 的分数。
+556	058	thinking	number	8	1	1	Table 1 DeepSeek 基座模型对比	请计算 MMLU-Pro (EM) 中 DeepSeek-V4-Pro Base 比 DeepSeek-V3.2 Base 高多少分。
+557	058	thinking	string	DeepSeek-V4-Pro Base	1	1	Table 1 DeepSeek 基座模型对比	请判断 AGIEval (EM) 三个模型中分数最高的模型名称。
+558	058	thinking	number	183.9	0	1	Table 1 DeepSeek 基座模型对比	请计算 World Knowl. 下 C-Eval 与 CMMLU 两项中 DeepSeek-V4-Pro Base 分数之和。
+559	059	structure	json	{"row_count":23,"col_count":8,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Opus-4.6 Max","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"GPT-5.4 xHigh","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Gemini-3.1-Pro High","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"K2.6 Thinking","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"GLM-5.1 Thinking","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"DS-V4-Pro Max","row":0,"col":7,"rowspan":1,"colspan":1}]}	0	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请恢复 59.pdf 中“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”的表头行结构。
+560	059	extract	json_array	[46.2,45.3,75.6,36.9,38.1,57.9]	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：SimpleQA-Verified (Pass@1) 六个模型分数。
+561	059	extract	number	3206	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Codeforces (Rating) 中 DS-V4-Pro Max 的值。
+562	059	extract	number	90.2	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Apex Shortlist (Pass@1) 中 DS-V4-Pro Max 的值。
+563	059	extract	number	75.1	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Terminal Bench 2.0 (Acc) 中 GPT-5.4 xHigh 的值。
+564	059	extract	number	1619	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：GDPval-AA (Elo) 中 Opus-4.6 Max 的值。
+565	059	extract	number	40.7	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Toolathlon (Pass@1) 中 GLM-5.1 Thinking 的值。
+566	059	thinking	number	4.2	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请计算 GPQA Diamond 中 Gemini-3.1-Pro High 与 DS-V4-Pro Max 的分差。
+567	059	thinking	number	60.9	1	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请找出 Apex (Pass@1) 六个模型中的最高分。
+568	059	thinking	number	82.8	0	1	Table 6 DeepSeek-V4-Pro-Max 与其他模型对比	请计算 BrowseComp (Pass@1) 中 Gemini-3.1-Pro High、K2.6 Thinking、GLM-5.1 Thinking 三者平均分，保留两位小数。
+569	060	structure	json	{"row_count":6,"col_count":9,"cells":[{"text":"Difficulty","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Category","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Agent Win","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"RAG Win","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Agent%","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"RAG%","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":0,"col":8,"rowspan":1,"colspan":1}]}	0	3	Table 9-11 Search Q&A 评估	请恢复 60.pdf 中“Table 9”的表头行结构。
+570	060	extract	json_array	[869,536,159,174]	1	3	Table 9-11 Search Q&A 评估	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 9 Total 行的 #、Agent Win、RAG Win、Tie。
+571	060	extract	number	16.2	1	3	Table 9-11 Search Q&A 评估	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 10 V4 Agentic Search 的 Tool Calls。
+572	060	extract	number	10453	1	3	Table 9-11 Search Q&A 评估	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 10 V4 Retrieval Augmented Search 的 Prefill tokens。
+573	060	extract	number	289	1	3	Table 9-11 Search Q&A 评估	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Objective Q&A Subtotal 的 #。
+574	060	extract	number	28.5	1	3	Table 9-11 Search Q&A 评估	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 Subjective Q&A Subtotal 的 V4%。
+575	060	extract	number	61.5	1	3	Table 9-11 Search Q&A 评估	请从 60.pdf 的“Table 9-11 Search Q&A 评估”中提取：Table 11 TOTAL 行的 tie%。
+576	060	thinking	number	377	0	3	Table 9-11 Search Q&A 评估	请计算 Table 9 中 Total 行 Agent Win 与 RAG Win 的差值。
+577	060	thinking	number	218	0	3	Table 9-11 Search Q&A 评估	请计算 Table 10 中两种版本 Output tokens 的差值。
+578	060	thinking	number	368	0	3	Table 9-11 Search Q&A 评估	请计算 Table 11 中 TOTAL 行 V4 win 和 V3.2 win 合计。
+579	061	structure	json	{"row_count":45,"col_count":9,"cells":[{"text":"Category","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Subcategory","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Internal Evaluation (内部综合评估)","row":0,"col":3,"rowspan":1,"colspan":6},{"text":"DS win","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Gem win","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":8,"rowspan":1,"colspan":1}]}	0	1	Table 12 中文功能写作评估	请恢复 61.pdf 中“Table 12 中文功能写作评估”的表头行结构。
+580	061	extract	json_array	[11,"Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52]	1	1	Table 12 中文功能写作评估	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。
+581	061	extract	number	73.29	1	1	Table 12 中文功能写作评估	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Email & Letter (邮件书信) 的 DS%。
+582	061	extract	number	98	1	1	Table 12 中文功能写作评估	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Media Writing 中 Ad Copy 的 Gem win。
+583	061	extract	number	68	1	1	Table 12 中文功能写作评估	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Everyday Writing 中 Reflection 的 DS win。
+584	061	extract	number	40	1	1	Table 12 中文功能写作评估	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Oral Writing 中 Dialogue 的 DS%。
+585	061	extract	number	3170	1	1	Table 12 中文功能写作评估	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Total (总计) 的 #。
+586	061	thinking	number	188	0	1	Table 12 中文功能写作评估	请计算 Business Writing 中 Report 的 DS win 与 Gem win 差值。
+587	061	thinking	string	Review (介绍评价)	1	1	Table 12 中文功能写作评估	请找出 Everyday Writing 已列子类中 DS% 最高的子类。
+588	061	thinking	number	642	0	1	Table 12 中文功能写作评估	请计算 Media Writing 的 Subtotal 中 DS win 与 Gem win 的合计。
+589	062	structure	json	{"row_count":21,"col_count":14,"cells":[{"text":"Subcategory (文体)","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"#","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Instruction Following(指令遵循)","row":0,"col":2,"rowspan":1,"colspan":6},{"text":"Writing Quality (写作质量)","row":0,"col":8,"rowspan":1,"colspan":6},{"text":"DS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"DS","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"Gem","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"Tie","row":1,"col":10,"rowspan":1,"colspan":1},{"text":"DS%","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Gem%","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Tie%","row":1,"col":13,"rowspan":1,"colspan":1}]}	0	2	Table 13 中文创意写作评估	请恢复 62.pdf 中“Table 13 中文创意写作评估”的表头行结构。
+590	062	extract	number	836	1	2	Table 13 中文创意写作评估	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Fiction (小说故事) 的 #。
+591	062	extract	number	26.67	1	2	Table 13 中文创意写作评估	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Lyrics (歌词) 的指令遵循 DS%。
+592	062	extract	json_array	[24,24,0]	2	2	Table 13 中文创意写作评估	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Classical Poetry (古诗文) 的指令遵循 DS/Gem/Tie。
+593	062	extract	number	76.79	1	2	Table 13 中文创意写作评估	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Writing Style (文笔) 的写作质量 DS%。
+594	062	extract	number	52.17	1	2	Table 13 中文创意写作评估	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：General Narrative (泛记叙文) 的指令遵循 Gem%。
+595	062	extract	json_array	[4,2,0]	2	2	Table 13 中文创意写作评估	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Creative Writing (创意写作) 的写作质量 DS/Gem/Tie。
+596	062	thinking	number	515	0	2	Table 13 中文创意写作评估	请计算 Fiction 的写作质量 DS win 与 Gem win 的差值。
+597	062	thinking	string	Lyrics (歌词)	1	2	Table 13 中文创意写作评估	请找出指令遵循 DS% 低于 30% 的已列子类名称。
+598	062	thinking	number	591	0	2	Table 13 中文创意写作评估	请计算 Fan Fiction 的指令遵循 DS win 与写作质量 DS win 之和。
+599	063	structure	json	{"row_count":11,"col_count":11,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Area (ha)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Species","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"% Area planted","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Mean annual rainfall (mm)","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"*Rain distrib.","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Pre-treatment (years)","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Forest age (years)","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Mean soil depth (m)","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"BFI","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Key references","row":0,"col":10,"rowspan":1,"colspan":1}]}	0	1	Table 1 catchment site characteristics	请恢复 63.pdf 中“Table 1 catchment site characteristics”的表头行结构。
+600	063	extract	number	8700	1	1	Table 1 catchment site characteristics	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Traralgon Ck (Vic) 的 Area (ha)。
+601	063	extract	string	P. radiata	1	1	Table 1 catchment site characteristics	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Redhill (NSW) 的 Species。
+602	063	extract	number	100	1	1	Table 1 catchment site characteristics	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Pine Ck (Vic) 的 % Area planted。
+603	063	extract	number	0.64	1	1	Table 1 catchment site characteristics	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Glendhu 2 (NZ) 的 BFI。
+604	063	extract	number	1504	1	1	Table 1 catchment site characteristics	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Cathedral Peak 3 (SA) 的 Mean annual rainfall (mm)。
+605	063	extract	number	17	1	1	Table 1 catchment site characteristics	请从 63.pdf 的“Table 1 catchment site characteristics”中提取：Lambrechtbos B (SA) 的 Pre-treatment years。
+606	063	thinking	number	2940	0	1	Table 1 catchment site characteristics	请计算 Cathedral Peak 2 与 Cathedral Peak 3 的 Mean annual rainfall 之和。
+607	063	thinking	string	Lambrechtbos B (SA)	1	1	Table 1 catchment site characteristics	请找出 BFI 最高的 catchment。
+608	063	thinking	number	8673	0	1	Table 1 catchment site characteristics	请计算 Traralgon Ck 与 Biesievlei 的 Area (ha) 差值。
+609	064	structure	json	{"row_count":10,"col_count":7,"cells":[{"text":"Catchment","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"Rainfalla (mm)","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total flow reduction (%)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Low flow reduction (%)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Estimated from Fig. 4","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"Total flow reduction (%)b","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Low flow reduction (%)c","row":1,"col":6,"rowspan":1,"colspan":1}]}	0	1	Table 5 paired catchment flow reductions	请恢复 64.pdf 中“Table 5”的表头行结构。
+610	064	extract	number	21	1	1	Table 5 paired catchment flow reductions	请从 64.pdf 的““Table 5”中提取：Cathedral Peak 2 的 Year。
+611	064	extract	number	78	1	1	Table 5 paired catchment flow reductions	请从 64.pdf 的“Table 5”中提取：Lambrechtsbos B 的 Published low flow reduction (%)。
+612	064	extract	number	100	1	1	Table 5 paired catchment flow reductions	请从 64.pdf 的“Table 5”中提取：Redhill 的 Estimated low flow reduction (%)。
+613	064	extract	string	1388 (+6)	1	1	Table 5 paired catchment flow reductions	请从 64.pdf 的“Table 5”中提取：Biesievlei 的 Rainfall (mm)。
+614	064	extract	number	69	1	1	Table 5 paired catchment flow reductions	请从 64.pdf 的“Table 5”中提取：Stewarts Ck 5 的 Published total flow reduction (%)。
+615	064	extract	json_array	[32,35]	1	1	Table 5 paired catchment flow reductions	请从 64.pdf 的“Table 5”中提取：Average reduction 行的 Estimated total/low flow reduction。
+616	064	thinking	number	-9	1	1	Table 5 paired catchment flow reductions	请计算 Redhill 的 Published total flow reduction 与 Estimated total flow reduction 的差值。
+617	064	thinking	string	Redhill	1	1	Table 5 paired catchment flow reductions	请找出 Published low flow reduction 最高的 catchment。
+618	064	thinking	number	59.5	0	1	Table 5 paired catchment flow reductions	请计算 Cathedral Peak 2 和 Cathedral Peak 3 的 Estimated total flow reduction 平均值。
+619	065	structure	json	{"row_count":11,"col_count":6,"cells":[{"text":"盈利预测和财务指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	0	2	盈利预测和财务指标	请恢复 65.pdf 中“盈利预测和财务指标”的表头行结构。
+620	065	extract	number	21021	1	2	盈利预测和财务指标	请从 65.pdf 的“盈利预测和财务指标”中提取：2024E 营业收入(百万元)。
+621	065	extract	number	2764	1	2	盈利预测和财务指标	请从 65.pdf 的“盈利预测和财务指标”中提取：2025E 净利润(百万元)。
+622	065	extract	number	0.63	1	2	盈利预测和财务指标	请从 65.pdf 的“盈利预测和财务指标”中提取：2026E 每股收益（元）。
+623	065	extract	string	15.5%	1	2	盈利预测和财务指标	请从 65.pdf 的“盈利预测和财务指标”中提取：2024E EBIT Margin。
+624	065	extract	number	8.4	2	2	盈利预测和财务指标	请从 65.pdf 的“盈利预测和财务指标”中提取：2023 市盈率（PE）。
+625	065	extract	string	6.50 - 7.00 元	1	2	盈利预测和财务指标	请从 65.pdf 的“盈利预测和财务指标”中提取：合理估值区间。
+626	065	thinking	number	3580	0	2	盈利预测和财务指标	请计算 2024E 到 2026E 营业收入增加了多少百万元。
+627	065	thinking	number	8163	0	2	盈利预测和财务指标	请计算 2024E、2025E、2026E 三年净利润合计。
+628	065	thinking	string	2023	2	2	盈利预测和财务指标	请根据表格找出 2022-2026E 中 PE 最低的年份。
+629	066	structure	json	{"row_count":31,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022A","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023A","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"2023H1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"2023H2","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"2024H1","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"2024H2","row":0,"col":9,"rowspan":1,"colspan":1}]}	0	1		请恢复 66.pdf 中“图7 盈利预测假设拆分表”的表头行结构。
+630	066	extract	json_array	[21021,22776,24601]	1	1		请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后 2024-2026 年收入。
+631	066	extract	json_array	[220.2,247.7,275.3]	1	1		请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：收入前值 2024-2026 年。
+632	066	extract	json_array	["44.4%","44.6%","44.6%"]	1	1		请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。
+633	066	extract	string	22.6%	1	1		请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：销售费用率 2024E 调整后。
+634	066	extract	string	12.1%	1	1		请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利率 2025E 调整后。
+635	066	extract	json_array	[28.5,32.7,36.2]	1	1		请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：归母净利润前值 2024-2026 年。
+636	066	thinking	number	29.3	0	1		请计算 2026E 调整后收入比前值低多少亿元。
+637	066	thinking	number	1.1	1	1		请计算 2024E 销售费用率调整后比前值高多少百分点。
+638	066	thinking	number	81.6	0	1		请计算 2024-2026 年调整后归母净利润合计。
+639	067	structure	json	{"row_count":16,"col_count":6,"cells":[{"text":"关键财务与估值指标","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2022","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2023","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2024E","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"2025E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"2026E","row":0,"col":5,"rowspan":1,"colspan":1}]}	0	4	财务预测与估值	请恢复 67.pdf 中“关键财务与估值指标”的表头行结构。
+640	067	extract	number	39270	1	4	财务预测与估值	请从 67.pdf 的“财务预测与估值”中提取：资产负债表中 2026E 资产总计。
+641	067	extract	number	21021	1	4	财务预测与估值	请从 67.pdf 的“财务预测与估值”中提取：利润表中 2024E 营业收入。
+642	067	extract	number	4897	1	4	财务预测与估值	请从 67.pdf 的“财务预测与估值”中提取：利润表中 2025E 销售费用。
+643	067	extract	number	2155	2	4	财务预测与估值	请从 67.pdf 的“财务预测与估值”中提取：现金流量表中 2022 净利润。
+644	067	extract	number	22388	1	4	财务预测与估值	请从 67.pdf 的“财务预测与估值”中提取：2026E 负债合计。
+645	067	extract	number	16050	1	4	财务预测与估值	请从 67.pdf 的“财务预测与估值”中提取：2023 股东权益。
+646	067	thinking	number	16882	0	4	财务预测与估值	请计算 2026E 资产总计减去负债合计。
+647	067	thinking	number	3580	0	4	财务预测与估值	请计算 2024E 到 2026E 营业收入增量。
+648	067	thinking	number	13270	0	4	财务预测与估值	请计算 2022-2026E 归属于母公司净利润合计。
+649	068	structure	json	{"row_count":12,"col_count":10,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":5},{"text":"After Perturb","row":0,"col":6,"rowspan":1,"colspan":4},{"text":"dev","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"test","row":1,"col":6,"rowspan":1,"colspan":1},{"text":"testsimple","row":1,"col":7,"rowspan":1,"colspan":1},{"text":"testcomplex","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"testsmall","row":1,"col":9,"rowspan":1,"colspan":1}]}	0	2		请恢复 68.pdf 中“第一张表”的表头行结构。
+650	068	extract	number	81.6	1	2		请从 68.pdf 的“第一张表”中提取：TABLEFORMERLARGE inter 在 TABFACT Before Perturb 的 test。
+651	068	extract	number	71.2	1	2		请从 68.pdf 的“第一张表”中提取：TAPASBASE 在 After Perturb 的 test。
+652	068	extract	number	92.3	1	2		请从 68.pdf 的“第一张表”中提取：Eisenschlos et al. (2020) 的 testsimple。
+653	068	extract	number	52.6	1	2		请从 68.pdf 的“第二张表”中提取：WTQ 表中 TABLEFORMERLARGE inter-sqa 的 test。
+654	068	extract	number	49.9	1	2		请从 68.pdf 的“第二张表”中提取：WTQ 表中 TAPASLARGE inter-sqa 的 dev。
+655	068	extract	number	73.1	1	2		请从 68.pdf 的“第一张表”中提取：TABFACT 中 TABLEFORMERBASE inter 的 testcomplex。
+656	068	thinking	number	1.4	1	2		请计算 TABFACT 中 TAPASLARGE inter 的 Before Perturb test 与 After Perturb test 的差值。
+657	068	thinking	string	TABLEFORMERLARGE inter-sqa	1	2		请找出 WTQ 表中 test 最高的模型。
+658	068	thinking	number	17.4	0	2		请计算 TABFACT 中 TABLEFORMERLARGE inter 的 After testsimple 与 After testcomplex 的差值。
+659	069	structure	json	{"row_count":14,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"After Perturb","row":0,"col":4,"rowspan":1,"colspan":2},{"text":"ALL","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"SEQ","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"ALLd","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"ALL","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"VP","row":1,"col":5,"rowspan":1,"colspan":1}]}	0	1	Table 1 SQA perturbation results	请恢复 69.pdf 中“Table 1 SQA perturbation results”的表头行结构。
+660	069	extract	number	61.1	1	1	Table 1 SQA perturbation results	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE 的 Before ALL。
+661	069	extract	number	66.7	1	1	Table 1 SQA perturbation results	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE 的 After ALL。
+662	069	extract	string	15.1%	1	1	Table 1 SQA perturbation results	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASLARGE 的 VP。
+663	069	extract	number	75.9	1	1	Table 1 SQA perturbation results	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERLARGE inter 的 Before ALLd。
+664	069	extract	number	61	1	1	Table 1 SQA perturbation results	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TAPASBASE inter 的 After ALL。
+665	069	extract	string	0.1%	1	1	Table 1 SQA perturbation results	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERBASE inter 的 VP。
+666	069	thinking	number	6.3	0	1	Table 1 SQA perturbation results	请计算 TAPASLARGE 的 Before ALL 与 After ALL 差值。
+667	069	thinking	string	TAPASLARGE	1	1	Table 1 SQA perturbation results	请找出表中 VP 最高的模型。
+668	069	thinking	number	0.1	1	1	Table 1 SQA perturbation results	请计算 TABLEFORMERLARGE inter 的 Before ALL 与 After ALL 差值。
+669	070	structure	json	{"row_count":9,"col_count":5,"cells":[{"text":"Method","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"GPU","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"MDE/s¹","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"FPS²","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Error³","row":0,"col":4,"rowspan":1,"colspan":1}]}	0	1	Table II real-time stereo matching methods	请恢复 70.pdf 中“Table II real-time stereo matching methods”的表头行结构。
+670	070	extract	string	GeForce GTX 680	1	1	Table II real-time stereo matching methods	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：Our Method 使用的 GPU。
+671	070	extract	number	5.55	1	1	Table II real-time stereo matching methods	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：CostFilter [10] 的 Error。
+672	070	extract	number	46	1	1	Table II real-time stereo matching methods	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealtimeBFV [8] 的 FPS。
+673	070	extract	number	194.8	1	1	Table II real-time stereo matching methods	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：ESAW [6] 的 MDE/s。
+674	070	extract	string	Quadro FX 5800	1	1	Table II real-time stereo matching methods	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：DCBGrid [19] 的 GPU。
+675	070	extract	number	9.82	1	1	Table II real-time stereo matching methods	请从 70.pdf 的“Table II real-time stereo matching methods”中提取：RealTimeGPU [5] 的 Error。
+676	070	thinking	number	157.8	0	1	Table II real-time stereo matching methods	请计算 Our Method 与 CostFilter 的 MDE/s 差值。
+677	070	thinking	string	Our Method	1	1	Table II real-time stereo matching methods	请找出 FPS 最高的方法。
+678	070	thinking	number	5.35	0	1	Table II real-time stereo matching methods	请计算表中 Error 最低值和最高值的差值。
+679	071	structure	json	{"row_count":39,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	0	1		请恢复 71.pdf 中“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”的表头行结构。
+680	071	extract	string	GB/T 3620.1—2016	1	1		请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：右上角标准号。
+681	071	extract	json_array	[0.15,0.10,0.03,0.015,0.15]	1	1		请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA0 的杂质 Fe、C、N、H、O。
+682	071	extract	string	4.0~5.5	1	1		请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA6 的 Al 范围。
+683	071	extract	string	Ti-8Al-1Mo-1V	1	1		请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA11 的名义化学成分。
+684	071	extract	string	4.0~6.0	1	1		请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA14 的 Zr 范围。
+685	071	extract	string	表1 工业纯钛、α型和近α型钛合金牌号和化学成分	1	1		请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：表格左侧竖排标题。
+686	071	thinking	number	0.3	1	1		请计算 TA0 的杂质 Fe 和 O 限值之和。
+687	071	thinking	string	No	0	1		请判断 TA14 的主要成分中是否包含 Cu。
+688	071	thinking	string	杂质，不大于	1	1		请找出该页表头中横跨 Fe、C、N、H、O 的上级栏目名称。
+689	072	structure	json	{"row_count":24,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	0	2		请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。
+690	072	extract	number	2	2	2		请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：PDF 页数。
+691	072	extract	string	GB/T 3620.1—2016	1	2		请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右上角标准号。
+692	072	extract	string	表1（续）	2	2		请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页左侧竖排表名。
+693	072	extract	string	表2 β型和近β型钛合金牌号及化学成分	1	2		请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：第1页右侧竖排表名。
+694	072	extract	string	Ti-5Mo-5V-8Cr-3Al	1	2		请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB2 的名义化学成分。
+695	072	extract	string	3.0~4.5	2	2		请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB4 的 Al 范围。
+696	072	thinking	string	Yes	0	2		请判断 72.pdf 中是否同时出现表1续表和表2。
+697	072	thinking	number	4	2	2		请计算 TB2 的主要元素种类数（不含 Ti）。
+698	072	thinking	string	TB4	1	2		请从第1页右侧表2中找出 V 范围为 9.0～10.5 的牌号。
+699	073	structure	json	{"row_count":17,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}	0	1		请恢复 73.pdf 中“表2（续）”的表头行结构。
+700	073	thinking	number	13	1	1		请从 73.pdf 的“表2（续）”中一共分析了多少种材料
+701	073	extract	string	1.6~2.2	1	1		请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。
+702	073	extract	string	TB8	1	1		请从 73.pdf 的“表2（续）”中那种合金的杂质含量最多
+703	073	extract	string	1个	0	1		请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？
+704	073	extract	string	2.5~3.5、2.6~3.4、—、2.5~3.5、3.0~4.0、2.5~3.5、—、—、3.0~4.5、—、3.5~4.5、2.5~3.5、3.5~5.5	0	1		请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。
+705	073	extract	string	8个	0	1		请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?
+706	073	thinking	string	Yes	0	1		请判断 73.pdf 是否跨页展示同一标准中的多个表格。
+707	073	thinking	number	4	1	1		请计算该 PDF 的页数与第1页可见主表数量的乘积。
+708	073	thinking	string	Nb	1	1		请从 73.pdf 的““表2（续）”中TB14中含量最多的元素？
+709	074	structure	json	{"row_count":8,"col_count":4,"cells":[{"text":"Invoice #123456789","row":0,"col":0,"rowspan":1,"colspan":3},{"text":"14 January 2025","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Pay to: Acme Billing Co. 123 Main St. Cityville, NA 12345","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Customer: John Smith 321 Willow Way Southeast Northwesternshire, MA 54321","row":1,"col":2,"rowspan":1,"colspan":2},{"text":"Name / Description","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Qty.","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"@","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Cost","row":2,"col":3,"rowspan":1,"colspan":1}]}	0	1	A complex table invoice	请恢复 74.jpg 中“A complex table invoice”的表头行结构。
+710	074	extract	string	123456789	1	1	A complex table invoice	请从 74.jpg 的“A complex table invoice”中提取：Invoice 编号。
+711	074	extract	string	14 January 2025	1	1	A complex table invoice	请从 74.jpg 的“A complex table invoice”中提取：发票日期。
+712	074	extract	string	Acme Billing Co.	1	1	A complex table invoice	请从 74.jpg 的“A complex table invoice”中提取：Pay to 公司名称。
+713	074	extract	string	John Smith	1	1	A complex table invoice	请从 74.jpg 的“A complex table invoice”中提取：Customer 姓名。
+714	074	extract	json_array	[1000,0.01,10.00]	1	1	A complex table invoice	请从 74.jpg 的“A complex table invoice”中提取：Paperclips 的 Qty、单价、Cost。
+715	074	extract	string	$ 118.80	1	1	A complex table invoice	请从 74.jpg 的“A complex table invoice”中提取：Grand Total。
+716	074	thinking	number	110	1	1	A complex table invoice	请计算 Paperclips 和 Staples (box) 的 Cost 合计。
+717	074	thinking	number	110	1	1	A complex table invoice	请计算 8% 税额对应的 Subtotal。
+718	074	thinking	number	118.8	1	1	A complex table invoice	请根据 Subtotal 与 Tax 计算 Grand Total。
+719	075	structure	json	{"row_count":18,"col_count":13,"cells":[{"text":"Common","row":0,"col":0,"rowspan":3,"colspan":1},{"text":"Common Stock","row":0,"col":1,"rowspan":1,"colspan":4},{"text":"Investor Rounds","row":0,"col":5,"rowspan":1,"colspan":6},{"text":"Exit","row":0,"col":11,"rowspan":1,"colspan":2},{"text":"Founders' Shares","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Stock Options","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Round 1","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"Round 2","row":1,"col":8,"rowspan":1,"colspan":3},{"text":"$20000000","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Multiple","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"","row":2,"col":12,"rowspan":1,"colspan":1}]}	0	2	Pro Forma Capitalization Table	请恢复 75.jpg 中“Pro Forma Capitalization Table”的表头行结构。
+720	075	extract	number	100000	2	2	Pro Forma Capitalization Table	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Stock Options 变量值。
+721	075	extract	string	$750000	2	2	Pro Forma Capitalization Table	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Premoney Valuation。
+722	075	extract	string	$250000	2	2	Pro Forma Capitalization Table	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Raise。
+723	075	extract	string	$3000000	2	2	Pro Forma Capitalization Table	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Premoney value。
+724	075	extract	string	$1000000	2	2	Pro Forma Capitalization Table	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Raise。
+725	075	extract	number	888889	1	2	Pro Forma Capitalization Table	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Total 行 Round 2 Shares。
+726	075	thinking	number	1000000	2	2	Pro Forma Capitalization Table	请计算 Round 1 的 Post-money Valuation。
+727	075	thinking	number	9000000	1	2	Pro Forma Capitalization Table	请计算 Total Founders 在 Exit 列的金额。
+728	075	thinking	number	20000000	1	2	Pro Forma Capitalization Table	请计算 Total Common Exit 与 Total Investor Rounds Exit 的合计。
+729	076	structure	json	{"row_count":27,"col_count":2,"cells":[{"text":"Income Statement:","row":0,"col":0,"rowspan":1,"colspan":2},{"text":"Revenue:","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Year 1","row":1,"col":1,"rowspan":1,"colspan":1}]}	0	1	Simple Income Statement	请恢复 76.jpg 中“Simple Income Statement”的表头行结构。
+730	076	extract	number	900	1	1	Simple Income Statement	请从 76.jpg 的“Simple Income Statement”中提取：Online Courses Revenue。
+731	076	extract	number	100	1	1	Simple Income Statement	请从 76.jpg 的“Simple Income Statement”中提取：Resume/CV Editing and Coaching Revenue。
+732	076	extract	number	1000	1	1	Simple Income Statement	请从 76.jpg 的“Simple Income Statement”中提取：Total Revenue。
+733	076	extract	number	-100	0	1	Simple Income Statement	请从 76.jpg 的“Simple Income Statement”中提取：Total Cost of Goods Sold (COGS)。
+734	076	extract	number	200	1	1	Simple Income Statement	请从 76.jpg 的“Simple Income Statement”中提取：Operating Income。
+735	076	extract	string	15.0%	1	1	Simple Income Statement	请从 76.jpg 的“Simple Income Statement”中提取：Net Income Margin。
+736	076	thinking	number	900	1	1	Simple Income Statement	请计算 Total Revenue 减 Total COGS 后的 Total Gross Profit。
+737	076	thinking	number	-700	0	1	Simple Income Statement	请计算 Sales & Marketing、Research & Development、General & Administrative 三项经营费用合计。
+738	076	thinking	string	15.0%	1	1	Simple Income Statement	请用 Net Income 除以 Total Revenue 计算净利率。
+739	077	structure	json	{"row_count":37,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]}	0	3	Monster Beverage consolidated financial statements	请恢复 77.pdf 中“Monster Beverage consolidated financial statements”的表头行结构。
+740	077	extract	number	7804784	1	3	Monster Beverage consolidated financial statements	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2021 Total Assets。
+741	077	extract	number	749988	1	3	Monster Beverage consolidated financial statements	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2020 Total current liabilities。
+742	077	extract	number	5541352	1	3	Monster Beverage consolidated financial statements	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2021 NET SALES。
+743	077	extract	number	2.03	1	3	Monster Beverage consolidated financial statements	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2019 Diluted EPS。
+744	077	extract	number	1155741	1	3	Monster Beverage consolidated financial statements	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2021 Net cash provided by operating activities。
+745	077	extract	number	797957	1	3	Monster Beverage consolidated financial statements	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year。
+746	077	thinking	number	1602068	0	3	Monster Beverage consolidated financial statements	请计算 2021 Total Assets 与 2020 Total Assets 的差值。
+747	077	thinking	number	3108513	1	3	Monster Beverage consolidated financial statements	请计算 2021 NET SALES 减 2021 COST OF SALES。
+748	077	thinking	number	3894904	0	3	Monster Beverage consolidated financial statements	请计算 2021、2020、2019 三年 NET INCOME 合计。
+749	078	structure	json	{"row_count":27,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	0	1	Amazon consolidated statements of operations	请恢复 78.png 中“Amazon consolidated statements of operations”的表头行结构。
+750	078	extract	number	118573	1	1	Amazon consolidated statements of operations	请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Net product sales。
+751	078	extract	number	41322	1	1	Amazon consolidated statements of operations	请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net service sales。
+752	078	extract	number	107006	1	1	Amazon consolidated statements of operations	请从 78.png 的“Amazon consolidated statements of operations”中提取：2015 Total net sales。
+753	078	extract	number	111934	1	1	Amazon consolidated statements of operations	请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Cost of sales。
+754	078	extract	number	2371	1	1	Amazon consolidated statements of operations	请从 78.png 的“Amazon consolidated statements of operations”中提取：2016 Net income。
+755	078	extract	number	6.15	1	1	Amazon consolidated statements of operations	请从 78.png 的“Amazon consolidated statements of operations”中提取：2017 Diluted earnings per share。
+756	078	thinking	number	4106	1	1	Amazon consolidated statements of operations	请计算 2017 Total net sales 减 2017 Total operating expenses。
+757	078	thinking	number	6000	0	1	Amazon consolidated statements of operations	请计算 2015-2017 三年 Net income 合计。
+758	078	thinking	number	59280	0	1	Amazon consolidated statements of operations	请计算 2017 Net product sales 与 Net service sales 的差值。
+759	079	structure	json	{"row_count":40,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Year Ended December 31,","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"2015","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"2016","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"2017","row":1,"col":3,"rowspan":1,"colspan":1}]}	0	1	Amazon consolidated statements of cash flows	请恢复 79.png 中“Amazon consolidated statements of cash flows”的表头行结构。
+760	079	extract	number	14557	1	1	Amazon consolidated statements of cash flows	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2015 beginning cash and cash equivalents。
+761	079	extract	number	18434	1	1	Amazon consolidated statements of cash flows	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by operating activities。
+762	079	extract	number	-7756	0	1	Amazon consolidated statements of cash flows	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2016 Purchases of marketable securities。
+763	079	extract	number	-27819	0	1	Amazon consolidated statements of cash flows	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash used in investing activities。
+764	079	extract	number	9860	1	1	Amazon consolidated statements of cash flows	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 Net cash provided by financing activities。
+765	079	extract	number	20522	1	1	Amazon consolidated statements of cash flows	请从 79.png 的“Amazon consolidated statements of cash flows”中提取：2017 ending cash and cash equivalents。
+766	079	thinking	number	1188	1	1	Amazon consolidated statements of cash flows	请计算 2017 期末现金减期初现金。
+767	079	thinking	number	1642	0	1	Amazon consolidated statements of cash flows	请计算 2015-2017 三年 Cash paid for income taxes 合计。
+768	079	thinking	number	23765	0	1	Amazon consolidated statements of cash flows	请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。
+769	080	thinking	number	45	1	1	Historical Results financial statements	请恢复 80.png 中 Balance 表的 Cash 行，对应在 CashFlow 表的哪一行？
+770	080	extract	number	181210	1	1	Historical Results financial statements	请从 80.png 的“Historical Results financial statements”中提取：2013 Closing Cash Balance。
+771	080	extract	number	158311	1	1	Historical Results financial statements	请从 80.png 的“Historical Results financial statements”中提取：2017 Revenue。
+772	080	extract	number	2474	1	1	Historical Results financial statements	请从 80.png 的“Historical Results financial statements”中提取：2012 Net Earnings。
+773	080	extract	number	295951	1	1	Historical Results financial statements	请从 80.png 的“Historical Results financial statements”中提取：2016 Total Assets。
+774	080	extract	number	37505	1	1	Historical Results financial statements	请从 80.png 的“Historical Results financial statements”中提取：2014 Cash from Operations。
+775	080	extract	number	293627	1	1	Historical Results financial statements	请从 80.png 的“Historical Results financial statements”中提取：2017 Shareholder’s Equity。
+776	080	thinking	number	99736	1	1	Historical Results financial statements	请计算 2017 Revenue 减 2017 COGS。
+777	080	thinking	number	13239	1	1	Historical Results financial statements	请计算 2013 Closing Cash Balance 与 2012 Closing Cash Balance 的差值。
+778	080	thinking	string	2017	1	1	Historical Results financial statements	请找出 2012-2017 年 Net Earnings 最高的年份。
+779	081	structure	json	{"row_count":7,"col_count":5,"cells":[{"text":"SCHOOL","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"BOARD","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"CLASSES","row":0,"col":2,"rowspan":1,"colspan":3},{"text":"CLASS","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"STRENGTH","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"SPORTS","row":1,"col":4,"rowspan":1,"colspan":1}]}	0	1	School board classes table	请恢复 81.png 中“School board classes table”的表头行结构。
+780	081	extract	string	CBSE	1	1	School board classes table	请从 81.png 的“School board classes table”中提取：ABC Public School 的 Board。
+781	081	extract	number	65	1	1	School board classes table	请从 81.png 的“School board classes table”中提取：ABC Public School XI 的 Strength。
+782	081	extract	string	Sports facility is not available for this class	1	1	School board classes table	请从 81.png 的“School board classes table”中提取：ABC Public School XII 的 Sports。
+783	081	extract	number	45	1	1	School board classes table	请从 81.png 的“School board classes table”中提取：XYZ Public School X 的 Strength。
+784	081	extract	number	82	1	1	School board classes table	请从 81.png 的“School board classes table”中提取：XYZ Public School XII 的 Strength。
+785	081	extract	string	Sports facility is available for this class	1	1	School board classes table	请从 81.png 的“School board classes table”中提取：XYZ Public School XI 的 Sports。
+786	081	thinking	number	105	0	1	School board classes table	请计算 ABC Public School 两个班级的 Strength 合计。
+787	081	thinking	number	165	0	1	School board classes table	请计算 XYZ Public School 三个班级的 Strength 合计。
+788	081	thinking	string	XYZ Public School XII	0	1	School board classes table	请找出 Strength 最大的学校和班级。
+789	082	structure	json	{"row_count":8,"col_count":12,"cells":[{"text":"序号","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"项目编码","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"项目名称","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"项目特征描述","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"计量单位","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"工程量","row":0,"col":5,"rowspan":2,"colspan":1},{"text":"综合单价(元)","row":0,"col":6,"rowspan":2,"colspan":1},{"text":"合价(元)","row":0,"col":7,"rowspan":2,"colspan":1},{"text":"其中","row":0,"col":8,"rowspan":1,"colspan":3},{"text":"备注","row":0,"col":11,"rowspan":2,"colspan":1},{"text":"人工费","row":1,"col":8,"rowspan":1,"colspan":1},{"text":"机械费","row":1,"col":9,"rowspan":1,"colspan":1},{"text":"管理费","row":1,"col":10,"rowspan":1,"colspan":1}]}	0	1	表1-2 分部分项工程量清单及计价表（号清单）	请恢复 82.png 中“表1-2 分部分项工程量清单及计价表（号清单）”的表头行结构。
+790	082	extract	string	表1-2 分部分项工程量清单及计价表（ 号清单）	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：表格标题。
+791	082	extract	string	第 7 页 共 10 页	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：页码标识。
+792	082	extract	string	现浇构件钢筋	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的项目名称。
+793	082	extract	number	2.238	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号24的工程量。
+794	082	extract	string	塑料管	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：序号28的项目名称。
+795	082	extract	number	82809	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：污水小计行的合价。
+796	082	thinking	number	12786	0	1	表1-2 分部分项工程量清单及计价表（号清单）	请计算序号24、25、26、27 四行合价合计。
+797	082	thinking	number	16196	0	1	表1-2 分部分项工程量清单及计价表（号清单）	请计算污水小计行人工费与机械费之和。
+798	082	thinking	string	污水	1	1	表1-2 分部分项工程量清单及计价表（号清单）	请找出显示在名称列中作为分组小计的类别名称。
+799	083	structure	json	{"row_count":10,"col_count":7,"cells":[{"text":"Form name","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"A","row":0,"col":1,"rowspan":2,"colspan":1},{"text":"B","row":0,"col":2,"rowspan":2,"colspan":1},{"text":"Total fields (X = A × B)","row":0,"col":3,"rowspan":2,"colspan":1},{"text":"Fields with errors (Y)","row":0,"col":4,"rowspan":2,"colspan":1},{"text":"Error rate* (Y/X) × 100 (%)","row":0,"col":5,"rowspan":1,"colspan":2},{"text":"X/Y","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"%age","row":1,"col":6,"rowspan":1,"colspan":1}]}	0	1	The Error Rate on Different Forms	请恢复 83.png 中“The Error Rate on Different Forms”的表头行结构。
+800	083	extract	number	35184	1	1	The Error Rate on Different Forms	请从 83.png 的“The Error Rate on Different Forms”中提取：Breast pathology 的 Total fields。
+801	083	extract	number	2	1	1	The Error Rate on Different Forms	请从 83.png 的“The Error Rate on Different Forms”中提取：Clinical follow-up 的 Fields with errors。
+802	083	extract	number	0.26	1	1	The Error Rate on Different Forms	请从 83.png 的“The Error Rate on Different Forms”中提取：Patient consent 的 %age。
+803	083	extract	number	20	1	1	The Error Rate on Different Forms	请从 83.png 的“The Error Rate on Different Forms”中提取：Demographics 的 A。
+804	083	extract	number	63	1	1	The Error Rate on Different Forms	请从 83.png 的“The Error Rate on Different Forms”中提取：Specimen accession 的 Fields with errors。
+805	083	extract	number	81714	1	1	The Error Rate on Different Forms	请从 83.png 的“The Error Rate on Different Forms”中提取：Total 行的 Total fields。
+806	083	thinking	number	201	0	1	The Error Rate on Different Forms	请计算 High Risk Errors 三个子项的 Fields with errors 合计。
+807	083	thinking	number	25636	0	1	The Error Rate on Different Forms	请计算 Low Risk Errors 两个子项的 Total fields 合计。
+808	083	thinking	string	Breast pathology	1	1	The Error Rate on Different Forms	请找出 %age 最高的表单名称。
+809	084	structure	json	{"row_count":16,"col_count":12,"cells":[{"text":"Chemical name","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"International number","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Vendor","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Resistance index","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Density g/m³","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Viscosity m²/s","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Freezing point °C","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Packaging","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Pack size","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Unit","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Price $","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Last update","row":0,"col":11,"rowspan":1,"colspan":1}]}	0	1	Catalog of chemicals	请恢复 84.png 中“Catalog of chemicals”的表头行结构。
+810	084	extract	string	Formosa	1	1	Catalog of chemicals	请从 84.png 的“Catalog of chemicals”中提取：Ferric Nitrate 的 Vendor。
+811	084	extract	number	4535.26	1	1	Catalog of chemicals	请从 84.png 的“Catalog of chemicals”中提取：n-Pentane 的 Density。
+812	084	extract	number	250	1	1	Catalog of chemicals	请从 84.png 的“Catalog of chemicals”中提取：Glycol Ether PM 的 Pack size。
+813	084	extract	string	LG Chem.	1	1	Catalog of chemicals	请从 84.png 的“Catalog of chemicals”中提取：Zinc Oxide USP 的 Vendor。
+814	084	extract	number	95.91	1	1	Catalog of chemicals	请从 84.png 的“Catalog of chemicals”中提取：Ortho-Dichlorobenzene 的 Viscosity。
+815	084	extract	string	April 25, 2017	1	1	Catalog of chemicals	请从 84.png 的“Catalog of chemicals”中提取：Phosphoric Acid 85% 的 Last update。
+816	084	thinking	number	4899.3	0	1	Catalog of chemicals	请计算 Ferric Nitrate 的 Density 与 n-Pentane 的 Density 之和。
+817	084	thinking	string	["Stearalkonium Chloride", "Guar Gum"]	1	1	Catalog of chemicals	请找出可见行中 Resistance index 最高的化学品。
+818	084	thinking	number	205	1	1	Catalog of chemicals	请计算 Ortho-Dichlorobenzene 的 Pack size 与 Ethoxylated Fatty Acid 的 Pack size 合计。
+819	085	structure	json	{"row_count":17,"col_count":9,"cells":[{"text":"Chemicals by producer","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Status","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Planned MT","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Produced MT","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Ordered MT","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Sold, Europe M$","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Sold, Asia M$","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Sold, Americas M$","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Sold, Total M$","row":0,"col":8,"rowspan":1,"colspan":1}]}	0	1	Production and distribution	请恢复 85.png 中“Production and distribution”的表头行结构。
+820	085	extract	string	Warning	1	1	Production and distribution	请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Status。
+821	085	extract	number	244.97	1	1	Production and distribution	请从 85.png 的“Production and distribution”中提取：DowDuPont 汇总行 Planned。
+822	085	extract	number	61.67	1	1	Production and distribution	请从 85.png 的“Production and distribution”中提取：Ammonium Persulfate 的 Produced。
+823	085	extract	string	Warning	1	1	Production and distribution	请从 85.png 的“Production and distribution”中提取：Caustic Potash 的 Status。
+824	085	extract	number	11026.43	1	1	Production and distribution	请从 85.png 的“Production and distribution”中提取：Formosa 汇总行 Sold Total。
+825	085	extract	string	Risk	1	1	Production and distribution	请从 85.png 的“Production and distribution”中提取：LG Chem. 汇总行 Status。
+826	085	thinking	number	36.49	0	1	Production and distribution	请计算 DowDuPont 汇总行 Produced 减 Planned。
+827	085	thinking	number	33761.56	0	1	Production and distribution	请计算 Formosa 汇总行 Sold Europe 与 Sold Asia 合计。
+828	085	thinking	string	DowDuPont	1	1	Production and distribution	请找出可见汇总行中 Planned 最大的生产商。
+829	086	structure	json	{"row_count":17,"col_count":5,"cells":[{"text":"id","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"entry_id","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"field_id","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"slug","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"value","row":0,"col":4,"rowspan":1,"colspan":1}]}	0	1	entry field value table	请恢复 86.png 中“entry field value table”的表头行结构。
+830	086	extract	string	Sandeep	1	1	entry field value table	请从 86.png 的“entry field value table”中提取：第45行 first_name 的 value。
+831	086	extract	string	Singh	1	1	entry field value table	请从 86.png 的“entry field value table”中提取：第46行 last_name 的 value。
+832	086	extract	string	kamboj@yahoo.com	1	1	entry field value table	请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 email_id。
+833	086	extract	string	India	1	1	entry field value table	请从 86.png 的“entry field value table”中提取：entry_id 为 5 的 country。
+834	086	extract	string	Nitin	1	1	entry field value table	请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 first_name。
+835	086	extract	string	343242423432	1	1	entry field value table	请从 86.png 的“entry field value table”中提取：entry_id 为 6 的 phone_number。
+836	086	thinking	string	Sandeep Singh	1	1	entry field value table	请把 entry_id=5 的 first_name 和 last_name 拼成全名。
+837	086	thinking	number	11	1	1	entry field value table	请计算截图中 entry_id=5 可见记录行数。
+838	086	thinking	string	example@gmail.com	1	1	entry field value table	请找出 entry_id=6 可见的 email_id。
+839	087	structure	json	{"row_count":6,"col_count":13,"cells":[{"text":"Fruit","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Data1-Precision","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Data1-Recall","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"Data1-F1","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Precision","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"Data2-Orig-Recall","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"Data2-Orig-F1","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Precision","row":0,"col":7,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-Recall","row":0,"col":8,"rowspan":1,"colspan":1},{"text":"Data2-Exp3-F1","row":0,"col":9,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Precision","row":0,"col":10,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-Recall","row":0,"col":11,"rowspan":1,"colspan":1},{"text":"Data2-Exp4-F1","row":0,"col":12,"rowspan":1,"colspan":1}]}	0	1	Classification Results Heatmap	请恢复 87.png 中“Classification Results Heatmap”的表头行结构。
+840	087	extract	number	0.91	1	1	Classification Results Heatmap	请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data1-Recall 的值。
+841	087	extract	number	0.86	1	1	Classification Results Heatmap	请从 87.png 的“Classification Results Heatmap”中提取：Banana 在 Data2-Orig-Precision 的值。
+842	087	extract	number	0.28	1	1	Classification Results Heatmap	请从 87.png 的“Classification Results Heatmap”中提取：Grapes 在 Data2-Exp3-Recall 的值。
+843	087	extract	number	0.87	1	1	Classification Results Heatmap	请从 87.png 的“Classification Results Heatmap”中提取：Mango 在 Data2-Orig-Precision 的值。
+844	087	extract	number	0.18	1	1	Classification Results Heatmap	请从 87.png 的“Classification Results Heatmap”中提取：Orange 在 Data1-F1 的值。
+845	087	extract	number	0.87	1	1	Classification Results Heatmap	请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data2-Exp4-F1 的值。
+846	087	thinking	number	0.76	1	1	Classification Results Heatmap	请计算 Apple 的 Data1-Precision 与 Data1-Recall 的平均值。
+847	087	thinking	string	Orange	1	1	Classification Results Heatmap	请找出 Data1-F1 最低的水果。
+848	087	thinking	number	0.73	1	1	Classification Results Heatmap	请计算 Banana 在前三个 Data2-Orig 指标的平均值，保留两位小数。
+849	088	structure	json	{"row_count":10,"col_count":9,"cells":[{"text":"Games by Continent","row":0,"col":0,"rowspan":1,"colspan":9},{"text":"","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Place","row":1,"col":2,"rowspan":1,"colspan":3},{"text":"Dates","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"","row":1,"col":8,"rowspan":1,"colspan":1}]}	0	1	Games by Continent	请恢复 88.png 中“Games by Continent”的表头行结构。
+850	088	extract	string	Oceania	1	1	Games by Continent	请从 88.png 的“Games by Continent”中提取：展开的大洲。
+851	088	extract	string	Melbourne	1	1	Games by Continent	请从 88.png 的“Games by Continent”中提取：Summer 16 的 City。
+852	088	extract	string	Australia	1	1	Games by Continent	请从 88.png 的“Games by Continent”中提取：Summer 16 的 Country。
+853	088	extract	string	22 November	1	1	Games by Continent	请从 88.png 的“Games by Continent”中提取：Summer 16 的 From 日期。
+854	088	extract	string	Sydney	1	1	Games by Continent	请从 88.png 的“Games by Continent”中提取：Summer 27 的 City。
+855	088	extract	string	1 October	1	1	Games by Continent	请从 88.png 的“Games by Continent”中提取：Summer 27 的 To 日期。
+856	088	thinking	number	2	1	1	Games by Continent	请计算可见的 Oceania 奥运记录数量。
+857	088	thinking	number	44	0	1	Games by Continent	请计算 Sydney 年份减 Melbourne 年份。
+858	088	thinking	number	27	1	1	Games by Continent	请找出 Year 较晚的一行的 Season Number。
+859	089	thinking	json	{"count":10}	0	1	colored merged-cell layout	请恢复 89.png 中红色的方块一共有多少个？
+860	089	extract	number	1	1	1	colored merged-cell layout	请从 89.png 的“colored merged-cell layout”中提取：最上方左侧红色合并块编号。
+861	089	extract	number	3	1	1	colored merged-cell layout	请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。
+862	089	extract	json_array	[10]	1	1	colored merged-cell layout	请从 89.png 的“colored merged-cell layout”中提取：紫色大块内黄色小块编号。
+863	089	extract	number	18	1	1	colored merged-cell layout	请从 89.png 的“colored merged-cell layout”中提取：底部绿色横条编号。
+864	089	extract	number	8	1	1	colored merged-cell layout	请从 89.png 的“colored merged-cell layout”中提取：中部红色大块编号。
+865	089	extract	number	13	1	1	colored merged-cell layout	请从 89.png 的“colored merged-cell layout”中提取：蓝色大块编号。
+866	089	thinking	number	19	1	1	colored merged-cell layout	请计算紫色区域内黄色编号 9 和 10 的和。
+867	089	thinking	number	33	0	1	colored merged-cell layout	请计算所有绿色块编号 4、11、18 的和。
+868	089	thinking	json_array	[1, 4, 5, 6, 7, 11, 12, 13, 17, 18]	1	1	colored merged-cell layout	请按从上到下列出最左列可见编号。
+869	090	structure	json	{"row_count":10,"col_count":6,"cells":[{"text":"A","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"B","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"C","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"D","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"E","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"F","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"","row":1,"col":5,"rowspan":1,"colspan":1},{"text":"Row 1","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":2,"col":2,"rowspan":1,"colspan":2},{"text":"ColumnSpan=\"2\"","row":2,"col":4,"rowspan":1,"colspan":2},{"text":"Row 2","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"RowSpan=\"3\" ColumnSpan=\"2\"","row":3,"col":2,"rowspan":3,"colspan":2},{"text":"RowSpan=\"5\" ColumnSpan=\"2\"","row":3,"col":4,"rowspan":5,"colspan":2},{"text":"Row 3","row":4,"col":0,"rowspan":1,"colspan":1},{"text":"","row":4,"col":1,"rowspan":1,"colspan":1},{"text":"Row 4","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"RowSpan=\"5\"","row":5,"col":1,"rowspan":5,"colspan":1},{"text":"Row 5","row":6,"col":0,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":6,"col":2,"rowspan":1,"colspan":2},{"text":"Row 6","row":7,"col":0,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":7,"col":2,"rowspan":1,"colspan":2},{"text":"Row 7","row":8,"col":0,"rowspan":1,"colspan":1},{"text":"","row":8,"col":2,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":8,"col":3,"rowspan":1,"colspan":2},{"text":"","row":8,"col":5,"rowspan":1,"colspan":1},{"text":"Row 8","row":9,"col":0,"rowspan":1,"colspan":1},{"text":"","row":9,"col":2,"rowspan":1,"colspan":1},{"text":"ColumnSpan=\"2\"","row":9,"col":3,"rowspan":1,"colspan":2},{"text":"","row":9,"col":5,"rowspan":1,"colspan":1}]}	1	1	merged-cell spreadsheet example	请恢复 90.png 中的整个表格。
+870	090	extract	string	["ColumnSpan=\"2\"", "ColumnSpan=\"2\""]	0	1	merged-cell spreadsheet example	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 1 中绿色区域显示的文本。
+871	090	extract	string	RowSpan="3" ColumnSpan="2"	0	1	merged-cell spreadsheet example	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 3-5 中黄色纵向合并区域显示的文本。
+872	090	extract	string	RowSpan="5"	0	1	merged-cell spreadsheet example	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 6-8 左侧黄色纵向合并区域显示的文本。
+873	090	extract	string	ColumnSpan="2"	0	1	merged-cell spreadsheet example	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 7 蓝色区域显示的文本。
+874	090	extract	string	ColumnSpan="2"	0	1	merged-cell spreadsheet example	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 8 灰色区域显示的文本。
+875	090	extract	number	9	1	1	merged-cell spreadsheet example	请从 90.png 的“merged-cell spreadsheet example”中提取：可见总行数。
+876	090	thinking	number	8	1	1	merged-cell spreadsheet example	请计算包含 RowSpan="3" 的两个合并区域覆盖的行数合计。
+877	090	thinking	string	Yes	0	1	merged-cell spreadsheet example	请判断是否存在同时跨行和跨列的合并单元格。
+878	090	thinking	number	4	1	1	merged-cell spreadsheet example	请计算 Row 1、Row 7、Row 8 中标注 ColumnSpan="2" 的区域数量。
+879	091	structure	json	{"row_count":5,"col_count":9,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Predicted","row":0,"col":1,"rowspan":1,"colspan":8},{"text":"Count","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Overall Percent","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Row Percent","row":1,"col":5,"rowspan":1,"colspan":2},{"text":"Column Percent","row":1,"col":7,"rowspan":1,"colspan":2},{"text":"Actual","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"Fail","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"Pass","row":2,"col":8,"rowspan":1,"colspan":1}]}	0	1	Actual vs Predicted confusion/percent table	请恢复 91.png 中“Actual vs Predicted confusion/percent table”的表头行结构。
+880	091	extract	number	34	1	1	Actual vs Predicted confusion/percent table	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Fail 的 Count。
+881	091	extract	number	9	1	1	Actual vs Predicted confusion/percent table	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Pass 的 Count。
+882	091	extract	number	6	1	1	Actual vs Predicted confusion/percent table	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Fail 的 Count。
+883	091	extract	number	35	1	1	Actual vs Predicted confusion/percent table	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Pass 的 Count。
+884	091	extract	number	85.4	1	1	Actual vs Predicted confusion/percent table	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 行的 Row Pass。
+885	091	extract	number	85	1	1	Actual vs Predicted confusion/percent table	请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 行的 Column Fail。
+886	091	thinking	number	84	0	1	Actual vs Predicted confusion/percent table	请计算 Count 四个单元格总和。
+887	091	thinking	number	69	0	1	Actual vs Predicted confusion/percent table	请计算预测正确的 Count 合计。
+888	091	thinking	string	20.9%	1	1	Actual vs Predicted confusion/percent table	请计算 Actual Fail 行 Count 的 Pass 占该行总数的百分比，保留一位小数。
+889	092	structure	json	{"row_count":11,"col_count":13,"cells":[{"text":"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES","row":0,"col":0,"rowspan":1,"colspan":13},{"text":"Account Manager","row":1,"col":0,"rowspan":1,"colspan":3},{"text":"Debaljit Mukherjee","row":1,"col":3,"rowspan":1,"colspan":10},{"text":"","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"1","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"2","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"3","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"4","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"5","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"6","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"7","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"8","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"9","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"10","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"11","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"12","row":2,"col":12,"rowspan":1,"colspan":1},{"text":"","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"ANNUAL TARGET","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"AVG CONTRACT VALUE(CURRENT AVG VALUE)","row":3,"col":2,"rowspan":1,"colspan":1},{"text":"NO. OF CONTRACTS REQUIRED","row":3,"col":3,"rowspan":1,"colspan":1},{"text":"TOTAL MEETINGS TO BE DONE PER MONTH","row":3,"col":4,"rowspan":1,"colspan":1},{"text":"DISCUSSION TO PROPOSAL CONVERSION RATIO(CURRENT RATIO)","row":3,"col":5,"rowspan":1,"colspan":1},{"text":"# PROPOSALS TO BE GENERATED PER MONTH","row":3,"col":6,"rowspan":1,"colspan":1},{"text":"PIPELINE VALUE PER MONTH","row":3,"col":7,"rowspan":1,"colspan":1},{"text":"PROPOSAL TO ORDERBOOK(CURRENT RATIO)","row":3,"col":8,"rowspan":1,"colspan":1},{"text":"# CONTRACTS GENERATED PER MONTH","row":3,"col":9,"rowspan":1,"colspan":1},{"text":"ORDER BOOK VALUE GENERATED PER MONTH","row":3,"col":10,"rowspan":1,"colspan":1},{"text":"AVG TARGET PER MONTH","row":3,"col":11,"rowspan":1,"colspan":1},{"text":"SHORTFALL / SURPLUS","row":3,"col":12,"rowspan":1,"colspan":1},{"text":"ANNUAL","row":4,"col":0,"rowspan":1,"colspan":13},{"text":"DATA FROM","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"TARGET SHEET","row":5,"col":1,"rowspan":1,"colspan":1},{"text":"APRIL TO JAN CONTRACT AVG","row":5,"col":2,"rowspan":1,"colspan":1},{"text":"STEP 1 / STEP 2","row":5,"col":3,"rowspan":1,"colspan":1},{"text":"ACCOUNT MANAGEMENT PLAN","row":5,"col":4,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / DISCUSSION %)","row":5,"col":5,"rowspan":1,"colspan":1},{"text":"STEP 4 * STEP 5","row":5,"col":6,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 2","row":5,"col":7,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / BUSINESS GENERATED %)","row":5,"col":8,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 8","row":5,"col":9,"rowspan":1,"colspan":1},{"text":"STEP 9 * STEP 2","row":5,"col":10,"rowspan":1,"colspan":1},{"text":"STEP 1 / 12","row":5,"col":11,"rowspan":1,"colspan":1},{"text":"STEP 10- STEP 11","row":5,"col":12,"rowspan":1,"colspan":1}]}	0	1	Funnel management plan conversion rates	请恢复 92.jpg 中“Funnel management plan conversion rates”的表头行结构。
+890	092	extract	string	Debaljit Mukherjee	1	1	Funnel management plan conversion rates	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Account Manager。
+891	092	extract	number	16000000	1	1	Funnel management plan conversion rates	请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Annual Target。
+892	092	extract	number	500000	1	1	Funnel management plan conversion rates	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Avg Contract Value。
+893	092	extract	number	32	1	1	Funnel management plan conversion rates	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Rework 行 Contracts Required。
+894	092	extract	number	-1108907	1	1	Funnel management plan conversion rates	请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Shortfall/Surplus。
+895	092	extract	string	84%	1	1	Funnel management plan conversion rates	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Individual Best Average 的 Proposal to Orderbook Ratio。
+896	092	thinking	number	8999997.75	0	1	Funnel management plan conversion rates	请计算 Rework 行 Contracts Generated per Month 与 Avg Target per Month 的乘积。
+897	092	thinking	number	3150574	0	1	Funnel management plan conversion rates	请计算 Rework 行 Shortfall/Surplus 减 2016-17 行 Shortfall/Surplus。
+898	092	thinking	string	Yes	0	1	Funnel management plan conversion rates	请判断 Rework 行是否达到正向 surplus。
+899	093	structure	json	{"row_count":5,"col_count":3,"cells":[{"text":"XXX","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Summary","row":0,"col":1,"rowspan":1,"colspan":2},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Description","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"Variable Names(units)","row":1,"col":2,"rowspan":1,"colspan":1}]}	0	1	ASCII Summary records table	请恢复 93.jpg 中“ASCII Summary records table”的表头行结构。
+900	093	extract	string	XXX	1	1	ASCII Summary records table	请从 93.jpg 的“ASCII Summary records table”中提取：左上角标题。
+901	093	extract	string	Summary	1	1	ASCII Summary records table	请从 93.jpg 的“ASCII Summary records table”中提取：右上角标题。
+902	093	extract	string	Note: The following records relate to first pass	1	1	ASCII Summary records table	请从 93.jpg 的“ASCII Summary records table”中提取：说明文字。
+903	093	extract	string	NNN,NNN1,NNN2,NNNNNN2,XYZDDD,SOURCE,TARGET	1	1	ASCII Summary records table	请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 basic structure 的变量名。
+904	093	extract	string	REDS,XXX,NNN,LLL,LLLL	1	1	ASCII Summary records table	请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 local structure perturbations 的变量名。
+905	093	extract	json_array	["basic structure","local structure perturbations"]	1	1	ASCII Summary records table	请从 93.jpg 的“ASCII Summary records table”中提取：中间列的两个 Description。
+906	093	thinking	number	7	0	1	ASCII Summary records table	请计算 basic structure 变量名列表中的变量个数。
+907	093	thinking	number	5	1	1	ASCII Summary records table	请计算 local structure perturbations 变量名列表中的变量个数。
+908	093	thinking	string	Yes	0	1	ASCII Summary records table	请判断该表是否使用 ASCII 线框而非普通表格线。

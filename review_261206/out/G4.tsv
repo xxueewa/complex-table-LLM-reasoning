@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+179	UNSURE	2.1. Santechnikos įtaisai | Santykinis ir maksimalusis vandens srautas	mid	extract 仅有章节标题「2.1. Santechnikos įtaisai」；hint「Santykinis ir maksimalusis vandens srautas」疑为图内表题但 extract 未收录，两种口径无法取舍
+180	OK		high	extract「其他文字」标注语言为立陶宛语；表头 Nr./Gaminių pogrupis/Vandens srautas 佐证
+181	OK		high	Table1 col_count=3（Nr./Gaminių pogrupis/Vandens srautas 三列）
+182	OK		high	Table1 r0c0 表头原文「Nr.」
+183	OK		high	Table1 r0c2 表头原文「Vandens srautas [l/min.]」
+184	OK		high	Table1 r1c1=「Virtuvės čiaupai」
+185	OK		high	Table1 r1c2=「8,0」（逗号作小数点），数值 8
+186	OK		high	Table2 r1c1=「Virtuvės kriauklės čiaupai」
+187	OK		high	Table2 r1c2=「2,0」，数值 2
+188	OK		high	Table3 r1c1=「Virtuvės kriauklės čiaupai」、r1c3=「6,0」；单位取表头 l/min.；全文 3 张表
+189	OK		high	Table1 r2c0 加粗表题「Program 1.1: Food regulatory activity and services to the Minister and Parliament」
+190	OK		high	extract「其他文字」：语言英文（English）
+191	OK		high	Table1 col_count=6（1 项目列+5 个年度列）
+192	OK		mid	Table1 r0c0/r1c0 皆空，最左列首个非空标签为 r2c0 表题；与 022 Q212 同口径，取左列首个标签
+193	OK		high	Table1 r0c5=「2015-16 Forward year 3」
+194	OK		high	Table1 r7c1=22429（Total for Program 1.1 × 2011-12 列）
+195	OK		high	Table1 r8c2=21572（Total expenses for Outcome 1 × 2012-13 列）
+196	OK		mid	Table1 r6c3=「-」表示 nil，数字题记 0，属空值/零表示差异，不判 WRONG
+197	OK		low	extract 无「Expenses from own-source income」行；唯一自源收入行 Revenues from independent sources r5c5=2169，与答案一致
+198	OK		high	Table2 r1c1=129、r1c2=129；Table1 r1c1-c5 单位 $'000；年度列共 5
+199	OK		high	extract「表标题（hint 对应）：Material composition limits」，图内无独立标题行
+200	OK		high	extract「其他文字」语言：英文（含 ASTM 牌号与 ≤/≥ 符号）
+201	OK		high	Table1 col_count=3（Material / C% / Si%）
+202	OK		high	Table1 r0c0=「Material」
+203	OK		high	Table1 r0c2=「Si%」
+204	OK		high	Table1 r1c1=「≤0.3」（ASTM A216-16 WCB 行 × C% 列）
+205	OK		high	Table1 r1c2=「≤0.6」（同行 × Si% 列）
+206	OK		high	Table1 r6c1=「≤0.08」（ASTM A182-16 F316 行 × C%）
+207	OK		high	Table1 r9c1=「0.38-0.48」（ASTM A193-16 B7M 行 × C%）
+208	OK		high	B7M（题写 BTM）r10c2=0.220；2HM r12c1=0.450；红色限值单元 4 行×2 列=8；绿色实测单元 8 行×2 列=16
+209	OK		mid	图内无独立标题文字，hint 即表名 Statement of financial position，extract 认可该表名
+210	OK		high	extract「其他文字」语言：英文（English），ASSETS/LIABILITIES/EQUITY 全英文
+211	OK		high	Table1 col_count=6（1 项目列+5 个年度列）
+212	OK		mid	Table1 r0c0/r1c0 为空，最左列首个非空标签为 r2c0=「ASSETS」；与 020 Q192 同口径
+213	OK		high	Table1 r0c5=「Forward estimate 2015-16」
+214	OK		high	Table1 r13c1=12884（Total assets × 2011-12 列）
+215	OK		high	Table1 r13c2=13178（Total assets × 2012-13 列）
+216	OK		high	Table1 r26c3=7615（Total liabilities × 2013-14 列）
+217	OK		high	Table1 r32c5=5563（Total equity × 2015-16 列）
+218	OK		high	r4c1=2806、r5c2=6485、r23c4=5735；表头共 5 个年度列
+219	OK		high	Visits 列最大值 6652 在 Area 10（r10c2），同行 Malaria prevalence r10c7=36.6；Total 行非城市不计
+220	OK		high	extract「其他文字」语言：英文（English），表头与数值均英文
+221	OK		high	Table1 col_count=9，单行表头无合并
+222	OK		high	Table1 r0c0=「Areas」
+223	OK		high	Table1 r0c8=「aOR (95% CI)‡」
+224	OK		high	Table1 Total 行 r22c1=4992
+225	OK		high	Table1 Total 行 r22c2=20827
+226	OK		high	Table1 r22c3=「5045 (33.1)」，取 n 值 5045
+227	OK		high	Table1 r22c4=「10189 (66.9)」，取 n 值 10189
+228	OK		high	r22c5=2175(38.9)、r22c6=3418(61.1)、r22c7=34.7；Area 数据行 r1-r21 共 21 行
+229	UNSURE	Services performed and frequency | Services Performed	mid	图内无独立标题，首格表头为「Services Performed」；当前写法与单元格及 hint「Services performed and frequency」均不完全一致
+230	OK		high	extract「其他文字」语言：英文（English）
+231	OK		high	Table1 最细一层列数 7（1 行名列+Residential 3 列+Small Commercial 3 列）
+232	OK		high	Table1 r0c0=「Services Performed」（rowspan=2）
+233	OK		high	Table1 r1c6=「Total」（Small Commercial 区最右叶级表头）
+234	OK		high	Table1 Sample Size 行 r2c1=236（Residential Inland 列）
+235	OK		high	Table1 r2c5=65（Small Commercial Mild 列）
+236	OK		high	Table1 r3c3=「51%」（Routine tune up and maintenance × Residential Total）
+237	OK		mid	Table1 r3c5=「61%」，number 题去 % 记 61，属单位写法差异
+238	OK		high	024 r6c1=20、r8c3=2；025 Frequency 表 r6c1=10（Once every two years × Res Inland）；主分区 2

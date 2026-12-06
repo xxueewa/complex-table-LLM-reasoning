@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+299	OK		high	031 Table1 r0c0（colspan=3）标题「Grupo Especial – Carnaval 2016.2 - Sábado」，与答案逐字符一致（长破折号、Sábado 均对）
+300	OK		high	031 其他文字：葡萄牙语（português），小数用逗号（9,3/9,4），答案正确
+301	OK		high	031 Table1 col_count=3（Agremiação/Nota/Notas por Extenso）；徽标与社团名同格，x=118 无竖分隔线不计列
+302	OK		high	031 r1c0=Agremiação
+303	OK		high	031 r1c2=Notas por Extenso
+304	OK		high	031 r2c1 原文「9,3」为葡语小数点，数值 9.3 正确
+305	OK		high	031 r3c1 原文「9,4」→ 9.4
+306	OK		high	031 r5c1=10（Polinônios da Vila）
+307	OK		high	031 r6c1=10（Ninho do Yata）
+308	OK		high	031 r7c1=10；满分10共3支（r5/r6/r7）；最高10、最低9,3，[10,3,10,9.3] 正确
+309	OK		high	032 其他文字：表格上方居中标题「Excel测试成绩单」
+310	OK		high	032 表头与数据均为中文、分数为阿拉伯数字，主要语言简体中文
+311	OK		high	032 Table1 表头行（r0）：编号/姓名/性别/年级/分数，col_count=5
+312	OK		high	032 r0c0=编号
+313	OK		high	032 r0c4=分数
+314	OK		mid	032「第一名」按排名第一取满分93者 r7c1=江凤；若理解为首行学生则为张明91，语义偏前者
+315	OK		high	032 表内无「张萌」；r1「张明」分数91为唯一对应（_verify 两遍读图均作张明）
+316	OK		high	032 max(分数列 r1–r11)=93
+317	OK		high	032 最高分93在r7，姓名列 r7c1=江凤（第二字被水印，读作凤）
+318	OK		high	032 最低70(r9c4)黄小云(r9c1)；计应10班r8c4=82；数据行r1–r11共11人
+319	OK		mid	033 r7c1「共有宗地面积46768.6㎡/房屋建筑面积116.03㎡」，房产面积取房屋建筑面积116.03
+320	OK		high	033 其他文字：语言简体中文
+321	OK		high	033 Table1 规模10×2，col_count=2（左字段名+右值）
+322	OK		mid	033 表头行数为0，取左列首个字段名 r0c0=权利人（口径推断）
+323	OK		mid	033 表头行数为0，取左列最末字段名 r9c0=权利其他状况（口径推断）
+324	OK		high	033 r1c1=共同共有
+325	OK		high	033 r4c1=国有建设用地使用权/房屋所有权
+326	OK		high	033 r5c1=出让/商品房
+327	OK		high	033 r6c1=城镇住宅用地/成套住宅
+328	OK		high	033 r7c1拆出46768.6㎡与116.03㎡；r8c1=2077年08月31日止；其他文字：表格方向纵向
+329	OK		mid	034 其他文字：页面顶部标题「员工信息表」（hint多“工作”二字，图中无；按可见标题取值）
+330	OK		high	034 其他文字：简体中文为主、夹带英文/拼音，主要语言简体中文
+331	OK		mid	034 Table1 col_count=5（列边界 x=50/164/352/433/516/691，col4为头像列）
+332	OK		mid	034 表头行数为0，字段名列 col0 首格 r0c0=姓名
+333	OK		mid	034 字段名分布于 col0/col2，最右字段名列首格 r0c2=姓名拼音（col4头像无文字）
+334	OK		high	034 Table1 r0c1=王嵩
+335	OK		high	034 Table1 r0c3=WS WANG SONG
+336	OK		high	034 Table1 r1c3=男
+337	OK		high	034 Table1 r6c3=2000-04-03（colspan=2）
+338	OK		high	034 Table2 r0c1手机、r0c3邮件；Table4 r0c3入职公司、r5c3职级5，数组内容与顺序正确
+339	OK		high	035 其他文字派生：各工具✅数 Quarkdown 7 > Typst/AsciiDoc 5 > MDX 4 > LaTeX 3
+340	OK		high	035 其他文字：语言英文
+341	OK		high	035 Table1 规模10×6，col_count=6
+342	UNSURE	Concise and readable | Quarkdown	mid	035 r0c0 表头单元格为空；现取该列首个功能名 r1c0，若按有文字表头则 r0c1=Quarkdown，口径无法判定
+343	OK		high	035 最右列表头 r0c5=MDX
+344	OK		high	035 r1 行✅共4个：Quarkdown/Typst/AsciiDoc/MDX（LaTeX为❌）
+345	OK		mid	035 r2「Full document control[1]」❌位于 c4 AsciiDoc、c5 MDX；数组文本属格式差异
+346	OK		high	035 r3c2=Partial（LaTeX×Scripting）
+347	OK		high	035 r6c3=Experimental（Typst×Static site export）
+348	OK		high	035 r4c5=Third-party；r9c1=HTML, PDF, TXT；r9c4=HTML, PDF, ePub；r9c5=HTML，顺序正确
+349	OK		high	036 Table1 r0c1「出境关别 NINGBO」；r3c6「离境口岸 NINGBO」，出关城市 NINGBO 正确
+350	OK		mid	036 其他文字：简体中文为主、夹带英文/拼音，主要语言简体中文
+351	UNSURE	8 | 10	mid	题面未指明主表：Table1表头信息区8列，Table2商品明细10列；同族051取8、052取明细列，口径未定
+352	UNSURE	境内发货人 | 项号	mid	若主表为Table1则 r0c0=境内发货人；若为Table2商品明细表则 r0c0=项号，两表均可能
+353	UNSURE	备案号 | 杂费 | 征免	mid	Table1顶行最右 r0c6=备案号，最细行最右 r4c7=杂费（051取此），明细表最右 c9=征免
+354	OK		high	036 其他文字：手写批注三段 1PCT/121.75/1.2，number 题取数值段 121.75（人工核验保留）
+355	OK		high	036 其他文字：黑色墨水手写批注三段 → 是
+356	OK		high	036 其他文字：多级表头 无 → 否
+357	OK		high	036 Table2 r1c1=8539500000
+358	OK		high	036 横向1957×1035（是）；明细含单价/总价币制（是）；无订单号字段（否）；Table2含1行明细（是）

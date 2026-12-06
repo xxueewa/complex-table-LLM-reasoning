@@ -1,0 +1,794 @@
+[
+  {
+    "id": "1",
+    "doc": "001.pdf",
+    "question_type": "structure",
+    "question": "恢复一下 第一行 和 前3列的表格结构",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "2",
+    "doc": "001.pdf",
+    "question_type": "extract",
+    "question": "扣子的产品功能是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "3",
+    "doc": "001.pdf",
+    "question_type": "thinking",
+    "question": "属于美国的产品有多少个？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "4",
+    "doc": "001.pdf",
+    "question_type": "thinking",
+    "question": "属于Openai的产品有多少个？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "5",
+    "doc": "002.pdf",
+    "question_type": "extract",
+    "question": "应收账款,应收票据,应收款项融资,其他应收款项 上期末各是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "6",
+    "doc": "002.pdf",
+    "question_type": "extract",
+    "question": "长期股权投资本期末金额是多少",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "7",
+    "doc": "002.pdf",
+    "question_type": "extract",
+    "question": "列出所有非流动负债的本期金额",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "8",
+    "doc": "002.pdf",
+    "question_type": "extract",
+    "question": "列出所有非流动资产的上期末金额",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "9",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "本期和上期的资产合计分别是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "10",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "流动资产有几项",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "11",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "非流动资产有几项",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "12",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "流动负债有几项",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "13",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "应收账款+应收票据+应收款项融资+其他应收款项 本期合计金额",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "14",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "负债中的应付债券包括那几部分？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "15",
+    "doc": "002.pdf",
+    "question_type": "thinking",
+    "question": "本期末去除归属母公司股东权益的股东权益有多少",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "16",
+    "doc": "003.pdf",
+    "question_type": "extract",
+    "question": "本期末，营业成本是多少",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "17",
+    "doc": "003.pdf",
+    "question_type": "extract",
+    "question": "本期和上期，信用减值损失分别是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "18",
+    "doc": "003.pdf",
+    "question_type": "extract",
+    "question": "本期和上期，管理费用各是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "19",
+    "doc": "003.pdf",
+    "question_type": "thinking",
+    "question": "营业总收入由那些项组成？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "20",
+    "doc": "003.pdf",
+    "question_type": "thinking",
+    "question": "不计算投资收入，本期净利润是多少？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "21",
+    "doc": "005.pdf",
+    "question_type": "extract",
+    "question": "上年末，本年初和本年末，未分配利润各是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "22",
+    "doc": "005.pdf",
+    "question_type": "thinking",
+    "question": "那些项，今年有增减变动？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "23",
+    "doc": "005.pdf",
+    "question_type": "thinking",
+    "question": "专项储备，本年度增减是由那些变动引起的？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "24",
+    "doc": "005.pdf",
+    "question_type": "thinking",
+    "question": "归属母公司股东权益的包含那些部分？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "25",
+    "doc": "006.pdf",
+    "question_type": "structure",
+    "question": "应收账款表，恢复一下 第一行 和 前1列的表格结构",
+    "table_hint": "",
+    "answer_format": "json"
+  },
+  {
+    "id": "26",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "应收账款表，1年以内账款，期末与期初余额是多少？",
+    "table_hint": "应收账款表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "27",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "应收账款表，5年以上账款，期末与期初余额是多少？",
+    "table_hint": "应收账款表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "28",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "应收账款表，1年以内账款，本期变动是多少？",
+    "table_hint": "应收账款表",
+    "answer_format": "number"
+  },
+  {
+    "id": "29",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "应收账款表，5年以上账款，本期变动是多少？",
+    "table_hint": "应收账款表",
+    "answer_format": "number"
+  },
+  {
+    "id": "30",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "应收账款表，2年以内账款，本期变动是多少？",
+    "table_hint": "应收账款表",
+    "answer_format": "number"
+  },
+  {
+    "id": "31",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "应收账款表，3年以内账款，本期变动是多少？",
+    "table_hint": "应收账款表",
+    "answer_format": "number"
+  },
+  {
+    "id": "32",
+    "doc": "006.pdf",
+    "question_type": "structure",
+    "question": "坏账表中，恢复前2行和第一列的表格结构",
+    "table_hint": "坏账表中",
+    "answer_format": "json"
+  },
+  {
+    "id": "33",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "坏账表中，期末余额中单项计提坏账准备的金额和计提比例是分别是多少？",
+    "table_hint": "坏账表中",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "34",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "坏账表中，期末余额中坏账准备总计是多少",
+    "table_hint": "坏账表中",
+    "answer_format": "number"
+  },
+  {
+    "id": "35",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "坏账表中，期末余额中坏账准备中，各个分类的金额是多少",
+    "table_hint": "坏账表中",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "36",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "坏账表中，期初余额中单项计提坏账准备的金额和计提比例是分别是多少？",
+    "table_hint": "坏账表中",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "37",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "坏账表中，期初余额中坏账准备总计是多少",
+    "table_hint": "坏账表中",
+    "answer_format": "number"
+  },
+  {
+    "id": "38",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "坏账表中，期初余额中坏账准备，各个分类的金额是多少",
+    "table_hint": "坏账表中",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "39",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？",
+    "table_hint": "坏账表中",
+    "answer_format": "number"
+  },
+  {
+    "id": "40",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？",
+    "table_hint": "坏账表中",
+    "answer_format": "number"
+  },
+  {
+    "id": "41",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "坏账表中，按组合计提坏账准备的应收账款的金额期末余额与期初余额的插值是多少？",
+    "table_hint": "坏账表中",
+    "answer_format": "number"
+  },
+  {
+    "id": "42",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "坏账表中，坏账的分类有哪些？",
+    "table_hint": "坏账表中",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "43",
+    "doc": "006.pdf",
+    "question_type": "structure",
+    "question": "单项计提坏账准备表，恢复前两行和第一列",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "json"
+  },
+  {
+    "id": "44",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "单项计提坏账准备表，所有应收账款的公司有哪些？",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "45",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "单项计提坏账准备表，新疆海联三邦投资有限公司的坏账准备是多少?",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "number"
+  },
+  {
+    "id": "46",
+    "doc": "006.pdf",
+    "question_type": "extract",
+    "question": "单项计提坏账准备表，坏账准备总计是多少?",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "number"
+  },
+  {
+    "id": "47",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "单项计提坏账准备表，坏账准备最高的是哪家公司?",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "string"
+  },
+  {
+    "id": "48",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "单项计提坏账准备表，新疆蓝海新能源有限公司和新疆海联三邦投资有限公司合计后，计提比例是多少？",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "number"
+  },
+  {
+    "id": "49",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "单项计提坏账准备表，预计无法回收的账款总计多少？",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "number"
+  },
+  {
+    "id": "50",
+    "doc": "006.pdf",
+    "question_type": "thinking",
+    "question": "单项计提坏账准备表，预计无法回收的公司包括？",
+    "table_hint": "单项计提坏账准备表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "51",
+    "doc": "007.pdf",
+    "question_type": "structure",
+    "question": "恢复固定资产情况表的第一行，第一列表结构。",
+    "table_hint": "固定资产情况表",
+    "answer_format": "json"
+  },
+  {
+    "id": "52",
+    "doc": "007.pdf",
+    "question_type": "thinking",
+    "question": "固定资产期初账面价值合计比期末账面价值合计多多少？",
+    "table_hint": "固定资产情况表",
+    "answer_format": "number"
+  },
+  {
+    "id": "53",
+    "doc": "007.pdf",
+    "question_type": "thinking",
+    "question": "固定资产中房屋及建筑物和机器设备的期末账面价值合计是多少？",
+    "table_hint": "固定资产情况表",
+    "answer_format": "number"
+  },
+  {
+    "id": "54",
+    "doc": "007.pdf",
+    "question_type": "thinking",
+    "question": "固定资产期末账面价值最高的资产类别是什么？",
+    "table_hint": "固定资产情况表",
+    "answer_format": "string"
+  },
+  {
+    "id": "55",
+    "doc": "007.pdf",
+    "question_type": "thinking",
+    "question": "固定资产累计折旧本期计提合计是多少？",
+    "table_hint": "固定资产情况表",
+    "answer_format": "number"
+  },
+  {
+    "id": "56",
+    "doc": "007.pdf",
+    "question_type": "thinking",
+    "question": "固定资产情况表中有几个资产类别？不含“合计”",
+    "table_hint": "固定资产情况表",
+    "answer_format": "number"
+  },
+  {
+    "id": "57",
+    "doc": "007.pdf",
+    "question_type": "extract",
+    "question": "固定资产情况表中账面原值期末余额按资产类别列出。",
+    "table_hint": "固定资产情况表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "58",
+    "doc": "007.pdf",
+    "question_type": "extract",
+    "question": "固定资产情况表本期购置的各分类资产金额是多少？",
+    "table_hint": "固定资产情况表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "59",
+    "doc": "007.pdf",
+    "question_type": "extract",
+    "question": "固定资产情况表本期购置的房屋及建筑，官网设备，运输工具分别是多少？",
+    "table_hint": "固定资产情况表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "60",
+    "doc": "008.pdf",
+    "question_type": "extract",
+    "question": "关联租赁情况表中出租方有哪些？",
+    "table_hint": "关联租赁情况",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "61",
+    "doc": "008.pdf",
+    "question_type": "extract",
+    "question": "关联租赁情况表中租赁资产种类是什么？",
+    "table_hint": "关联租赁情况",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "62",
+    "doc": "008.pdf",
+    "question_type": "extract",
+    "question": "关联租赁情况表合计行中，承担的租赁负债利息支出本期发生额是多少？",
+    "table_hint": "关联租赁情况",
+    "answer_format": "number"
+  },
+  {
+    "id": "63",
+    "doc": "008.pdf",
+    "question_type": "关键管理人员薪酬本期发生额和上期发生额分别是多少？",
+    "question": "关键管理人员薪酬本期发生额和上期发生额分别是多少？",
+    "table_hint": "关键管理人员薪酬",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "64",
+    "doc": "008.pdf",
+    "question_type": "thinking",
+    "question": "关键管理人员薪酬本期比上期减少多少？",
+    "table_hint": "关联租赁情况",
+    "answer_format": "number"
+  },
+  {
+    "id": "65",
+    "doc": "008.pdf",
+    "question_type": "thinking",
+    "question": "关联租赁情况表中有多少个出租方？",
+    "table_hint": "关联租赁情况",
+    "answer_format": "number"
+  },
+  {
+    "id": "66",
+    "doc": "008.pdf",
+    "question_type": "thinking",
+    "question": "本期支付租金最高的出租方是哪一个？",
+    "table_hint": "关键管理人员薪酬",
+    "answer_format": "string"
+  },
+  {
+    "id": "67",
+    "doc": "008.pdf",
+    "question_type": "extract",
+    "question": "应收账款中昌吉高新明德燃气有限责任公司的期末账面余额是多少？",
+    "table_hint": "本公司应收关联方款项",
+    "answer_format": "number"
+  },
+  {
+    "id": "68",
+    "doc": "008.pdf",
+    "question_type": "extract",
+    "question": "应收账款中昌吉高新明德燃气有限责任公司的期末坏账准备是多少？",
+    "table_hint": "本公司应收关联方款项",
+    "answer_format": "number"
+  },
+  {
+    "id": "69",
+    "doc": "008.pdf",
+    "question_type": "thinking",
+    "question": "本公司应收关联方款项表中出现了几类项目名称？",
+    "table_hint": "本公司应收关联方款项",
+    "answer_format": "number"
+  },
+  {
+    "id": "70",
+    "doc": "008.pdf",
+    "question_type": "thinking",
+    "question": "其他应收款中两家关联方的期末账面余额合计是多少？",
+    "table_hint": "本公司应收关联方款项",
+    "answer_format": "number"
+  },
+  {
+    "id": "71",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "此营最后一个活动是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "72",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 1 的主题是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "73",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 4 上午 9:30-12:00 的任务是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "74",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "复盘的持续时间是多少分钟？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "75",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 6 下午 14:00-17:30 包含哪些事项？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "76",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 3 晚上 19:00-21:00 的产出是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "77",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "哪一天有“项目路演”？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "78",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "“自由调整 + 午餐”持续多少分钟",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "79",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "“阶段复盘 + 明确次日目标”持续多少小时？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "80",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "每天晚上 22:00 后安排的事项是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "81",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "Day 2 有几个正式学习/项目任务卡片？不含午餐、晚餐、复盘、休息。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "82",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "哪些天包含“评审记录”？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "83",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "哪些天包含绿色“成果”标签？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "84",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "这张营期日程表一共包含几天？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "85",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 5 的主题是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "86",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 6 的主题是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "87",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 2 上午 9:30-12:00 的任务是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "88",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 5 上午 9:30-12:00 的 BP 模块是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "89",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 4 下午 14:00-17:30 包含哪两个任务？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "90",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 6 下午 14:00-17:30 包含哪两个事项？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "91",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "从 12:00 到 14:00 的“自由调整 + 午餐”持续多少分钟？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "92",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "从 17:30 到 19:00 的“自由调整 + 阶段整理 + 晚餐”持续多少分钟？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "93",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "19:00-21:00 时段中，哪些天有“评审记录”产出？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "94",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "14:00-17:30 时段中，哪些天的卡片带有绿色“成果”标签？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "95",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 3 下午的开发实战卡片产出标签是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "96",
+    "doc": "010.png",
+    "question_type": "extract",
+    "question": "Day 4 上午 9:30-12:00 的成果标签是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "97",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "Day 2 一天内包含几个正式任务卡片？不含午餐、晚餐、复盘和休息。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "98",
+    "doc": "010.png",
+    "question_type": "thinking",
+    "question": "哪些 Day 的上午 9:30-12:00 时段卡片带有 BP 模块标签？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "569",
+    "doc": "0060.pdf",
+    "question_type": "structure",
+    "question": "请恢复 60.pdf 中“Table 9”的表头行结构。",
+    "table_hint": "Table 9-11 Search Q&A 评估",
+    "answer_format": "json"
+  }
+]

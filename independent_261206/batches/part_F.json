@@ -1,0 +1,722 @@
+[
+  {
+    "id": "459",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "460",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "461",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "462",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "463",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "464",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "请提取“货币资金期末余额”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "465",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "请提取“货币资金年初余额”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "466",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "请提取“应收账款期末余额”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "467",
+    "doc": "048.jpg",
+    "question_type": "extract",
+    "question": "请提取“预付款项年初余额”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "468",
+    "doc": "048.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：流动资产合计期末余额、流动资产合计年初余额、固定资产期末余额、在建工程期末余额。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "469",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "该表第一行的标题是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "470",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "471",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "472",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "473",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "474",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "请提取“商品品牌”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "475",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "请提取“面料”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "476",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "请提取“产地1”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "477",
+    "doc": "049.jpg",
+    "question_type": "extract",
+    "question": "请提取“产地2”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "478",
+    "doc": "049.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：洗涤建议、尺码 XL 衣长、尺码 M 胸围、XL 适合身高。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "479",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "最后一个表格的表头是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "480",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "481",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "482",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "483",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "484",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含二维码/图标”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "485",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含明细行”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "486",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含合计区”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "487",
+    "doc": "051.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否横向拍摄”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "488",
+    "doc": "051.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：是否含税率列、是否含日期字段、是否含签章栏。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "489",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "两种机器的名称及型号是什么？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "490",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "491",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "492",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "493",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "494",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含审核/签字栏”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "495",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含物料编码”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "496",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含规格型号”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "497",
+    "doc": "052.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含数量列”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "498",
+    "doc": "052.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：是否含单价列、是否含金额列、是否含多行明细、是否横向拍摄。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "499",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "500",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "501",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "number"
+  },
+  {
+    "id": "502",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "503",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "504",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "请提取“Serving Size”对应的值。",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "505",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "请提取“Servings Per Container”对应的值。",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "506",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "请提取“Calories”对应的值。",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "number"
+  },
+  {
+    "id": "507",
+    "doc": "053.jpg",
+    "question_type": "extract",
+    "question": "请提取“Total Fat”对应的值。",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "string"
+  },
+  {
+    "id": "508",
+    "doc": "053.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Sodium、Total Carbohydrate、Sugars、Protein。",
+    "table_hint": "Nutrition Facts",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "509",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "510",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "511",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "number"
+  },
+  {
+    "id": "512",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "513",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "514",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "请提取“Energy 100g”对应的值。",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "515",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "请提取“Energy 125g”对应的值。",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "516",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "请提取“Fat 100g”对应的值。",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "517",
+    "doc": "054.jpg",
+    "question_type": "extract",
+    "question": "请提取“Carbohydrates 100g”对应的值。",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "string"
+  },
+  {
+    "id": "518",
+    "doc": "054.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Carbohydrates 125g、Proteins 100g、Proteins 125g、Salt 100g。",
+    "table_hint": "Voeding / Nutrition",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "519",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "520",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "521",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "套餐表",
+    "answer_format": "number"
+  },
+  {
+    "id": "522",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "523",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "524",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "请提取“套餐分类之一”对应的值。",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "525",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含红色配置文字”对应的值。",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "526",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含 DDR4”对应的值。",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "527",
+    "doc": "055.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含价格列”对应的值。",
+    "table_hint": "套餐表",
+    "answer_format": "string"
+  },
+  {
+    "id": "528",
+    "doc": "055.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：最低活动价、最高活动价、备注中是否含退换规则、表格下方说明条数。",
+    "table_hint": "套餐表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "529",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "包含蓝色标签的模块一共有多少个？",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "530",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "531",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "夏令营日程表",
+    "answer_format": "number"
+  },
+  {
+    "id": "532",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "533",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "534",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "请提取“天数”对应的值。",
+    "table_hint": "夏令营日程表",
+    "answer_format": "number"
+  },
+  {
+    "id": "535",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "请提取“是否包含上午/中午/下午/晚上分区”对应的值。",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "536",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "请提取“是否包含项目路演”对应的值。",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "537",
+    "doc": "056.png",
+    "question_type": "extract",
+    "question": "请提取“是否包含 MVP”对应的值。",
+    "table_hint": "夏令营日程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "538",
+    "doc": "056.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：是否包含自由调整、是否包含评审记录、是否包含复盘、最后时间段。",
+    "table_hint": "夏令营日程表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "539",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "string"
+  },
+  {
+    "id": "540",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "string"
+  },
+  {
+    "id": "541",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "number"
+  },
+  {
+    "id": "542",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "string"
+  },
+  {
+    "id": "543",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "string"
+  },
+  {
+    "id": "544",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "请提取“单位”对应的值。",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "string"
+  },
+  {
+    "id": "545",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "请提取“英伟达人均工资2025”对应的值。",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "number"
+  },
+  {
+    "id": "546",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "请提取“英伟达CEO总薪酬2025”对应的值。",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "number"
+  },
+  {
+    "id": "547",
+    "doc": "057.jpg",
+    "question_type": "extract",
+    "question": "请提取“阿斯麦人均奖金2025”对应的值。",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "number"
+  },
+  {
+    "id": "548",
+    "doc": "057.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：台积电人均奖金2025、SK海力士人均奖金2026E、三星电子人均奖金2026E、公司数量。",
+    "table_hint": "芯片公司薪酬图表",
+    "answer_format": "json_array"
+  }
+]

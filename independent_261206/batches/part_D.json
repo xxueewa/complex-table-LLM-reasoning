@@ -1,0 +1,722 @@
+[
+  {
+    "id": "279",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "第一个表格一种多少列",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "280",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "281",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "282",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "283",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "284",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "请提取“Matematikk R1 endelig valg”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "285",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "请提取“Rettslære 1 endelig valg”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "286",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "请提取“Sosiologi og sosialentr. endelig valg”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "287",
+    "doc": "029.png",
+    "question_type": "extract",
+    "question": "请提取“Matematikk R2 endelig valg”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "288",
+    "doc": "029.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Fransk nivå 3 endelig valg、Spansk 1+2 endelig valg、Tysk 1+2* endelig valg、最高 endelig valg 科目。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "289",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "290",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "291",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "number"
+  },
+  {
+    "id": "292",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "293",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "294",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "请提取“行数”对应的值。",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "number"
+  },
+  {
+    "id": "295",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "请提取“第一条义务关键词”对应的值。",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "296",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "请提取“第二条义务关键词”对应的值。",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "297",
+    "doc": "030.png",
+    "question_type": "extract",
+    "question": "请提取“第三条期限”对应的值。",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "string"
+  },
+  {
+    "id": "298",
+    "doc": "030.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：第五条日期、第六条日期、第八条日期、法律依据列名。",
+    "table_hint": "Povinnosti výrobcu",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "299",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "string"
+  },
+  {
+    "id": "300",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "string"
+  },
+  {
+    "id": "301",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "number"
+  },
+  {
+    "id": "302",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "string"
+  },
+  {
+    "id": "303",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "string"
+  },
+  {
+    "id": "304",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "请提取“Império da Formiga nota”对应的值。",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "number"
+  },
+  {
+    "id": "305",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "请提取“Goianos da Folia nota”对应的值。",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "number"
+  },
+  {
+    "id": "306",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "请提取“Polinônios da Vila nota”对应的值。",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "number"
+  },
+  {
+    "id": "307",
+    "doc": "031.png",
+    "question_type": "extract",
+    "question": "请提取“Ninho do Yata nota”对应的值。",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "number"
+  },
+  {
+    "id": "308",
+    "doc": "031.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Borboleta Transgênero nota、满分队伍数量、最高分、最低分。",
+    "table_hint": "Grupo Especial Carnaval 2016.2",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "309",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "string"
+  },
+  {
+    "id": "310",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "string"
+  },
+  {
+    "id": "311",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "number"
+  },
+  {
+    "id": "312",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "string"
+  },
+  {
+    "id": "313",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "string"
+  },
+  {
+    "id": "314",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "请提取“第一名学生”对应的值。",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "string"
+  },
+  {
+    "id": "315",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "请提取“张萌分数”对应的值。",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "number"
+  },
+  {
+    "id": "316",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "请提取“最高分”对应的值。",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "number"
+  },
+  {
+    "id": "317",
+    "doc": "032.jpg",
+    "question_type": "extract",
+    "question": "请提取“最高分姓名”对应的值。",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "string"
+  },
+  {
+    "id": "318",
+    "doc": "032.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：最低分、最低分姓名、计应10班分数、记录人数。",
+    "table_hint": "Excel测试成绩单",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "319",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "房产面积是多少？",
+    "table_hint": "不动产权信息表",
+    "answer_format": "number"
+  },
+  {
+    "id": "320",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "321",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "不动产权信息表",
+    "answer_format": "number"
+  },
+  {
+    "id": "322",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "323",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "该表最下侧的表头或字段名是什么？",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "324",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "请提取“共有情况”对应的值。",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "325",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "请提取“权利类型”对应的值。",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "326",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "请提取“权利性质”对应的值。",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "327",
+    "doc": "033.jpg",
+    "question_type": "extract",
+    "question": "请提取“用途”对应的值。",
+    "table_hint": "不动产权信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "328",
+    "doc": "033.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。",
+    "table_hint": "不动产权信息表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "329",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "330",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "331",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "员工工作信息表",
+    "answer_format": "number"
+  },
+  {
+    "id": "332",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "333",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "334",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "请提取“姓名”对应的值。",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "335",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "请提取“姓名拼音”对应的值。",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "336",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "请提取“性别”对应的值。",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "337",
+    "doc": "034.png",
+    "question_type": "extract",
+    "question": "请提取“出生日期”对应的值。",
+    "table_hint": "员工工作信息表",
+    "answer_format": "string"
+  },
+  {
+    "id": "338",
+    "doc": "034.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。",
+    "table_hint": "员工工作信息表",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "339",
+    "doc": "035.png",
+    "question_type": "thinking",
+    "question": "那种工具的功能最多？",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "340",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "341",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Markup format comparison",
+    "answer_format": "number"
+  },
+  {
+    "id": "342",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "343",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "344",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "请提取“Concise and readable 支持数”对应的值。",
+    "table_hint": "Markup format comparison",
+    "answer_format": "number"
+  },
+  {
+    "id": "345",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "请提取“Full document control 不支持工具”对应的值。",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "346",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "请提取“LaTeX Scripting”对应的值。",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "347",
+    "doc": "035.png",
+    "question_type": "extract",
+    "question": "请提取“Typst Static site export”对应的值。",
+    "table_hint": "Markup format comparison",
+    "answer_format": "string"
+  },
+  {
+    "id": "348",
+    "doc": "035.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：MDX Book/article export、Quarkdown Targets、AsciiDoc Targets、MDX Targets。",
+    "table_hint": "Markup format comparison",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "349",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "出关的城市是哪个？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "350",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "351",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "352",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "353",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "354",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "手写批注的值是什么？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "355",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含手写批注”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "356",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "请提取“是否含多级表头”对应的值。",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "357",
+    "doc": "036.jpg",
+    "question_type": "extract",
+    "question": "商品编号是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "358",
+    "doc": "036.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：是否横向拍摄、是否含金额列、是否含订单号字段、是否含明细行。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "359",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "360",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "361",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "课程表",
+    "answer_format": "number"
+  },
+  {
+    "id": "362",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "363",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "364",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "请提取“周一第一节”对应的值。",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "365",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "请提取“周二第一节”对应的值。",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "366",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "请提取“周五第一节”对应的值。",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "367",
+    "doc": "037.jpg",
+    "question_type": "extract",
+    "question": "请提取“周一第三节”对应的值。",
+    "table_hint": "课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "368",
+    "doc": "037.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。",
+    "table_hint": "课程表",
+    "answer_format": "json_array"
+  }
+]

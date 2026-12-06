@@ -1,0 +1,11 @@
+id	verdict	proposed	confidence	reason
+899	OK			extract 表头 2 行裁剪 3 列：XXX；Summary colspan=2；空 Description Variable Names(units)，与当前逐格一致
+900	OK			r0c0=XXX
+901	OK			r0c1 Summary colspan=2
+902	OK			r2 整行 colspan=3 Note: The following records relate to first pass
+903	OK			r3c2 变量名 7 个，逗号后无空格，与原单元格一致
+904	OK			r4c2 REDS,XXX,NNN,LLL,LLLL
+905	OK			col1 r3/r4 两格 basic structure / local structure perturbations
+906	OK			NNN/NNN1/NNN2/NNNNNN2/XYZDDD/SOURCE/TARGET 共 7 个
+907	OK			REDS/XXX/NNN/LLL/LLLL 共 5 个
+908	OK			extract 其他文字：全部 ASCII + - | 画线，无普通边框，Yes 正确

@@ -1,0 +1,261 @@
+id	doc	type	format	current	old	cur_support	old_support	hit_cur	hit_old	question
+5	002	extract	json_array	[188661393.95,"","",46023324.74]	[{"item":"应收账款","value":188661393.95},{"item":"应收票据","value":0},{"item":"应收款项融资","value":0},{"item":"其他应收款","value":46023324.74}]	true	false	2/2	0/4	应收账款,应收票据,应收款项融资,其他应收款项 上期末各是多少？
+7	002	extract	json_array	[95250987.68,"","","",881323.23,"","","",15401527.35,10540766.93,""]	[{"item":"长期借款","value":95250987.68},{"item":"租赁负债","value":881323.23},{"item":"递延收益","value":15401527.35},{"item":"递延所得税负债","value":10540766.93},{"item":"非流动负债合计","value":122074605.19}]	true	false	4/4	0/5	列出所有非流动负债的本期金额
+8	002	extract	json_array	["","","",17663778.06,"","",24132677.69,908086512.30,26653628.18,"","",3907669.91,105814633.66,"",135604327.01,3531360.81,25088416.69,161613200.00]	[{"item":"长期股权投资","value":17663778.06},{"item":"投资性房地产","value":24132677.69},{"item":"固定资产","value":908086512.3},{"item":"在建工程","value":26653628.18},{"item":"使用权资产","value":3907669.91},{"item":"无形资产","value":105814633.66},{"item":"商誉","value":135604327.01},{"item":"长期待摊费用","value":3531360.81},{"item":"递延所得税资产","value":25088416.69},{"item":"其他非流动资产","value":161613200},{"item":"非流动资产合计","value":1412096204.31}]	true	false	10/10	0/11	列出所有非流动资产的上期末金额
+9	002	thinking	json_array	[2794275324.10,2918275906.82]	[{"period":"本期","value":2794275324.1},{"period":"上期","value":2918275906.82}]	true	false	2/2	0/2	本期和上期的资产合计分别是多少？
+11	002	thinking	number	18	10	true	true	1/1	1/1	非流动资产有几项
+12	002	thinking	number	13	8	true	true	1/1	1/1	流动负债有几项
+15	002	thinking	json_array	[135088205.15]	[{"item":"少数股东权益","value":135088205.15}]	true	false	1/1	0/1	本期末去除归属母公司股东权益的股东权益有多少
+17	003	extract	json_array	[-5323072.70,-9220946.25]	[{"period":"本期","value":-5323072.7},{"period":"上期","value":-9220946.25}]	true	false	2/2	0/2	本期和上期，信用减值损失分别是多少？
+18	003	extract	json_array	[40864603.30,41567841.56]	[{"period":"本期","value":3964034.48},{"period":"上期","value":5451708.1}]	true	false	2/2	0/2	本期和上期，管理费用各是多少？
+20	003	thinking	number	236222873.52	223689870.83	true	false	1/1	0/1	不计算投资收入，本期净利润是多少？
+21	005	extract	json_array	[407166999.88,407166999.88,452817690.44]	[{"period":"上年末","value":407166999.88},{"period":"本年初","value":407166999.88},{"period":"本年末","value":452817690.44}]	true	false	3/3	0/3	上年末，本年初和本年末，未分配利润各是多少？
+23	005	thinking	json_array	["本期提取","本期使用"]	[{"item":"本期提取","value":10805362.4},{"item":"本期使用","value":-2715764.99}]	true	false	2/2	0/2	专项储备，本年度增减是由那些变动引起的？
+29	006	thinking	number	-3713312.66	-3713312.6599999983	false	false	0/1	0/1	应收账款表，5年以上账款，本期变动是多少？
+30	006	thinking	number	1882715.86	-18037722.890000015	false	false	0/1	0/1	应收账款表，2年以内账款，本期变动是多少？
+31	006	thinking	number	-61840.95	-18099563.840000004	false	false	0/1	0/1	应收账款表，3年以内账款，本期变动是多少？
+33	006	extract	json_array	[12851007.45,59.03]	[7586126.44,59.03]	true	true	2/2	2/2	坏账表中，期末余额中单项计提坏账准备的金额和计提比例是分别是多少？
+36	006	extract	json_array	[4881245.42,100.00]	[4881245.42,100]	true	true	2/2	2/2	坏账表中，期初余额中单项计提坏账准备的金额和计提比例是分别是多少？
+39	006	thinking	number	7969762.03	2704881.0200000005	false	false	0/1	0/1	坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？
+40	006	thinking	number	7969762.03	2704881.0200000005	false	false	0/1	0/1	坏账表中，单项计提坏账准备的金额期末余额与期初余额的差值是多少？
+41	006	thinking	number	-27003325.59	-1115570.4200000018	false	false	0/1	0/1	坏账表中，按组合计提坏账准备的应收账款的金额期末余额与期初余额的插值是多少？
+54	007	thinking	string	管网设备	房屋及建筑物	true	true	1/1	1/1	固定资产期末账面价值最高的资产类别是什么？
+57	007	extract	json_array	[311640136.81,1502429632.12,802815549.18,33551089.51,24711347.91]	[{"item":"房屋及建筑物","value":311640136.81},{"item":"管网设备","value":1502429632.12},{"item":"机器设备","value":802815549.18},{"item":"运输工具","value":33551089.51},{"item":"办公电子及其他设备","value":24711347.91}]	true	false	5/5	0/5	固定资产情况表中账面原值期末余额按资产类别列出。
+58	007	extract	json_array	["","",81371.67,1876349.13,1767848.19]	[{"item":"房屋及建筑物","value":6581441.34},{"item":"管网设备","value":34512218.51},{"item":"机器设备","value":356388.24},{"item":"运输工具","value":1876349.13},{"item":"办公电子及其他设备","value":2170929.56}]	true	false	3/3	0/5	固定资产情况表本期购置的各分类资产金额是多少？
+59	007	extract	json_array	["","",1876349.13]	[6581441.34,34512218.51,1876349.13]	true	true	1/1	3/3	固定资产情况表本期购置的房屋及建筑，官网设备，运输工具分别是多少？
+64	008	thinking	number	956363.02	956363.0199999996	false	false	0/1	0/1	关键管理人员薪酬本期比上期减少多少？
+73	010	extract	string	产品开发推进；完成可运行版本；成果：产品原型v2.0	产品开发推进	true	true	1/1	1/1	Day 4 上午 9:30-12:00 的任务是什么？
+83	010	thinking	json_array	["Day 1","Day 3","Day 4","Day 5","Day 6"]	["Day 1","Day 2","Day 3","Day 4","Day 5","Day 6"]	true	true	5/5	6/6	哪些天包含绿色“成果”标签？
+87	010	extract	string	AI应用商业探索；PBI+实地走访获取真实用户反馈；BP模块：Problem	AI应用商业探索	true	true	1/1	1/1	Day 2 上午 9:30-12:00 的任务是什么？
+88	010	extract	string	BP模块：Business	Business	true	true	1/1	1/1	Day 5 上午 9:30-12:00 的 BP 模块是什么？
+94	010	thinking	json_array	["Day 1","Day 3","Day 4","Day 5","Day 6"]	["Day 3","Day 4","Day 5"]	true	true	5/5	3/3	14:00-17:30 时段中，哪些天的卡片带有绿色“成果”标签？
+96	010	extract	string	成果：产品原型v2.0	产品原型v2.0	true	true	1/1	1/1	Day 4 上午 9:30-12:00 的成果标签是什么？
+100	011	extract	string	中英文双语	中文/英文 (Chinese/English)	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+101	011	thinking	number	6	2	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+102	011	extract	string	课程代码（Course Code）	课程代码/Course Code	true	false	1/1	0/1	该表最左侧的表头或字段名是什么？
+103	011	extract	string	学分（Credits）	学分/Credits	true	false	1/1	0/1	该表最右侧的表头或字段名是什么？
+108	011	thinking	json_array	["双语/全英文（Chinese or English）","生命科学技术学院（School of Life Sciences and Biotechnology）","概率统计（Probability and Statistics）","韦朝春"]	["双语/全英文(Chinese or English)","生命科学技术学院/School of Life Sciences and Biotechnology","概率统计/Probability and Statistics","韦朝春"]	true	false	4/4	1/4	请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。
+109	012	extract	string	(B) Co- Scholastic Achievement	Co-Scholastic Achievement	true	true	1/1	1/1	该文件中主表或主区域的标题是什么？
+110	012	extract	string	英文	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+111	012	thinking	number	3	9	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+112	012	extract	string	序号	Course of Study	true	true	1/1	1/1	请给出该表可见主表的最左侧的表头或字段名是什么？
+113	012	extract	string	证书要求	Remarks	true	true	1/1	1/1	请给出该表可见主表的最右侧的表头或字段名是什么？
+116	012	extract	string	NCC 'C' / 'B' / 'A' Certificate	NCC C / B / A Certificate	true	false	1/1	0/1	请提取“NCC 项目”对应的值。
+118	012	thinking	json_array	["3","Chemistry、Biology、Zoology","History、Geography","Yes"]	[3,"Physics, Chemistry, Biology","History, Geography","是/Yes"]	false	false	1/4	1/4	请按表中顺序列出以下字段的答案：数学表的阶段数、科学表包含科目、社会科学表包含科目、是否多级表头。
+119	013	extract	string	Air conditioner specification	مواصفات المجموعة الثانية / Air condition 2 ton	true	false	1/1	0/1	该文件中主表或主区域的标题是什么？
+120	013	extract	string	阿拉伯语+英语	Arabic/English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+126	013	thinking	string	No	不可以/No	true	false	1/1	0/1	室外机在17度可以制冷么？
+128	013	thinking	json_array	["AC≥ (220)V/(50)Hz","Available","N/A","Compressor (5) Year.  Other parts: ≥ (2) Year"]	["AC≥(220)V/(50)Hz","Available","未注明/Not specified","Compressor (5) Year. Other parts: ≥(2) Year"]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：电源、过滤网、室内机颜色、保修。
+129	014	extract	string	Lot No.1 sewing and ironing machines	Lot No.1	false	true	0/1	1/1	该文件中主表或主区域的标题是什么？
+130	014	extract	string	阿拉伯语+英语	Arabic/English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+131	014	extract	number	2	4	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+132	014	extract	string	Stitch type	Item description/specification field (leftmost specification label)	true	false	1/1	0/1	该表最左侧的表头或字段名是什么？
+133	014	extract	string	Lock stitch	Each	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+138	014	thinking	json_array	["Drop feed","≥ 5 mm","2 year","≥ 1800 spm"]	["Drop feed","≥ 30 mm","2 year","≥ 2500 spm"]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：直缝纫机送料机构、直缝纫机针距、直缝纫机保修、之字形缝纫机最大速度。
+139	015	extract	string	Circular Coil and Electric Fan	Circular Coil / Conical Conductor / Electric Fan	false	true	0/1	1/1	该文件中主表或主区域的标题是什么？
+140	015	extract	string	英语	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+141	015	extract	number	2	4	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+142	015	extract	string	No. Of Turns	Item No	true	true	1/1	1/1	该表可见主表最左侧的表头或字段名是什么？
+147	015	thinking	string	No	不对/No	true	false	1/1	0/1	Circular Coil 含有铝，这个表述对么？
+148	015	thinking	json_array	["N/A","37","Yes","Yes"]	["未注明/Not specified","37","是/Yes","否/No"]	false	false	2/4	1/4	请按表中顺序列出以下字段的答案：电风扇颜色、表格所在页码、圆形线圈表包含规格区、电风扇表包含 Specifications 区。
+149	016	extract	string	Photoelectric and Leads Set	Photoelectric effect apparatus with solar cell / Leads Set (Banana)	false	true	0/1	1/1	该文件中主表或主区域的标题是什么？
+150	016	extract	string	英语	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+151	016	extract	number	2	4	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+152	016	extract	string	Component	Component & Specification	true	true	1/1	1/1	该表最左侧的表头或字段名是什么？
+153	016	extract	string	Specification	Specification value (rightmost column)	true	false	1/1	0/1	该表最右侧的表头或字段名是什么？
+156	016	extract	string	["Banana plugs.","Flexible leads.","Double (PVC) covered."]	Banana plugs, Flexible leads, Double (PVC) covered	true	false	3/3	0/1	请提取“Leads Set 组成”对应的值。
+157	016	extract	string	Copper.	Copper	true	true	1/1	1/1	请提取“Leads Set 材质”对应的值。
+160	017	extract	string	英语	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+168	017	thinking	json_array	["Idaho State University","313","250","Page 13"]	["Idaho State University",313,250,"Fall 2012 NDT Ranking Report"]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：District 2 第二名学校、District 1 第一名分数、District 2 第一名分数、页脚。
+174	018	extract	number	10200	10.2	true	true	1/1	1/1	请提取“Teatro principal 消耗”对应的值。
+175	018	extract	number	16000	16	true	true	1/1	1/1	请提取“Casa Consistorial 消耗”对应的值。
+176	018	extract	number	10000	10	true	true	1/1	1/1	请提取“Nuevas oficinas 消耗”对应的值。
+178	018	thinking	json_array	["Teatro Principal","Servicios generales",5,"PCT gasóleo C"]	["Teatro (334.06 Teatro Principal)","Deportes","5","PCT gasóleo C / consumo de combustible"]	true	false	4/4	2/4	请按表中顺序列出以下字段的答案：标黄服务、标蓝分组、表格页码、文件主题。
+179	019	extract	string	2.1. Santechnikos itaisai	2.1. Santechnikos įtaisai	false	true	0/1	1/1	该文件中主表或主区域的标题是什么？
+188	019	thinking	json_array	["Virtuvės kriauklės čiaupai",6,"l/min.",3]	["Virtuvės kriauklės čiaupai",2,"l/min.",3]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。
+198	020	thinking	json_array	[129,129,"$'000",5]	[129,129,"$000",5]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：2011-12 Average staffing level、2012-13 Average staffing level、列单位、年度列数。
+208	021	thinking	json_array	[0.22,0.45,8,16]	[0.26,0.45,6,8]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。
+214	022	extract	number	12884	9440	true	true	1/1	1/1	请提取“2011-12 Total assets”对应的值。
+218	022	thinking	json_array	[2806,6485,5735,5]	[2955,6485,5735,5]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。
+219	023	thinking	number	36.6	50.2	true	true	1/1	1/1	就诊次数最多的城市，患病率是多少？
+220	023	extract	string	英文	English	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+221	023	extract	number	9	8	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+230	024	extract	string	英文	English	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+238	024	thinking	json_array	[20,2,10,2]	[20,2,10,42]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。
+240	025	extract	string	36	36%	true	true	1/1	1/1	住宅客户中，Inland 地区选择“Never”的比例是多少？
+241	025	extract	number		0	false	true	0/0	1/1	“Three or more times a year”这一行中，住宅客户 Mild 列的值是什么？
+244	025	extract	json_array	["Never",33]	["Never","33%"]	true	true	2/2	2/2	不考虑 Sample Size，住宅客户 Total 列中比例最高的选项是什么？比例是多少？
+248	025	thinking	json_array	["Once every two years","Once every three years","Once every four years or less frequently","Don’t know/Refused"]	["Two times a year","Once a year or annually","Once every two years","Once every three years","Once every four years or less frequently","Never","Don’t know/Refused"]	true	true	4/4	7/7	在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。
+249	026	extract	json_array	[3,1,"",""]	[3,1,"","",""]	true	true	2/2	2/2	2027年各季度，剂量错误的数量是多少？
+250	026	extract	string	英文	English	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+252	026	extract	string	Target		true	false	1/1	0/0	该表最左侧的表头或字段名是什么？
+260	027	extract	string	中英混合	Chinese and English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+270	028	extract	string	中文为主，含少量英文	Chinese	false	false	0/1	0/1	该表主要使用哪种语言或语言组合？
+280	029	extract	string	挪威语	Norwegian	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+294	030	extract	number	9	8	true	true	1/1	1/1	请提取“行数”对应的值。
+295	030	extract	string	vrátiť	vrátiť prevádzkovateľovi regionálnej distribučnej sústavy doplatok	true	true	1/1	1/1	请提取“第一条义务关键词”对应的值。
+296	030	extract	string	predložiť	predložiť PDS potvrdenie o pôvode vyrobenej elektriny	true	true	1/1	1/1	请提取“第二条义务关键词”对应的值。
+297	030	extract	string	najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky	15. auguste	true	true	1/1	1/1	请提取“第三条期限”对应的值。
+298	030	thinking	json_array	["15. apríla","15. augustu","31.12.","Prislúchajúci právny predpis"]	["15. apríla","15. augusta","31.12.","Prislúchajúci právny predpis"]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：第五条日期、第六条日期、第八条日期、法律依据列名。
+310	032	extract	string	简体中文	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+314	032	extract	string	江凤	张明	true	true	1/1	1/1	请提取“第一名学生”对应的值。
+317	032	extract	string	江凤	江飞	true	false	1/1	0/1	请提取“最高分姓名”对应的值。
+320	033	extract	string	简体中文	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+330	034	extract	string	简体中文	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+331	034	extract	number	5	4	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+333	034	extract	string	姓名拼音	从事职业	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+338	034	thinking	json_array	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司","5"]	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司",5]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。
+340	035	extract	string	英文	英语	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+345	035	extract	string	["AsciiDoc","MDX"]	AsciiDoc, MDX	true	false	2/2	0/1	请提取“Full document control 不支持工具”对应的值。
+350	036	extract	string	简体中文	中文/英语	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+351	036	extract	number	8	10	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+354	036	extract	number	121.75	1 pct,121.75,1.2	true	false	1/1	0/1	手写批注的值是什么？
+356	036	extract	string	否	是	false	true	0/1	1/1	请提取“是否含多级表头”对应的值。
+360	037	extract	string	简体中文	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+368	037	thinking	json_array	["数学","音乐","5","2"]	["数学","音乐",5,2]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。
+370	038	extract	string	英文	英语	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+371	038	extract	number	6	7	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+373	038	extract	string	Levels	1	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+374	038	extract	string	["25", "30", "35"]	25-35	true	false	3/3	0/1	请提取“Temperature levels”对应的值。
+375	038	extract	string	["4", "6", "8"]	4-8	true	false	3/3	0/1	请提取“pH levels”对应的值。
+376	038	extract	string	["4", "6", "8"]	4-8	true	false	3/3	0/1	请提取“Initial dye concentration levels”对应的值。
+377	038	extract	string	["50", "100", "150"]	50-150	true	false	3/3	0/1	请提取“Mesh size levels”对应的值。
+379	039	extract	string	No	不正确	true	false	1/1	0/1	 随着收入从 $20-40K 增加到 $80K+，其对“自我评估当前健康状况”的正面影响（系数）呈现持续下降的趋势，是否正确
+380	039	extract	string	英文	英语	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+381	039	extract	number	6	4	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+383	039	extract	string	Utility decrement associated with moderate AD health state	Bootstrap SE	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+384	039	extract	string	-0.0014	-0.0033	true	false	1/1	0/1	请提取“Age utility coefficient”对应的值。
+385	039	extract	number	0.017	0	true	true	1/1	1/1	请提取“Gender female coefficient”对应的值。
+387	039	extract	string	Income: $80 K and +	Income: $60 to 80 K	true	true	1/1	1/1	“自我评估当前健康状况”的正面系数最高的收入群体是？
+390	040	extract	string	英文	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+392	040	extract	string	Control N = 938 N	Gender	true	false	1/1	0/1	该表最左侧的表头或字段名是什么？
+398	040	thinking	json_array	[14.1, 18, 54.5, 55.1]	["14.1","18.0","54.5","55.1"]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。
+400	041	extract	string	英文	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+401	041	extract	number	8	13	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+403	041	extract	string	Maximum force (N)	Maximum mean pressure (kPa)	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+404	041	extract	string	142.877±6.584	142.87±68.584	true	false	1/1	0/1	请提取“Young total contact area A”对应的值。
+405	041	extract	string	131.852±10.934	131.85±20.0934	true	false	1/1	0/1	请提取“Young total contact area B”对应的值。
+407	041	extract	string	270.869±70.830	270.869±70.80	true	false	1/1	0/1	请提取“Young total peak pressure A”对应的值。
+408	041	thinking	json_array	["213.564±45.475", 2, 3, 4]	["77.7786±10.078","2","4","4"]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：Elderly total peak pressure C、分组数量、面罩类别数量、指标区块数量。
+414	043	extract	number	6	3	true	true	1/1	1/1	请提取“一级分类数量”对应的值。
+415	043	extract	string	["模型能力", "工具平台能力", "开放性"]	模型能力、工具平台能力、开放性	true	true	3/3	1/1	请提取“产品能力下一级”对应的值。
+419	044	extract	string	中标项目表	标段（包）编号	true	true	1/1	1/1	该文件中主表或主区域的标题是什么？
+428	044	thinking	json_array	["10.41%","合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定","王永平","2023年4月12日"]	["10.41%","合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定","王永平、梁卫风、胡浙明","2023年4月12日"]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：中标价、工期、项目经理、合同签订时间。
+429	045	extract	string	FinTabNet and PubTabNet results	FinTabNet	true	true	1/1	1/1	该文件中主表或主区域的标题是什么？
+430	045	extract	string	英文	English	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+436	045	extract	number	90.1	90.10	true	true	1/1	1/1	请提取“PubTabNet TabStructNet TEDS”对应的值。
+437	045	extract	number	95.1	95.10	true	true	1/1	1/1	请提取“PubTabNet FLAG-Net TEDS”对应的值。
+438	045	thinking	json_array	[96.31,97.50,"PTN",2]	["96.31","97.50","PTN","2"]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。
+440	046	extract	string	中英双语	中文和英文	true	false	1/1	0/1	该表主要使用哪种语言或语言组合？
+451	047	extract	number	9	7	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+468	048	thinking	json_array	[7059703916.00,4428852485.11,11211345599.37,344034065.45]	["7059703916.00","4428852485.11","11211345599.37","344034065.45"]	true	true	4/4	4/4	请按表中顺序列出以下字段的答案：流动资产合计期末余额、流动资产合计年初余额、固定资产期末余额、在建工程期末余额。
+469	049	extract	string	商品名称	NIKE SB COACHES 樱花粉 男女教练夹克	true	true	1/1	1/1	该表第一行的标题是什么？
+470	049	extract	string	中文为主，含英文	中文	false	true	0/1	1/1	该表主要使用哪种语言或语言组合？
+473	049	extract	string	注意事项	XL	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+479	051	extract	string	["特殊关系确认：否","价格影响确认：否","支付特许权使用费确认：否","自报自缴："]	项号 商品编号 商品名称及规格型号 数量及单位 单价/总价/币制 原产国（地区） 最终目的国（地区） 境内货源地 征免	true	false	4/4	0/1	最后一个表格的表头是什么？
+480	051	extract	string	简体中文为主，含英文和数字	中文	false	true	0/1	1/1	该表主要使用哪种语言或语言组合？
+482	051	extract	string	境外收货人	项号	true	true	1/1	1/1	该表最左侧的表头或字段名是什么？
+483	051	extract	string	杂费	征免	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+484	051	extract	string	是，页面左上角含海关关徽图标，无二维码		false	false	0/1	0/0	请提取“是否含二维码/图标”对应的值。
+485	051	extract	string	Yes	是	false	true	0/1	1/1	请提取“是否含明细行”对应的值。
+486	051	extract	string	No	否	false	true	0/1	1/1	请提取“是否含合计区”对应的值。
+487	051	extract	string	Yes	否	false	true	0/1	1/1	请提取“是否横向拍摄”对应的值。
+488	051	thinking	json_array	["No","Yes","Yes"]	["否","是","是"]	false	true	0/3	3/3	请按表中顺序列出以下字段的答案：是否含税率列、是否含日期字段、是否含签章栏。
+490	052	extract	string	简体中文为主，夹带英文与数字	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+491	052	extract	number	9	8	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+492	052	extract	string	项号	境内发货人	true	true	1/1	1/1	该表最左侧的表头或字段名是什么？
+493	052	extract	string	征免		true	false	1/1	0/0	该表最右侧的表头或字段名是什么？
+494	052	extract	string	Yes	是	false	true	0/1	1/1	请提取“是否含审核/签字栏”对应的值。
+495	052	extract	string	No	是	false	true	0/1	1/1	请提取“是否含物料编码”对应的值。
+496	052	extract	string	Yes	是	false	true	0/1	1/1	请提取“是否含规格型号”对应的值。
+497	052	extract	string	Yes	是	false	true	0/1	1/1	请提取“是否含数量列”对应的值。
+498	052	thinking	json_array	["Yes","Yes","Yes","No"]	["否","否","是","否"]	false	true	0/4	4/4	请按表中顺序列出以下字段的答案：是否含单价列、是否含金额列、是否含多行明细、是否横向拍摄。
+502	053	extract	string	Serving Size	Nutrition Facts	true	true	1/1	1/1	该表最左侧的表头或字段名是什么？
+503	053	extract	string	% Daily Value	Amount Per Serving	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+510	054	extract	string	荷兰语和法语	荷兰语/法语	false	true	0/1	1/1	该表主要使用哪种语言或语言组合？
+512	054	extract	string	Gemiddelde waarden per: Valeurs moyennes pour :	Gemiddelde waarden per: / Valeurs moyennes pour:	true	false	1/1	0/1	该表最左侧的表头或字段名是什么？
+513	054	extract	string	% RI* % AR**	% RI* / % AR*	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+514	054	extract	string	255 kJ 60 kcal	255 kJ / 60 kcal	true	true	1/1	1/1	请提取“Energy 100g”对应的值。
+515	054	extract	string	319 kJ 75 kcal	319 kJ / 75 kcal	true	true	1/1	1/1	请提取“Energy 125g”对应的值。
+520	055	extract	string	中文为主，夹带英文/型号与单位	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+521	055	extract	number	13	11	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+528	055	thinking	json_array	[399,79999,"是",3]	[20299,79999,"是",3]	true	false	4/4	3/4	请按表中顺序列出以下字段的答案：最低活动价、最高活动价、备注中是否含退换规则、表格下方说明条数。
+529	056	extract	string	6个	6	true	true	1/1	1/1	包含蓝色标签的模块一共有多少个？
+530	056	extract	string	中文为主，夹带英文术语	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+531	056	extract	number	7	6	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+533	056	extract	string	Day 6 / 路演与成果	Day 6	true	true	1/1	1/1	该表最右侧的表头或字段名是什么？
+540	057	extract	string	中文为主，夹带英文/外文	中文	true	true	1/1	1/1	该表主要使用哪种语言或语言组合？
+541	057	extract	number	5	4	true	true	1/1	1/1	请给出该表可见主表的列数；如果图片基本为空则填写 0。
+554	058	extract	json_array	[62.8,69.5,76.8]	[63.9,69.5,76.8]	true	true	3/3	3/3	请从 58.pdf 的“Table 1 DeepSeek 基座模型对比”中提取：HumanEval (Pass@1) 的三列分数。
+565	059	extract	number	40.7	50	true	true	1/1	1/1	请从 59.pdf 的“Table 6 DeepSeek-V4-Pro-Max 与其他模型对比”中提取：Toolathlon (Pass@1) 中 GLM-5.1 Thinking 的值。
+566	059	thinking	number	4.2	3.8	true	true	1/1	1/1	请计算 GPQA Diamond 中 Gemini-3.1-Pro High 与 DS-V4-Pro Max 的分差。
+567	059	thinking	number	60.9	90.2	true	true	1/1	1/1	请找出 Apex (Pass@1) 六个模型中的最高分。
+568	059	thinking	number	82.8	84.17	false	false	0/1	0/1	请计算 BrowseComp (Pass@1) 中 Gemini-3.1-Pro High、K2.6 Thinking、GLM-5.1 Thinking 三者平均分，保留两位小数。
+580	061	extract	json_array	[11,"Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52]	[1049,720,396,30,68.64,37.75,2.86]	true	false	9/9	2/7	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。
+581	061	extract	number	73.29	62.89	true	true	1/1	1/1	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Email & Letter (邮件书信) 的 DS%。
+583	061	extract	number	68	71	true	true	1/1	1/1	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Everyday Writing 中 Reflection 的 DS win。
+588	061	thinking	number	642	1315	false	false	0/1	0/1	请计算 Media Writing 的 Subtotal 中 DS win 与 Gem win 的合计。
+591	062	extract	number	26.67	53.49	true	true	1/1	1/1	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Lyrics (歌词) 的指令遵循 DS%。
+593	062	extract	number	76.79	82.14	true	true	1/1	1/1	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Writing Style (文笔) 的写作质量 DS%。
+594	062	extract	number	52.17	67.25	true	true	1/1	1/1	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：General Narrative (泛记叙文) 的指令遵循 Gem%。
+595	062	extract	json_array	[4,2,0]	[2,4,0]	true	true	3/3	3/3	请从 62.pdf 的“Table 13 中文创意写作评估”中提取：Creative Writing (创意写作) 的写作质量 DS/Gem/Tie。
+596	062	thinking	number	515	310	false	false	0/1	0/1	请计算 Fiction 的写作质量 DS win 与 Gem win 的差值。
+597	062	thinking	string	Lyrics (歌词)	[]	true	false	1/1	0/0	请找出指令遵循 DS% 低于 30% 的已列子类名称。
+607	063	thinking	string	Lambrechtbos B (SA)	Biesievlei (SA)	true	true	1/1	1/1	请找出 BFI 最高的 catchment。
+616	064	thinking	number	-9	9	true	true	1/1	1/1	请计算 Redhill 的 Published total flow reduction 与 Estimated total flow reduction 的差值。
+625	065	extract	string	6.50 - 7.00 元	6.5-7.0元	true	true	1/1	1/1	请从 65.pdf 的“盈利预测和财务指标”中提取：合理估值区间。
+628	065	thinking	string	2023	2026E	true	true	1/1	1/1	请根据表格找出 2022-2026E 中 PE 最低的年份。
+630	066	extract	json_array	[21021,22776,24601]	[210.2,227.8,246]	true	true	3/3	3/3	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后 2024-2026 年收入。
+632	066	extract	json_array	["44.4%","44.6%","44.6%"]	[44.4,44.6,44.6]	true	true	3/3	3/3	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。
+657	068	thinking	string	TABLEFORMERLARGE inter-sqa	TABLEFORMER_LARGE inter-sqa	true	false	1/1	0/1	请找出 WTQ 表中 test 最高的模型。
+663	069	extract	number	75.9	72.4	true	true	1/1	1/1	请从 69.pdf 的“Table 1 SQA perturbation results”中提取：TABLEFORMERLARGE inter 的 Before ALLd。
+681	071	extract	json_array	[0.15,0.10,0.03,0.015,0.15]	["0.15","0.03","0.03","0.015","0.15"]	true	true	5/5	5/5	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA0 的杂质 Fe、C、N、H、O。
+682	071	extract	string	4.0~5.5	5.5~6.5	true	true	1/1	1/1	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA6 的 Al 范围。
+683	071	extract	string	Ti-8Al-1Mo-1V	Ti-5.5Al-1Sn-2Zr-1Mo-0.25Si	true	false	1/1	0/1	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA11 的名义化学成分。
+684	071	extract	string	4.0~6.0	—	true	true	1/1	1/1	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA14 的 Zr 范围。
+687	071	thinking	string	No	是	false	true	0/1	1/1	请判断 TA14 的主要成分中是否包含 Cu。
+688	071	thinking	string	杂质，不大于	杂质, 不大于	true	false	1/1	0/1	请找出该页表头中横跨 Fe、C、N、H、O 的上级栏目名称。
+695	072	extract	string	3.0~4.5	2.5~3.5	true	true	1/1	1/1	请从 72.pdf 的“表1（续）和表2 β型和近β型钛合金牌号及化学成分”中提取：TB4 的 Al 范围。
+698	072	thinking	string	TB4	["TB3","TB6"]	true	false	1/1	1/2	请从第1页右侧表2中找出 V 范围为 9.0～10.5 的牌号。
+700	073	thinking	number	13	15	true	true	1/1	1/1	请从 73.pdf 的“表2（续）”中一共分析了多少种材料
+701	073	extract	string	1.6~2.2	1.5~2.5	true	true	1/1	1/1	请从 73.pdf 的“表2（续）”中TB6的铁含量是多少。
+703	073	extract	string	1个	1	false	true	0/1	1/1	请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？
+704	073	extract	string	2.5~3.5、2.6~3.4、—、2.5~3.5、3.0~4.0、2.5~3.5、—、—、3.0~4.5、—、3.5~4.5、2.5~3.5、3.5~5.5	["2.5~3.5","2.5~3.5","2.5~3.5","2.5~3.5","2.5~3.5","3.5~4.5","2.5~3.5","4.5~5.5","2.5~3.5","2.5~3.5","-","4.5~5.5","-","-","-"]	false	true	0/1	15/15	请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。
+705	073	extract	string	8个	9	false	true	0/1	1/1	请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?
+706	073	thinking	string	Yes	是	false	false	0/1	0/1	请判断 73.pdf 是否跨页展示同一标准中的多个表格。
+707	073	thinking	number	4	2	true	true	1/1	1/1	请计算该 PDF 的页数与第1页可见主表数量的乘积。
+708	073	thinking	string	Nb	Cr	true	true	1/1	1/1	请从 73.pdf 的““表2（续）”中TB14中含量最多的元素？
+710	074	extract	string	123456789	#123456789	true	true	1/1	1/1	请从 74.jpg 的“A complex table invoice”中提取：Invoice 编号。
+714	074	extract	json_array	[1000,0.01,10.00]	[1000,0.01,10]	true	true	3/3	3/3	请从 74.jpg 的“A complex table invoice”中提取：Paperclips 的 Qty、单价、Cost。
+721	075	extract	string	$750000	$750,000	true	true	1/1	1/1	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Premoney Valuation。
+722	075	extract	string	$250000	$250,000	true	true	1/1	1/1	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 1 Raise。
+723	075	extract	string	$3000000	$3,000,000	true	true	1/1	1/1	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Premoney value。
+724	075	extract	string	$1000000	$1,000,000	true	true	1/1	1/1	请从 75.jpg 的“Pro Forma Capitalization Table”中提取：Round 2 Raise。
+733	076	extract	number	-100	100	true	true	1/1	1/1	请从 76.jpg 的“Simple Income Statement”中提取：Total Cost of Goods Sold (COGS)。
+737	076	thinking	number	-700	700	true	true	1/1	1/1	请计算 Sales & Marketing、Research & Development、General & Administrative 三项经营费用合计。
+740	077	extract	number	7804784	7523196	true	false	1/1	0/1	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2021 Total Assets。
+741	077	extract	number	749988	740880	true	false	1/1	0/1	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Balance Sheets 中 2020 Total current liabilities。
+742	077	extract	number	5541352	5541357	true	false	1/1	0/1	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Income Statement 中 2021 NET SALES。
+744	077	extract	number	1155741	1555747	true	false	1/1	0/1	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2021 Net cash provided by operating activities。
+745	077	extract	number	797957	707039	true	false	1/1	0/1	请从 77.pdf 的“Monster Beverage consolidated financial statements”中提取：Cash Flows 中 2019 CASH AND CASH EQUIVALENTS, end of year。
+746	077	thinking	number	1602068	1712257	false	false	0/1	0/1	请计算 2021 Total Assets 与 2020 Total Assets 的差值。
+747	077	thinking	number	3108513	3098518	true	false	1/1	0/1	请计算 2021 NET SALES 减 2021 COST OF SALES。
+767	079	thinking	number	1642	1640	false	false	0/1	0/1	请计算 2015-2017 三年 Cash paid for income taxes 合计。
+768	079	thinking	number	23765	-3779	false	false	0/1	0/1	请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。
+769	080	thinking	number	45	15	true	true	1/1	1/1	请恢复 80.png 中 Balance 表的 Cash 行，对应在 CashFlow 表的哪一行？
+773	080	extract	number	295951	295351	true	false	1/1	0/1	请从 80.png 的“Historical Results financial statements”中提取：2016 Total Assets。
+776	080	thinking	number	99736	98536	true	false	1/1	0/1	请计算 2017 Revenue 减 2017 COGS。
+777	080	thinking	number	13239	13839	true	false	1/1	0/1	请计算 2013 Closing Cash Balance 与 2012 Closing Cash Balance 的差值。
+817	084	thinking	string	["Stearalkonium Chloride", "Guar Gum"]	Stearalkonium Chloride, Guar Gum	true	false	2/2	0/1	请找出可见行中 Resistance index 最高的化学品。
+818	084	thinking	number	205	200	true	false	1/1	0/1	请计算 Ortho-Dichlorobenzene 的 Pack size 与 Ethoxylated Fatty Acid 的 Pack size 合计。
+827	085	thinking	number	33761.56	33751.56	false	false	0/1	0/1	请计算 Formosa 汇总行 Sold Europe 与 Sold Asia 合计。
+848	087	thinking	number	0.73	0.67	true	true	1/1	1/1	请计算 Banana 在前三个 Data2-Orig 指标的平均值，保留两位小数。
+861	089	extract	number	3	2	true	true	1/1	1/1	请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。
+868	089	thinking	json_array	[1, 4, 5, 6, 7, 11, 12, 13, 17, 18]	[1,4,5,6,7,11,13,17,18]	true	true	10/10	9/9	请按从上到下列出最左列可见编号。
+870	090	extract	string	["ColumnSpan=\"2\"", "ColumnSpan=\"2\""]	ColumnSpan="2"	false	false	0/2	0/1	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 1 中绿色区域显示的文本。
+875	090	extract	number	9	8	true	true	1/1	1/1	请从 90.png 的“merged-cell spreadsheet example”中提取：可见总行数。
+876	090	thinking	number	8	6	true	true	1/1	1/1	请计算包含 RowSpan="3" 的两个合并区域覆盖的行数合计。
+890	092	extract	string	Debaljit Mukherjee	Debashit Mukherjee	true	false	1/1	0/1	请从 92.jpg 的“Funnel management plan conversion rates”中提取：Account Manager。
+891	092	extract	number	16000000	1600000	true	true	1/1	1/1	请从 92.jpg 的“Funnel management plan conversion rates”中提取：2016-17 行 Annual Target。
+896	092	thinking	number	8999997.75	8750000	false	false	0/1	0/1	请计算 Rework 行 Contracts Generated per Month 与 Avg Target per Month 的乘积。
+904	093	extract	string	REDS,XXX,NNN,LLL,LLLL	REDS, XXX, NNN, LLL, LLL	true	true	1/1	1/1	请从 93.jpg 的“ASCII Summary records table”中提取：RECORDS 下 local structure perturbations 的变量名。

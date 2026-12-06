@@ -1,0 +1,866 @@
+id	doc	type	format	answer	n_items	zero_items	multi_items	counts
+2	001	extract	string	全场景低代码开发平台，支持拖拽式工作流设计。	1	0	0	1
+3	001	thinking	number	6	1	1	0	0
+4	001	thinking	number	3	1	1	0	0
+5	002	extract	json_array	["188661393.95","46023324.74"]	2	0	0	1,1
+6	002	extract	number	18945194.71	1	0	0	1
+7	002	extract	json_array	["95250987.68","881323.23","15401527.35","10540766.93"]	4	0	0	1,1,1,1
+8	002	extract	json_array	["17663778.06","24132677.69","908086512.3","26653628.18","3907669.91","105814633.66","135604327.01","3531360.81","25088416.69","161613200"]	10	0	1	1,1,1,1,1,1,2,1,1,1
+9	002	thinking	json_array	["2794275324.1","2918275906.82"]	2	0	2	2,2
+10	002	thinking	number	13	1	1	0	0
+11	002	thinking	number	18	1	1	0	0
+12	002	thinking	number	13	1	1	0	0
+13	002	thinking	number	200037797.59	1	1	0	0
+14	002	thinking	json_array	["优先股","永续债"]	2	1	1	0,2
+15	002	thinking	json_array	135088205.15	1	0	0	1
+16	003	extract	number	942209081.95	1	0	0	1
+17	003	extract	json_array	["-5323072.7","-9220946.25"]	2	0	0	1,1
+18	003	extract	json_array	["40864603.3","41567841.56"]	2	0	0	1,1
+19	003	thinking	json_array	["营业成本","税金及附加","销售费用","管理费用","研发费用","财务费用","其他收益","投资收益","净敞口套期收益","公允价值变动收益","信用减值损失","资产减值损失","资产处置收益"]	13	8	0	0,1,1,1,1,1,0,0,0,0,0,0,0
+20	003	thinking	number	236222873.52	1	0	1	3
+21	005	extract	json_array	["407166999.88","407166999.88","452817690.44"]	3	0	2	3,3,1
+22	005	thinking	json_array	["专项储备","未分配利润","少数股东权益","股东权益合计"]	4	0	4	2,2,2,2
+23	005	thinking	json_array	["本期提取","本期使用"]	2	2	0	0,0
+24	005	thinking	json_array	["股本","其他权益工具","资本公积","减：库存股","其他综合收益","专项储备","盈余公积","未分配利润"]	8	0	8	2,2,2,2,2,2,2,2
+26	006	extract	json_array	["160112139.83","180032578.58"]	2	0	0	1,1
+27	006	extract	json_array	["13470966.56","17184279.22"]	2	0	0	1,1
+28	006	thinking	number	-19920438.75	1	1	0	0
+29	006	thinking	number	-3713312.66	1	1	0	0
+30	006	thinking	number	1882715.86	1	1	0	0
+31	006	thinking	number	-61840.95	1	1	0	0
+33	006	extract	json_array	["12851007.45","59.03"]	2	0	2	2,2
+34	006	extract	number	32239502.3	1	0	1	3
+35	006	extract	json_array	["7586126.44","24653375.86"]	2	0	2	3,5
+36	006	extract	json_array	["4881245.42","100"]	2	0	2	3,7
+37	006	extract	number	30650191.7	1	0	1	3
+38	006	extract	json_array	["4881245.42","25768946.28"]	2	0	2	3,4
+39	006	thinking	number	7969762.03	1	1	0	0
+40	006	thinking	number	7969762.03	1	1	0	0
+41	006	thinking	number	-27003325.59	1	1	0	0
+42	006	thinking	json_array	["单项计提坏账准备的应收账款","按组合计提坏账准备的应收账款"]	2	0	2	3,3
+44	006	extract	json_array	["新疆蓝海新能源有限公司","新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]	4	0	0	1,1,1,1
+45	006	extract	number	1987509.8	1	0	1	2
+46	006	extract	number	7586126.44	1	0	1	3
+47	006	thinking	string	新疆蓝海新能源有限公司	1	0	0	1
+48	006	thinking	number	57.94	1	1	0	0
+49	006	thinking	number	2321245.42	1	1	0	0
+50	006	thinking	json_array	["新疆海联三邦投资有限公司","昌吉市御足堂康体有限公司","昌吉市金海快捷宾馆"]	3	0	0	1,1,1
+52	007	thinking	number	79954740.25	1	1	0	0
+53	007	thinking	number	386382973.78	1	1	0	0
+54	007	thinking	string	管网设备	1	0	0	1
+55	007	thinking	number	120704863.24	1	0	1	2
+56	007	thinking	number	5	1	1	0	0
+57	007	extract	json_array	["311640136.81","1502429632.12","802815549.18","33551089.51","24711347.91"]	5	0	0	1,1,1,1,1
+58	007	extract	json_array	["81371.67","1876349.13","1767848.19"]	3	0	1	1,2,1
+59	007	extract	json_array	1876349.13	1	0	1	2
+60	008	extract	json_array	["新疆东方环宇投资（集团）有限公司","昌吉环宅世纪城房地产开发有限公司","昌吉市德声房地产经纪有限公司"]	3	0	1	1,1,3
+61	008	extract	json_array	["房屋","房屋","房屋"]	3	0	3	3,3,3
+62	008	extract	number	92197.53	1	0	0	1
+63	008	关键管理人员薪酬本期发生额和上期发生额分别是多少？	json_array	["5130725.03","6087088.05"]	2	0	0	1,1
+64	008	thinking	number	956363.02	1	1	0	0
+65	008	thinking	number	3	1	1	0	0
+66	008	thinking	string	昌吉市德声房地产经纪有限公司	1	0	1	3
+67	008	extract	number	140330.21	1	0	1	2
+68	008	extract	number	28066.04	1	0	0	1
+69	008	thinking	number	2	1	1	0	0
+70	008	thinking	number	105000	1	1	0	0
+71	010	thinking	string	晚间休息	1	0	0	1
+72	010	extract	string	机会发现	1	0	0	1
+73	010	extract	string	产品开发推进；完成可运行版本；成果：产品原型v2.0	1	0	0	1
+74	010	thinking	number	30	1	1	0	0
+75	010	extract	json_array	["发布成果与成长","家长结营交接"]	2	2	0	0,0
+76	010	extract	string	产品原型v1.0	1	1	0	0
+77	010	extract	string	Day 6	1	0	0	1
+78	010	thinking	number	120	1	1	0	0
+79	010	thinking	number	0.5	1	1	0	0
+80	010	thinking	string	晚间休息	1	0	0	1
+81	010	thinking	number	4	1	1	0	0
+82	010	thinking	json_array	["Day 2","Day 4","Day 5"]	3	0	0	1,1,1
+83	010	thinking	json_array	["Day 1","Day 3","Day 4","Day 5","Day 6"]	5	0	0	1,1,1,1,1
+84	010	thinking	number	6	1	1	0	0
+85	010	extract	string	迭代与表达	1	0	0	1
+86	010	extract	string	路演与成果	1	0	0	1
+87	010	extract	string	AI应用商业探索；PBI+实地走访获取真实用户反馈；BP模块：Problem	1	0	0	1
+88	010	extract	string	BP模块：Business	1	1	0	0
+89	010	extract	json_array	["用户验证实验","基于数据分析"]	2	2	0	0,0
+90	010	extract	json_array	["发布成果与成长","家长结营交接"]	2	2	0	0,0
+91	010	thinking	number	120	1	1	0	0
+92	010	thinking	number	90	1	1	0	0
+93	010	thinking	json_array	["Day 2","Day 4","Day 5"]	3	0	0	1,1,1
+94	010	thinking	json_array	["Day 1","Day 3","Day 4","Day 5","Day 6"]	5	0	0	1,1,1,1,1
+95	010	extract	string	开发方案+技术路径	1	1	0	0
+96	010	extract	string	成果：产品原型v2.0	1	1	0	0
+97	010	thinking	number	4	1	1	0	0
+98	010	thinking	json_array	["Day 2","Day 3","Day 5"]	3	0	0	1,1,1
+99	011	extract	string	Course Outline	1	1	0	0
+100	011	extract	string	中英文双语	1	1	0	0
+101	011	thinking	number	6	1	1	0	0
+102	011	extract	string	课程代码（Course Code）	1	0	0	1
+103	011	extract	string	学分（Credits）	1	0	0	1
+104	011	extract	string	trial	1	0	0	1
+105	011	extract	number	3	1	0	0	1
+106	011	extract	string	生物信息学算法原理/Algorithms in computational biology	1	1	0	0
+107	011	extract	string	培养计划课程	1	0	0	1
+108	011	thinking	json_array	["双语/全英文（Chinese or English）","生命科学技术学院（School of Life Sciences and Biotechnology）","概率统计（Probability and Statistics）","韦朝春"]	4	0	0	1,1,1,1
+109	012	extract	string	(B) Co- Scholastic Achievement	1	1	0	0
+110	012	extract	string	英文	1	1	0	0
+111	012	thinking	number	3	1	0	1	2
+112	012	extract	string	序号	1	1	0	0
+113	012	extract	string	证书要求	1	1	0	0
+114	012	extract	string	Representing National/SGFI in Sports and Games	1	0	0	1
+115	012	extract	string	Attach copy of certificate	1	0	1	9
+116	012	extract	string	NCC 'C' / 'B' / 'A' Certificate	1	0	0	1
+117	012	extract	string	Art/Music/Literature	1	1	0	0
+118	012	thinking	json_array	["3","Chemistry、Biology、Zoology","History、Geography","Yes"]	4	3	1	2,0,0,0
+119	013	extract	string	Air conditioner specification	1	1	0	0
+120	013	extract	string	阿拉伯语+英语	1	1	0	0
+121	013	extract	number	5	1	1	0	0
+122	013	extract	string	Item No	1	0	0	1
+123	013	extract	string	Each	1	0	0	1
+124	013	extract	string	Air condition 2 ton	1	0	0	1
+125	013	extract	string	Each	1	0	0	1
+126	013	thinking	string	No	1	1	0	0
+127	013	extract	string	Rotary	1	0	0	1
+128	013	thinking	json_array	["AC≥ (220)V/(50)Hz","Available","N/A","Compressor (5) Year.  Other parts: ≥ (2) Year"]	4	2	0	1,1,0,0
+129	014	extract	string	Lot No.1 sewing and ironing machines	1	1	0	0
+130	014	extract	string	阿拉伯语+英语	1	1	0	0
+131	014	extract	number	2	1	0	0	1
+132	014	extract	string	Stitch type	1	0	0	1
+133	014	extract	string	Lock stitch	1	0	0	1
+134	014	extract	number	200	1	1	0	0
+135	014	extract	number	150	1	1	0	0
+136	014	extract	number	50	1	1	0	0
+137	014	extract	number	100	1	1	0	0
+138	014	thinking	json_array	["Drop feed","≥ 5 mm","2 year","≥ 1800 spm"]	4	1	0	1,1,1,0
+139	015	extract	string	Circular Coil and Electric Fan	1	1	0	0
+140	015	extract	string	英语	1	1	0	0
+141	015	extract	number	2	1	1	0	0
+142	015	extract	string	No. Of Turns	1	0	0	1
+143	015	extract	string	Component & Specification	1	0	1	3
+144	015	extract	string	Circular Coil	1	1	0	0
+145	015	extract	string	Conical Conductor	1	1	0	0
+146	015	thinking	number	12	1	1	0	0
+147	015	thinking	string	No	1	1	0	0
+148	015	thinking	json_array	["N/A","37","Yes","Yes"]	4	4	0	0,0,0,0
+149	016	extract	string	Photoelectric and Leads Set	1	1	0	0
+150	016	extract	string	英语	1	1	0	0
+151	016	extract	number	2	1	1	0	0
+152	016	extract	string	Component	1	1	0	0
+153	016	extract	string	Specification	1	1	0	0
+154	016	extract	string	Photoelectric effect apparatus with solar cell	1	1	0	0
+155	016	extract	string	Leads Set (Banana)	1	1	0	0
+156	016	extract	string	["Banana plugs.","Flexible leads.","Double (PVC) covered."]	3	0	0	1,1,1
+157	016	extract	string	Copper.	1	0	0	1
+158	016	thinking	json_array	["pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	4	4	0	0,0,0,0
+159	017	extract	string	Overall Rankings by District	1	1	0	0
+160	017	extract	string	英语	1	1	0	0
+161	017	extract	number	5	1	0	1	2
+162	017	extract	string	Ranking	1	0	1	2
+163	017	extract	string	CC?	1	0	1	2
+164	017	extract	string	Cal State Fullerton	1	0	0	1
+165	017	extract	string	University of Nevada Las Vegas	1	0	0	1
+166	017	extract	string	CSU Chico	1	0	0	1
+167	017	extract	string	Weber State University	1	0	0	1
+168	017	thinking	json_array	["Idaho State University","313","250","Page 13"]	4	1	0	1,1,1,0
+169	018	extract	string	ART. 03.- DATOS DE CONSUMO ESTIMADOS	1	1	0	0
+170	018	extract	string	Spanish	1	1	0	0
+171	018	extract	number	3	1	1	0	0
+172	018	extract	string	Partida	1	0	0	1
+173	018	extract	string	Consumo	1	0	0	1
+174	018	extract	number	10200	1	0	0	1
+175	018	extract	number	16000	1	0	0	1
+176	018	extract	number	10000	1	0	1	3
+177	018	extract	number	2	1	1	0	0
+178	018	thinking	json_array	["Teatro Principal","Servicios generales","5","PCT gasóleo C"]	4	2	1	2,1,0,0
+179	019	extract	string	2.1. Santechnikos itaisai	1	1	0	0
+180	019	extract	string	Lithuanian	1	1	0	0
+181	019	extract	number	3	1	0	1	3
+182	019	extract	string	Nr.	1	0	1	3
+183	019	extract	string	Vandens srautas [l/min.]	1	0	1	2
+184	019	extract	string	Virtuvės čiaupai	1	0	0	1
+185	019	extract	number	8	1	1	0	0
+186	019	extract	string	Virtuvės kriauklės čiaupai	1	0	1	2
+187	019	extract	number	2	1	0	1	3
+188	019	thinking	json_array	["Virtuvės kriauklės čiaupai","6","l/min.","3"]	4	2	2	2,0,0,3
+189	020	extract	string	Program 1.1: Food regulatory activity and services to the Minister and Parliament	1	0	0	1
+190	020	extract	string	English	1	1	0	0
+191	020	extract	number	6	1	1	0	0
+192	020	extract	string	Program 1.1: Food regulatory activity and services to the Minister and Parliament	1	0	0	1
+193	020	extract	string	2015-16 Forward year 3	1	0	0	1
+194	020	extract	number	22429	1	0	1	2
+195	020	extract	number	21572	1	0	1	2
+196	020	extract	number	0	1	1	0	0
+197	020	extract	number	2169	1	0	1	3
+198	020	thinking	json_array	["129","129","$'000","5"]	4	1	3	2,2,5,0
+199	021	extract	string	Material composition limits	1	1	0	0
+200	021	extract	string	English	1	1	0	0
+201	021	extract	number	3	1	1	0	0
+202	021	extract	string	Material	1	0	0	1
+203	021	extract	string	Si%	1	0	0	1
+204	021	extract	string	≤0.3	1	0	0	1
+205	021	extract	string	≤0.6	1	0	0	1
+206	021	extract	string	≤0.08	1	0	0	1
+207	021	extract	string	0.38-0.48	1	0	0	1
+208	021	thinking	json_array	["0.22","0.45","8","16"]	4	2	0	1,1,0,0
+209	022	extract	string	Statement of financial position	1	1	0	0
+210	022	extract	string	English	1	1	0	0
+211	022	extract	number	6	1	1	0	0
+212	022	extract	string	ASSETS	1	0	0	1
+213	022	extract	string	Forward estimate 2015-16	1	0	0	1
+214	022	extract	number	12884	1	0	0	1
+215	022	extract	number	13178	1	0	1	4
+216	022	extract	number	7615	1	0	1	4
+217	022	extract	number	5563	1	0	1	10
+218	022	thinking	json_array	["2806","6485","5735","5"]	4	1	1	1,4,1,0
+219	023	thinking	number	36.6	1	0	0	1
+220	023	extract	string	英文	1	1	0	0
+221	023	extract	number	9	1	0	1	2
+222	023	extract	string	Areas	1	0	0	1
+223	023	extract	string	aOR (95% CI)‡	1	0	0	1
+224	023	extract	number	4992	1	0	0	1
+225	023	extract	number	20827	1	0	0	1
+226	023	extract	number	5045	1	0	0	1
+227	023	extract	number	10189	1	0	0	1
+228	023	thinking	json_array	["2175","3418","34.7","21"]	4	0	1	1,1,1,2
+229	024	extract	string	Services performed	1	0	0	1
+230	024	extract	string	英文	1	1	0	0
+231	024	extract	number	7	1	0	1	2
+232	024	extract	string	Services Performed	1	0	0	1
+233	024	extract	string	Total	1	0	1	2
+234	024	extract	number	236	1	0	0	1
+235	024	extract	number	65	1	0	0	1
+236	024	extract	string	51%	1	0	0	1
+237	024	extract	number	61	1	0	1	2
+238	024	thinking	json_array	["20","2","10","2"]	4	0	2	1,2,1,2
+239	025	extract	json_array	["297","300"]	2	0	0	1,1
+240	025	extract	string	36	1	0	0	1
+242	025	extract	json_array	["9","7","8","14","17","16"]	6	0	4	4,3,3,2,1,1
+243	025	extract	json_array	["Once a year or annually","Never"]	2	0	0	1,1
+244	025	extract	json_array	["Never","33"]	2	0	0	1,1
+245	025	extract	json_array	["Once every two years","Once every three years"]	2	0	0	1,1
+246	025	extract	string	Small Commercial Customers	1	0	0	1
+247	025	thinking	number	597	1	1	0	0
+248	025	thinking	json_array	["Once every two years","Once every three years","Once every four years or less frequently","Don’t know/Refused"]	4	0	0	1,1,1,1
+249	026	extract	json_array	["3","1"]	2	0	2	5,13
+250	026	extract	string	英文	1	1	0	0
+251	026	extract	number	8	1	0	1	2
+252	026	extract	string	Target	1	0	0	1
+253	026	extract	string	YTD	1	0	0	1
+254	026	extract	number	11	1	0	0	1
+255	026	extract	number	30	1	0	0	1
+256	026	extract	number	12	1	0	0	1
+257	026	extract	number	8	1	0	1	2
+258	026	thinking	json_array	["1","51","4","14"]	4	0	2	13,1,3,1
+260	027	extract	string	中英混合	1	1	0	0
+261	027	extract	number	8	1	1	0	0
+262	027	extract	string	GLM-OCR	1	0	0	1
+263	027	extract	string	GPT-5.2-2025-12-11	1	0	0	1
+264	027	extract	number	94.6	1	0	0	1
+265	027	extract	number	94	1	0	0	1
+266	027	extract	number	96.5	1	0	0	1
+267	027	extract	number	85.2	1	0	0	1
+268	027	thinking	json_array	["86","93.7","86.1","GLM-OCR"]	4	1	0	0,1,1,1
+269	028	extract	string	20  -20  学期第 学期课程表	1	1	0	0
+270	028	extract	string	中文为主，含少量英文	1	1	0	0
+271	028	extract	number	6	1	1	0	0
+272	028	extract	string	时间	1	0	0	1
+273	028	extract	string	星期五	1	0	0	1
+274	028	extract	string	计算机网络工程	1	1	0	0
+275	028	extract	string	计算机网络技术	1	1	0	0
+276	028	extract	string	XX网络1班	1	1	0	0
+277	028	extract	string	windows网络服务搭建配置与管理(1-15周)	1	0	1	4
+278	028	thinking	json_array	["大学生心理健康教育(1-4周)","网络设备及应用(1-16周)","5"]	3	1	2	2,8,0
+279	029	extract	number	3	1	0	1	2
+280	029	extract	string	挪威语	1	1	0	0
+281	029	extract	number	3	1	0	1	2
+282	029	extract	string	Fag	1	0	0	1
+283	029	extract	string	Antall grupper	1	0	1	2
+284	029	extract	number	33	1	0	0	1
+285	029	extract	number	60	1	0	0	1
+286	029	extract	number	61	1	0	0	1
+287	029	extract	number	10	1	0	0	1
+288	029	thinking	json_array	["0","11","21","Sosiologi og sosialentr."]	4	0	1	1,1,2,1
+289	030	extract	string	Povinnosti výrobcu	1	0	0	1
+290	030	extract	string	斯洛伐克语	1	1	0	0
+291	030	extract	number	3	1	0	0	1
+292	030	extract	string	Povinnosti výrobcu	1	0	0	1
+293	030	extract	string	Komentár	1	0	0	1
+294	030	extract	number	9	1	1	0	0
+295	030	extract	string	vrátiť	1	1	0	0
+296	030	extract	string	predložiť	1	1	0	0
+297	030	extract	string	najneskôr 30 dní pred uvedením zariadenia výrobcu elektriny do prevádzky	1	1	0	0
+298	030	thinking	json_array	["15. apríla","15. augustu","31.12.","Prislúchajúci právny predpis"]	4	3	0	0,0,0,1
+299	031	extract	string	Grupo Especial – Carnaval 2016.2 - Sábado	1	0	0	1
+300	031	extract	string	葡萄牙语	1	1	0	0
+301	031	extract	number	3	1	1	0	0
+302	031	extract	string	Agremiação	1	0	0	1
+303	031	extract	string	Notas por Extenso	1	0	0	1
+304	031	extract	number	9.3	1	1	0	0
+305	031	extract	number	9.4	1	1	0	0
+306	031	extract	number	10	1	0	1	3
+307	031	extract	number	10	1	0	1	3
+308	031	thinking	json_array	["10","3","10","9.3"]	4	2	2	3,0,3,0
+309	032	extract	string	Excel测试成绩单	1	1	0	0
+310	032	extract	string	简体中文	1	1	0	0
+311	032	extract	number	5	1	1	0	0
+312	032	extract	string	编号	1	0	0	1
+313	032	extract	string	分数	1	0	0	1
+314	032	extract	string	江凤	1	0	0	1
+315	032	extract	number	91	1	0	0	1
+316	032	extract	number	93	1	0	0	1
+317	032	extract	string	江凤	1	0	0	1
+318	032	thinking	json_array	["70","黄小云","82","11"]	4	1	0	1,1,1,0
+319	033	extract	number	116.03	1	1	0	0
+320	033	extract	string	简体中文	1	1	0	0
+321	033	extract	number	2	1	1	0	0
+322	033	extract	string	权利人	1	0	0	1
+323	033	extract	string	权利其他状况	1	0	0	1
+324	033	extract	string	共同共有	1	0	0	1
+325	033	extract	string	国有建设用地使用权/房屋所有权	1	0	0	1
+326	033	extract	string	出让/商品房	1	0	0	1
+327	033	extract	string	城镇住宅用地/成套住宅	1	0	0	1
+328	033	thinking	json_array	["46768.6㎡","116.03㎡","2077年08月31日止","纵向"]	4	3	0	0,0,1,0
+329	034	extract	string	员工信息表	1	1	0	0
+330	034	extract	string	简体中文	1	1	0	0
+331	034	extract	number	5	1	0	1	3
+332	034	extract	string	姓名	1	0	1	2
+333	034	extract	string	姓名拼音	1	0	0	1
+334	034	extract	string	王嵩	1	0	0	1
+335	034	extract	string	WS WANG SONG	1	0	0	1
+336	034	extract	string	男	1	0	0	1
+337	034	extract	string	2000-04-03	1	0	0	1
+338	034	thinking	json_array	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司","5"]	4	0	2	1,1,2,3
+339	035	thinking	string	Quarkdown	1	0	0	1
+340	035	extract	string	英文	1	1	0	0
+341	035	extract	number	6	1	1	0	0
+342	035	extract	string	Concise and readable	1	0	0	1
+343	035	extract	string	MDX	1	0	0	1
+344	035	extract	number	4	1	1	0	0
+345	035	extract	string	["AsciiDoc","MDX"]	2	0	0	1,1
+346	035	extract	string	Partial	1	0	0	1
+347	035	extract	string	Experimental	1	0	0	1
+348	035	thinking	json_array	["Third-party","HTML, PDF, TXT","HTML, PDF, ePub","HTML"]	4	0	1	2,1,1,1
+349	036	extract	string	NINGBO	1	1	0	0
+350	036	extract	string	简体中文	1	1	0	0
+351	036	extract	number	8	1	1	0	0
+352	036	extract	string	境内发货人	1	0	0	1
+353	036	extract	string	备案号	1	0	0	1
+354	036	extract	number	121.75	1	1	0	0
+355	036	extract	string	是	1	1	0	0
+356	036	extract	string	否	1	1	0	0
+357	036	extract	string	8539500000	1	0	0	1
+358	036	thinking	json_array	["是","是","否","是"]	4	4	0	0,0,0,0
+359	037	extract	string	课程表	1	1	0	0
+360	037	extract	string	简体中文	1	1	0	0
+361	037	extract	number	7	1	1	0	0
+362	037	extract	string	上午	1	0	0	1
+363	037	extract	string	星期五	1	0	0	1
+364	037	extract	string	班会	1	0	0	1
+365	037	extract	string	语文	1	0	1	8
+366	037	extract	string	数学	1	0	1	6
+367	037	extract	string	体育	1	0	1	3
+368	037	thinking	json_array	["数学","音乐","5","2"]	4	2	1	6,1,0,0
+369	038	extract	string	Initial dye concentration (mg L⁻¹)	1	0	1	2
+370	038	extract	string	英文	1	1	0	0
+371	038	extract	number	6	1	0	1	4
+372	038	extract	string	Factor	1	0	0	1
+373	038	extract	string	Levels	1	0	0	1
+374	038	extract	string	["25","30","35"]	3	0	3	4,2,2
+375	038	extract	string	["4","6","8"]	3	0	3	8,4,4
+376	038	extract	string	["4","6","8"]	3	0	3	8,4,4
+377	038	extract	string	["50","100","150"]	3	0	3	4,2,2
+378	038	thinking	json_array	["8.635","84.172","Coded name","4"]	4	0	3	2,2,1,4
+379	039	extract	string	No	1	1	0	0
+380	039	extract	string	英文	1	1	0	0
+381	039	extract	number	6	1	1	0	0
+382	039	extract	string	Variable	1	0	0	1
+383	039	extract	string	Utility decrement associated with moderate AD health state	1	0	0	1
+384	039	extract	string	-0.0014	1	0	0	1
+385	039	extract	number	0.017	1	0	0	1
+386	039	extract	number	0.0999	1	0	0	1
+387	039	extract	string	Income: $80 K and +	1	0	0	1
+388	039	thinking	json_array	["0.1028","0.0877"]	2	0	0	1,1
+389	040	extract	number	132	1	0	0	1
+390	040	extract	string	英文	1	1	0	0
+391	040	extract	number	6	1	1	0	0
+392	040	extract	string	Control N = 938 N	1	0	0	1
+393	040	extract	string	P	1	0	1	2
+394	040	extract	number	938	1	1	0	0
+395	040	extract	number	962	1	1	0	0
+396	040	extract	number	343	1	0	0	1
+397	040	extract	number	363	1	0	0	1
+398	040	thinking	json_array	["14.1","18","54.5","55.1"]	4	0	0	1,1,1,1
+399	041	extract	string	A	1	0	1	4
+400	041	extract	string	英文	1	1	0	0
+401	041	extract	number	8	1	1	0	0
+402	041	extract	string	Subjects	1	0	1	2
+403	041	extract	string	Maximum force (N)	1	0	0	1
+404	041	extract	string	142.877±6.584	1	0	0	1
+405	041	extract	string	131.852±10.934	1	0	0	1
+406	041	extract	string	592.178±95.362	1	0	0	1
+407	041	extract	string	270.869±70.830	1	0	0	1
+408	041	thinking	json_array	["213.564±45.475","2","3","4"]	4	3	1	2,0,0,0
+409	043	extract	json_array	["应用广度","应用深度"]	2	0	0	1,1
+410	043	extract	string	中文	1	1	0	0
+411	043	extract	number	3	1	1	0	0
+412	043	extract	string	分类	1	0	0	1
+413	043	extract	string	二级	1	0	0	1
+414	043	extract	number	6	1	1	0	0
+415	043	extract	string	["模型能力","工具平台能力","开放性"]	3	0	0	1,1,1
+416	043	extract	string	应用广度	1	0	0	1
+417	043	extract	string	应用生态	1	0	0	1
+418	043	thinking	json_array	["功能丰富度","对用户数据隐私保护、数据安全措施","已覆盖的行业数"]	3	0	0	1,1,1
+419	044	extract	string	中标项目表	1	1	0	0
+420	044	extract	string	中文	1	1	0	0
+421	044	extract	number	7	1	1	0	0
+422	044	extract	string	标段（包）编号	1	0	0	1
+423	044	extract	string	合同签订时间	1	0	0	1
+424	044	extract	string	A3304810620000488001001	1	0	0	1
+425	044	extract	string	新昌县水利水电局2023-2024年度小额（水利）工程	1	0	0	1
+426	044	extract	string	浙江前卫建设有限公司	1	0	0	1
+427	044	extract	string	新昌县佳泰市政园林建设有限公司	1	0	0	1
+428	044	thinking	json_array	["10.41%","合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定","王永平","2023年4月12日"]	4	0	0	1,1,1,1
+429	045	extract	string	FinTabNet and PubTabNet results	1	1	0	0
+430	045	extract	string	英文	1	1	0	0
+431	045	extract	number	4	1	1	0	0
+432	045	extract	string	Methods	1	0	0	1
+433	045	extract	string	TEDS	1	0	0	1
+434	045	extract	number	98.63	1	0	0	1
+435	045	extract	number	98.21	1	0	0	1
+436	045	extract	number	90.1	1	0	0	1
+437	045	extract	number	95.1	1	0	0	1
+438	045	thinking	json_array	["96.31","97.5","PTN","2"]	4	2	1	1,0,12,0
+439	046	extract	string	上海工业园区88号	1	0	0	1
+440	046	extract	string	中英双语	1	1	0	0
+441	046	extract	number	6	1	1	0	0
+442	046	extract	string	Vehicle department 用车部门	1	0	0	1
+443	046	extract	string	Number of passengers 乘车人数	1	0	0	1
+444	046	extract	string	合合信息	1	0	0	1
+445	046	extract	string	2020年5月20日	1	0	0	1
+446	046	extract	string	14人	1	0	0	1
+447	046	extract	string	上海静安区市北 · 云立方A座	1	0	0	1
+448	046	thinking	json_array	["021-88888888","公务出行","沪M888888","合小安"]	4	1	0	1,0,1,1
+449	047	thinking	number	4	1	1	0	0
+450	047	extract	string	中文	1	1	0	0
+451	047	extract	number	9	1	1	0	0
+452	047	extract	string	姓名	1	0	0	1
+453	047	extract	string	出生日期	1	0	0	1
+454	047	extract	string	雅资	1	0	0	1
+455	047	extract	string	男	1	0	0	1
+456	047	extract	string	1992.5	1	0	0	1
+457	047	extract	string	湖北	1	0	0	1
+458	047	thinking	json_array	["专科","三峡大学","1534914xxxx","园林设计师"]	4	0	1	1,2,1,1
+460	048	extract	string	中文	1	1	0	0
+461	048	extract	number	3	1	1	0	0
+462	048	extract	string	项目	1	0	0	1
+463	048	extract	string	年初余额	1	0	0	1
+464	048	extract	number	5288011738.39	1	0	0	1
+465	048	extract	number	2629981089.49	1	0	0	1
+466	048	extract	number	389409537.65	1	0	0	1
+467	048	extract	number	509510514.92	1	0	0	1
+468	048	thinking	json_array	["7059703916","4428852485.11","11211345599.37","344034065.45"]	4	0	0	1,1,1,1
+469	049	extract	string	商品名称	1	0	0	1
+470	049	extract	string	中文为主，含英文	1	1	0	0
+471	049	extract	number	6	1	1	0	0
+472	049	extract	string	商品名称	1	0	0	1
+473	049	extract	string	注意事项	1	0	0	1
+474	049	extract	string	耐克	1	0	0	1
+475	049	extract	string	聚酯纤维	1	0	0	1
+476	049	extract	string	中国 829510 -678	1	0	0	1
+477	049	extract	string	印尼 829509 -678	1	0	0	1
+478	049	thinking	json_array	["冷水机洗","77","95","175-185"]	4	0	0	1,1,1,1
+479	051	extract	string	["特殊关系确认：否","价格影响确认：否","支付特许权使用费确认：否","自报自缴："]	4	0	0	1,1,1,1
+480	051	extract	string	简体中文为主，含英文和数字	1	1	0	0
+481	051	extract	number	9	1	1	0	0
+482	051	extract	string	境外收货人	1	0	0	1
+483	051	extract	string	杂费	1	0	0	1
+484	051	extract	string	是，页面左上角含海关关徽图标，无二维码	1	1	0	0
+485	051	extract	string	Yes	1	1	0	0
+486	051	extract	string	No	1	1	0	0
+487	051	extract	string	Yes	1	1	0	0
+488	051	thinking	json_array	["No","Yes","Yes"]	3	3	0	0,0,0
+489	052	extract	json_array	["注塑机MA3200ⅡS/1700","注塑机MA860/260G"]	2	0	0	1,1
+490	052	extract	string	简体中文为主，夹带英文与数字	1	1	0	0
+491	052	extract	number	9	1	1	0	0
+492	052	extract	string	项号	1	0	0	1
+493	052	extract	string	征免	1	0	0	1
+494	052	extract	string	Yes	1	1	0	0
+495	052	extract	string	No	1	1	0	0
+496	052	extract	string	Yes	1	1	0	0
+497	052	extract	string	Yes	1	1	0	0
+498	052	thinking	json_array	["Yes","Yes","Yes","No"]	4	4	0	0,0,0,0
+499	053	extract	string	Nutrition Facts	1	0	0	1
+500	053	extract	string	英文	1	1	0	0
+501	053	extract	number	2	1	1	0	0
+502	053	extract	string	Serving Size	1	0	0	1
+503	053	extract	string	% Daily Value	1	0	0	1
+504	053	extract	string	About 1/4 cup (7g)	1	0	0	1
+505	053	extract	string	About 4	1	0	0	1
+506	053	extract	number	25	1	0	0	1
+507	053	extract	string	0g	1	0	1	3
+508	053	thinking	json_array	["0mg","6g","4g","0g"]	4	0	1	1,1,1,3
+509	054	extract	string	Voeding / Nutrition	1	1	0	0
+510	054	extract	string	荷兰语和法语	1	1	0	0
+511	054	extract	number	4	1	0	0	1
+512	054	extract	string	Gemiddelde waarden per: Valeurs moyennes pour :	1	0	0	1
+513	054	extract	string	% RI* % AR**	1	0	0	1
+514	054	extract	string	255 kJ 60 kcal	1	0	0	1
+515	054	extract	string	319 kJ 75 kcal	1	0	0	1
+516	054	extract	string	0 g	1	0	1	6
+517	054	extract	string	3,5 g	1	0	1	2
+518	054	thinking	json_array	["4,4 g","12 g","14 g","0,11 g"]	4	0	1	2,1,1,1
+519	055	extract	string	套餐表	1	1	0	0
+520	055	extract	string	中文为主，夹带英文/型号与单位	1	1	0	0
+521	055	extract	number	13	1	1	0	0
+522	055	extract	string	套餐	1	0	0	1
+523	055	extract	string	活动价	1	0	0	1
+524	055	extract	string	官方标配(原封)	1	0	0	1
+525	055	extract	string	是	1	1	0	0
+526	055	extract	string	是	1	1	0	0
+527	055	extract	string	是	1	1	0	0
+528	055	thinking	json_array	["399","79999","是","3"]	4	2	1	1,2,0,0
+529	056	extract	string	6个	1	1	0	0
+530	056	extract	string	中文为主，夹带英文术语	1	1	0	0
+531	056	extract	number	7	1	1	0	0
+532	056	extract	string	Day 1 机会发现	1	0	0	1
+533	056	extract	string	Day 6 / 路演与成果	1	0	0	1
+534	056	extract	number	6	1	1	0	0
+535	056	extract	string	是	1	1	0	0
+536	056	extract	string	是	1	1	0	0
+537	056	extract	string	是	1	1	0	0
+538	056	thinking	json_array	["是","是","是","22:00"]	4	3	0	0,0,0,1
+539	057	extract	string	芯片公司这么挣钱，员工能拿到多少？	1	1	0	0
+540	057	extract	string	中文为主，夹带英文/外文	1	1	0	0
+541	057	extract	number	5	1	1	0	0
+542	057	extract	string	CEO 总薪酬	1	0	0	1
+543	057	extract	string	人均奖金	1	0	0	1
+544	057	extract	string	万美元	1	1	0	0
+545	057	extract	number	30.1	1	0	0	1
+546	057	extract	number	4986.6	1	0	0	1
+547	057	extract	number	1.8	1	0	0	1
+548	057	thinking	json_array	["3.6","47.7","39.3","5"]	4	1	0	1,1,1,0
+550	058	extract	json_array	["MoE","MoE","MoE"]	3	0	3	3,3,3
+551	058	extract	string	1.6T	1	0	0	1
+552	058	extract	json_array	["80.1","82.6","83.1"]	3	0	0	1,1,1
+553	058	extract	number	73.5	1	0	0	1
+554	058	extract	json_array	["62.8","69.5","76.8"]	3	0	0	1,1,1
+555	058	extract	number	44.7	1	0	0	1
+556	058	thinking	number	8	1	0	1	2
+557	058	thinking	string	DeepSeek-V4-Pro Base	1	0	0	1
+558	058	thinking	number	183.9	1	1	0	0
+560	059	extract	json_array	["46.2","45.3","75.6","36.9","38.1","57.9"]	6	0	0	1,1,1,1,1,1
+561	059	extract	number	3206	1	0	0	1
+562	059	extract	number	90.2	1	0	0	1
+563	059	extract	number	75.1	1	0	0	1
+564	059	extract	number	1619	1	0	0	1
+565	059	extract	number	40.7	1	0	0	1
+566	059	thinking	number	4.2	1	1	0	0
+567	059	thinking	number	60.9	1	0	0	1
+568	059	thinking	number	82.8	1	1	0	0
+570	060	extract	json_array	["869","536","159","174"]	4	0	0	1,1,1,1
+571	060	extract	number	16.2	1	0	0	1
+572	060	extract	number	10453	1	0	0	1
+573	060	extract	number	289	1	0	0	1
+574	060	extract	number	28.5	1	0	0	1
+575	060	extract	number	61.5	1	0	0	1
+576	060	thinking	number	377	1	1	0	0
+577	060	thinking	number	218	1	1	0	0
+578	060	thinking	number	368	1	1	0	0
+580	061	extract	json_array	["11","Subtotal (小计)","1349","879","436","34","65.16","32.32","2.52"]	9	0	3	2,6,1,1,1,4,1,1,1
+581	061	extract	number	73.29	1	0	0	1
+582	061	extract	number	98	1	0	0	1
+583	061	extract	number	68	1	0	0	1
+584	061	extract	number	40	1	0	0	1
+585	061	extract	number	3170	1	0	0	1
+586	061	thinking	number	188	1	1	0	0
+587	061	thinking	string	Review (介绍评价)	1	0	1	2
+588	061	thinking	number	642	1	1	0	0
+590	062	extract	number	836	1	0	0	1
+591	062	extract	number	26.67	1	0	0	1
+592	062	extract	json_array	["24","24","0"]	3	0	3	3,3,62
+593	062	extract	number	76.79	1	0	0	1
+594	062	extract	number	52.17	1	0	0	1
+595	062	extract	json_array	["4","2","0"]	3	0	3	6,6,62
+596	062	thinking	number	515	1	1	0	0
+597	062	thinking	string	Lyrics (歌词)	1	0	0	1
+598	062	thinking	number	591	1	1	0	0
+600	063	extract	number	8700	1	0	0	1
+601	063	extract	string	P. radiata	1	0	1	7
+602	063	extract	number	100	1	0	1	2
+603	063	extract	number	0.64	1	0	0	1
+604	063	extract	number	1504	1	0	0	1
+605	063	extract	number	17	1	0	1	3
+606	063	thinking	number	2940	1	1	0	0
+607	063	thinking	string	Lambrechtbos B (SA)	1	0	0	1
+608	063	thinking	number	8673	1	1	0	0
+610	064	extract	number	21	1	0	0	1
+611	064	extract	number	78	1	0	0	1
+612	064	extract	number	100	1	0	1	2
+613	064	extract	string	1388 (+6)	1	0	0	1
+614	064	extract	number	69	1	0	1	2
+615	064	extract	json_array	["32","35"]	2	0	0	1,1
+616	064	thinking	number	-9	1	1	0	0
+617	064	thinking	string	Redhill	1	0	0	1
+618	064	thinking	number	59.5	1	1	0	0
+620	065	extract	number	21021	1	0	0	1
+621	065	extract	number	2764	1	0	0	1
+622	065	extract	number	0.63	1	0	0	1
+623	065	extract	string	15.5%	1	0	0	1
+624	065	extract	number	8.4	1	0	0	1
+625	065	extract	string	6.50 - 7.00 元	1	0	0	1
+626	065	thinking	number	3580	1	1	0	0
+627	065	thinking	number	8163	1	1	0	0
+628	065	thinking	string	2023	1	0	0	1
+630	066	extract	json_array	["21021","22776","24601"]	3	0	0	1,1,1
+631	066	extract	json_array	["220.2","247.7","275.3"]	3	3	0	0,0,0
+632	066	extract	json_array	["44.4%","44.6%","44.6%"]	3	0	3	2,2,2
+633	066	extract	string	22.6%	1	0	0	1
+634	066	extract	string	12.1%	1	0	0	1
+635	066	extract	json_array	["28.5","32.7","36.2"]	3	3	0	0,0,0
+636	066	thinking	number	29.3	1	1	0	0
+637	066	thinking	number	1.1	1	0	0	1
+638	066	thinking	number	81.6	1	1	0	0
+640	067	extract	number	39270	1	0	1	2
+641	067	extract	number	21021	1	0	0	1
+642	067	extract	number	4897	1	0	0	1
+643	067	extract	number	2155	1	0	1	2
+644	067	extract	number	22388	1	0	0	1
+645	067	extract	number	16050	1	0	0	1
+646	067	thinking	number	16882	1	1	0	0
+647	067	thinking	number	3580	1	1	0	0
+648	067	thinking	number	13270	1	1	0	0
+650	068	extract	number	81.6	1	0	1	2
+651	068	extract	number	71.2	1	0	0	1
+652	068	extract	number	92.3	1	0	0	1
+653	068	extract	number	52.6	1	0	0	1
+654	068	extract	number	49.9	1	0	0	1
+655	068	extract	number	73.1	1	0	1	2
+656	068	thinking	number	1.4	1	1	0	0
+657	068	thinking	string	TABLEFORMERLARGE inter-sqa	1	0	0	1
+658	068	thinking	number	17.4	1	1	0	0
+660	069	extract	number	61.1	1	0	0	1
+661	069	extract	number	66.7	1	0	1	2
+662	069	extract	string	15.1%	1	0	0	1
+663	069	extract	number	75.9	1	0	0	1
+664	069	extract	number	61	1	0	0	1
+665	069	extract	string	0.1%	1	0	1	3
+666	069	thinking	number	6.3	1	1	0	0
+667	069	thinking	string	TAPASLARGE	1	0	0	1
+668	069	thinking	number	0.1	1	0	1	3
+670	070	extract	string	GeForce GTX 680	1	0	0	1
+671	070	extract	number	5.55	1	0	0	1
+672	070	extract	number	46	1	0	0	1
+673	070	extract	number	194.8	1	0	0	1
+674	070	extract	string	Quadro FX 5800	1	0	0	1
+675	070	extract	number	9.82	1	0	0	1
+676	070	thinking	number	157.8	1	1	0	0
+677	070	thinking	string	Our Method	1	0	0	1
+678	070	thinking	number	5.35	1	1	0	0
+680	071	extract	string	GB/T 3620.1—2016	1	1	0	0
+681	071	extract	json_array	["0.15","0.1","0.03","0.015","0.15"]	5	0	5	14,38,12,20,14
+682	071	extract	string	4.0~5.5	1	0	0	1
+683	071	extract	string	Ti-8Al-1Mo-1V	1	0	0	1
+684	071	extract	string	4.0~6.0	1	0	1	2
+685	071	extract	string	表1 工业纯钛、α型和近α型钛合金牌号和化学成分	1	1	0	0
+686	071	thinking	number	0.3	1	0	1	24
+687	071	thinking	string	No	1	1	0	0
+688	071	thinking	string	杂质，不大于	1	0	0	1
+690	072	extract	number	2	1	0	1	5
+691	072	extract	string	GB/T 3620.1—2016	1	1	0	0
+692	072	extract	string	表1（续）	1	1	0	0
+693	072	extract	string	表2 β型和近β型钛合金牌号及化学成分	1	1	0	0
+694	072	extract	string	Ti-5Mo-5V-8Cr-3Al	1	0	0	1
+695	072	extract	string	3.0~4.5	1	0	1	3
+696	072	thinking	string	Yes	1	1	0	0
+697	072	thinking	number	4	1	1	0	0
+698	072	thinking	string	TB4	1	0	0	1
+700	073	thinking	number	13	1	0	0	1
+701	073	extract	string	1.6~2.2	1	0	0	1
+702	073	extract	string	TB8	1	0	0	1
+703	073	extract	string	1个	1	1	0	0
+704	073	extract	string	2.5~3.5、2.6~3.4、—、2.5~3.5、3.0~4.0、2.5~3.5、—、—、3.0~4.5、—、3.5~4.5、2.5~3.5、3.5~5.5	1	1	0	0
+705	073	extract	string	8个	1	1	0	0
+706	073	thinking	string	Yes	1	1	0	0
+707	073	thinking	number	4	1	1	0	0
+708	073	thinking	string	Nb	1	0	0	1
+710	074	extract	string	123456789	1	1	0	0
+711	074	extract	string	14 January 2025	1	0	0	1
+712	074	extract	string	Acme Billing Co.	1	1	0	0
+713	074	extract	string	John Smith	1	1	0	0
+714	074	extract	json_array	["1000","0.01","10"]	3	0	0	1,1,1
+715	074	extract	string	$ 118.80	1	0	0	1
+716	074	thinking	number	110	1	0	0	1
+717	074	thinking	number	110	1	0	0	1
+718	074	thinking	number	118.8	1	1	0	0
+720	075	extract	number	100000	1	0	1	8
+721	075	extract	string	$750000	1	0	1	2
+722	075	extract	string	$250000	1	0	1	5
+723	075	extract	string	$3000000	1	0	1	2
+724	075	extract	string	$1000000	1	0	1	6
+725	075	extract	number	888889	1	0	0	1
+726	075	thinking	number	1000000	1	1	0	0
+727	075	thinking	number	9000000	1	1	0	0
+728	075	thinking	number	20000000	1	1	0	0
+730	076	extract	number	900	1	0	1	2
+731	076	extract	number	100	1	0	0	1
+732	076	extract	number	1000	1	0	0	1
+733	076	extract	number	-100	1	1	0	0
+734	076	extract	number	200	1	0	1	2
+735	076	extract	string	15.0%	1	0	0	1
+736	076	thinking	number	900	1	0	1	2
+737	076	thinking	number	-700	1	1	0	0
+738	076	thinking	string	15.0%	1	0	0	1
+740	077	extract	number	7804784	1	0	1	2
+741	077	extract	number	749988	1	0	0	1
+742	077	extract	number	5541352	1	0	0	1
+743	077	extract	number	2.03	1	0	0	1
+744	077	extract	number	1155741	1	0	0	1
+745	077	extract	number	797957	1	0	1	2
+746	077	thinking	number	1602068	1	1	0	0
+747	077	thinking	number	3108513	1	0	0	1
+748	077	thinking	number	3894904	1	1	0	0
+750	078	extract	number	118573	1	0	0	1
+751	078	extract	number	41322	1	0	0	1
+752	078	extract	number	107006	1	0	0	1
+753	078	extract	number	111934	1	0	0	1
+754	078	extract	number	2371	1	0	0	1
+755	078	extract	number	6.15	1	0	0	1
+756	078	thinking	number	4106	1	0	0	1
+757	078	thinking	number	6000	1	1	0	0
+758	078	thinking	number	59280	1	1	0	0
+760	079	extract	number	14557	1	0	0	1
+761	079	extract	number	18434	1	0	0	1
+762	079	extract	number	-7756	1	1	0	0
+763	079	extract	number	-27819	1	1	0	0
+764	079	extract	number	9860	1	0	0	1
+765	079	extract	number	20522	1	0	0	1
+766	079	thinking	number	1188	1	0	0	1
+767	079	thinking	number	1642	1	1	0	0
+768	079	thinking	number	23765	1	1	0	0
+769	080	thinking	number	45	1	1	0	0
+770	080	extract	number	181210	1	0	1	3
+771	080	extract	number	158311	1	0	0	1
+772	080	extract	number	2474	1	0	1	3
+773	080	extract	number	295951	1	0	1	2
+774	080	extract	number	37505	1	0	0	1
+775	080	extract	number	293627	1	0	0	1
+776	080	thinking	number	99736	1	0	0	1
+777	080	thinking	number	13239	1	0	0	1
+778	080	thinking	string	2017	1	0	0	1
+780	081	extract	string	CBSE	1	0	1	2
+781	081	extract	number	65	1	0	0	1
+782	081	extract	string	Sports facility is not available for this class	1	0	1	2
+783	081	extract	number	45	1	0	0	1
+784	081	extract	number	82	1	0	0	1
+785	081	extract	string	Sports facility is available for this class	1	0	1	3
+786	081	thinking	number	105	1	1	0	0
+787	081	thinking	number	165	1	1	0	0
+788	081	thinking	string	XYZ Public School XII	1	1	0	0
+790	082	extract	string	表1-2 分部分项工程量清单及计价表（ 号清单）	1	1	0	0
+791	082	extract	string	第 7 页 共 10 页	1	1	0	0
+792	082	extract	string	现浇构件钢筋	1	0	1	2
+793	082	extract	number	2.238	1	0	0	1
+794	082	extract	string	塑料管	1	0	0	1
+795	082	extract	number	82809	1	0	0	1
+796	082	thinking	number	12786	1	1	0	0
+797	082	thinking	number	16196	1	1	0	0
+798	082	thinking	string	污水	1	0	0	1
+800	083	extract	number	35184	1	0	0	1
+801	083	extract	number	2	1	0	0	1
+802	083	extract	number	0.26	1	0	0	1
+803	083	extract	number	20	1	0	0	1
+804	083	extract	number	63	1	0	0	1
+805	083	extract	number	81714	1	0	0	1
+806	083	thinking	number	201	1	1	0	0
+807	083	thinking	number	25636	1	1	0	0
+808	083	thinking	string	Breast pathology	1	0	0	1
+810	084	extract	string	Formosa	1	0	1	7
+811	084	extract	number	4535.26	1	0	0	1
+812	084	extract	number	250	1	0	1	4
+813	084	extract	string	LG Chem.	1	0	1	7
+814	084	extract	number	95.91	1	0	1	3
+815	084	extract	string	April 25, 2017	1	0	0	1
+816	084	thinking	number	4899.3	1	1	0	0
+817	084	thinking	string	["Stearalkonium Chloride","Guar Gum"]	2	0	0	1,1
+818	084	thinking	number	205	1	1	0	0
+820	085	extract	string	Warning	1	0	1	4
+821	085	extract	number	244.97	1	0	0	1
+822	085	extract	number	61.67	1	0	0	1
+823	085	extract	string	Warning	1	0	1	4
+824	085	extract	number	11026.43	1	0	0	1
+825	085	extract	string	Risk	1	0	1	3
+826	085	thinking	number	36.49	1	1	0	0
+827	085	thinking	number	33761.56	1	1	0	0
+828	085	thinking	string	DowDuPont	1	0	0	1
+830	086	extract	string	Sandeep	1	0	0	1
+831	086	extract	string	Singh	1	0	0	1
+832	086	extract	string	kamboj@yahoo.com	1	0	0	1
+833	086	extract	string	India	1	0	0	1
+834	086	extract	string	Nitin	1	0	0	1
+835	086	extract	string	343242423432	1	0	0	1
+836	086	thinking	string	Sandeep Singh	1	1	0	0
+837	086	thinking	number	11	1	1	0	0
+838	086	thinking	string	example@gmail.com	1	0	0	1
+840	087	extract	number	0.91	1	0	1	2
+841	087	extract	number	0.86	1	0	0	1
+842	087	extract	number	0.28	1	0	0	1
+843	087	extract	number	0.87	1	0	1	2
+844	087	extract	number	0.18	1	0	0	1
+845	087	extract	number	0.87	1	0	1	2
+846	087	thinking	number	0.76	1	0	0	1
+847	087	thinking	string	Orange	1	0	0	1
+848	087	thinking	number	0.73	1	0	0	1
+850	088	extract	string	Oceania	1	0	0	1
+851	088	extract	string	Melbourne	1	0	0	1
+852	088	extract	string	Australia	1	0	1	2
+853	088	extract	string	22 November	1	0	0	1
+854	088	extract	string	Sydney	1	0	0	1
+855	088	extract	string	1 October	1	0	0	1
+856	088	thinking	number	2	1	1	0	0
+857	088	thinking	number	44	1	1	0	0
+858	088	thinking	number	27	1	0	0	1
+860	089	extract	number	1	1	0	0	1
+861	089	extract	number	3	1	0	0	1
+862	089	extract	json_array	10	1	0	0	1
+863	089	extract	number	18	1	0	0	1
+864	089	extract	number	8	1	0	0	1
+865	089	extract	number	13	1	0	0	1
+866	089	thinking	number	19	1	1	0	0
+867	089	thinking	number	33	1	1	0	0
+868	089	thinking	json_array	["1","4","5","6","7","11","12","13","17","18"]	10	0	0	1,1,1,1,1,1,1,1,1,1
+870	090	extract	string	["ColumnSpan=\"2\"","ColumnSpan=\"2\""]	2	0	2	6,6
+871	090	extract	string	RowSpan="3" ColumnSpan="2"	1	0	0	1
+872	090	extract	string	RowSpan="5"	1	0	0	1
+873	090	extract	string	ColumnSpan="2"	1	0	1	6
+874	090	extract	string	ColumnSpan="2"	1	0	1	6
+875	090	extract	number	9	1	1	0	0
+876	090	thinking	number	8	1	1	0	0
+877	090	thinking	string	Yes	1	1	0	0
+878	090	thinking	number	4	1	1	0	0
+880	091	extract	number	34	1	0	0	1
+881	091	extract	number	9	1	0	0	1
+882	091	extract	number	6	1	0	0	1
+883	091	extract	number	35	1	0	0	1
+884	091	extract	number	85.4	1	0	0	1
+885	091	extract	number	85	1	0	0	1
+886	091	thinking	number	84	1	1	0	0
+887	091	thinking	number	69	1	1	0	0
+888	091	thinking	string	20.9%	1	0	0	1
+890	092	extract	string	Debaljit Mukherjee	1	0	0	1
+891	092	extract	number	16000000	1	0	1	2
+892	092	extract	number	500000	1	0	0	1
+893	092	extract	number	32	1	0	1	2
+894	092	extract	number	-1108907	1	0	0	1
+895	092	extract	string	84%	1	0	0	1
+896	092	thinking	number	8999997.75	1	1	0	0
+897	092	thinking	number	3150574	1	1	0	0
+898	092	thinking	string	Yes	1	1	0	0
+900	093	extract	string	XXX	1	0	0	1
+901	093	extract	string	Summary	1	0	0	1
+902	093	extract	string	Note: The following records relate to first pass	1	0	0	1
+903	093	extract	string	NNN,NNN1,NNN2,NNNNNN2,XYZDDD,SOURCE,TARGET	1	0	0	1
+904	093	extract	string	REDS,XXX,NNN,LLL,LLLL	1	0	0	1
+905	093	extract	json_array	["basic structure","local structure perturbations"]	2	0	0	1,1
+906	093	thinking	number	7	1	1	0	0
+907	093	thinking	number	5	1	1	0	0
+908	093	thinking	string	Yes	1	1	0	0

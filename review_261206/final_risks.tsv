@@ -1,0 +1,22 @@
+id	doc	kind/type	question	current	confidence	note
+19	003	thinking/json_array	营业总收入由那些项组成？	["主营业务收入","其他业务收入"]	低	extract无营业总收入子项，标准口径无法由表验证
+179	019	extract/string	该文件中主表或主区域的标题是什么？	2.1. Santechnikos įtaisai	中	可见章节标题2.1. Santechnikos įtaisai（当前值）与hint表题并存
+241	025	extract/number	“Three or more times a year”这一行中，住宅客户 Mild 列的值是什么？	0	低	025 r3c2原格为--；number题取0/空/--均可能
+269	028	extract/string	该文件中主表或主区域的标题是什么？	20  -20  学期第 学期课程表	低	028标题原文含留空年份空格（逐字保留）；hint为学期课程表
+294	030	extract/number	请提取“行数”对应的值。	8	中	030数据行=8、含表头=9；「行数」未限定
+342	035	extract/string	该表最左侧的表头或字段名是什么？	Concise and readable	中	035 r0c0空白；当前r1c0 Concise and readable，若按最左有字表头应为Quarkdown
+351	036	extract/number	请给出该表可见主表的列数；如果图片基本为空则填写 0。	8	中	036 Table1表头区8列/Table2明细10列；extract未标注可见主表
+352	036	extract/string	该表最左侧的表头或字段名是什么？	境内发货人	中	036 Table1最左为境内发货人；若主表为明细表应取项号
+353	036	extract/string	该表最右侧的表头或字段名是什么？	备案号	中	036 Table1最右为备案号；若主表为明细表应取征免
+481	051	extract/number	请给出该表可见主表的列数；如果图片基本为空则填写 0。	8	中	051extract明载可见主表8列；按商品明细表为9
+529	056	extract/string	包含蓝色标签的模块一共有多少个？	6	中	056蓝色标签6个，若含Day1/Day6标签为8
+580	061	extract/json_array	请从 61.pdf 的“Table 12 中文功能写作评估”中提取：Business Writing 的 Subtotal 行。	["Subtotal (小计)",1349,879,436,34,65.16,32.32,2.52]	中	061 Subtotal行含行标签共8项，不含标签为7项
+638	066	thinking/number	请计算 2024-2026 年调整后归母净利润合计。	81.6	低	066正文24.0/27.6/30.0亿元合计81.6（当前值）；表内8163为百万元
+689	072	structure/json	请恢复 72.pdf 中“表1（续）和表2 β型和近β型钛合金牌号及化学成分”的表头行结构。	{"row_count":4,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	中	072题面含表1（续）与表2；当前取表1 4×25与extract一致
+703	073	extract/string	请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？	1	中	073 Zr仅TB9/TB17两值；整体>1.5计1，区间上限>1.5计2
+739	077	structure/json	请恢复 77.pdf 中“Monster Beverage consolidated financial statements”的表头行结构。	{"row_count":1,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]}	中	077三表表头1×3/1×4；当前取Balance Sheets 1×3，所指表未定
+768	079	thinking/number	请计算 2017 Sales and maturities of marketable securities 减 Purchases of marketable securities。	23765	中	079括号(13777)取负则23765（当前），按绝对值则-3789
+817	084	thinking/string	请找出可见行中 Resistance index 最高的化学品。	Stearalkonium Chloride, Guar Gum	中	084 c3最大值0.9658并列两行，gold取单名或并列不明
+861	089	extract/number	请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。	9	低	089extract纯黄编号为3/10/17（9为橙）；Q866口径把9、10并称黄色，两口径互斥，当前9
+862	089	extract/json_array	请从 89.png 的“colored merged-cell layout”中提取：紫色大块内黄色小块编号。	[10]	低	089extract纯黄仅10；_verify按Q866口径记[9,10]，当前[10]
+870	090	extract/string	请从 90.png 的“merged-cell spreadsheet example”中提取：Row 1 中绿色区域显示的文本。	Row 1	低	_verify/090明载绿色区域(2,0)=Row 1，当前正确

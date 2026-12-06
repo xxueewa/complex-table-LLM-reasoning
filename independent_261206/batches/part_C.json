@@ -1,0 +1,722 @@
+[
+  {
+    "id": "189",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "string"
+  },
+  {
+    "id": "190",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "string"
+  },
+  {
+    "id": "191",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "number"
+  },
+  {
+    "id": "192",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "string"
+  },
+  {
+    "id": "193",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "string"
+  },
+  {
+    "id": "194",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "请提取“2011-12 Total for Program 1.1”对应的值。",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "number"
+  },
+  {
+    "id": "195",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "请提取“2012-13 Total expenses for Outcome 1”对应的值。",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "number"
+  },
+  {
+    "id": "196",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "请提取“2013-14 Operating deficit (surplus)”对应的值。",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "number"
+  },
+  {
+    "id": "197",
+    "doc": "020.png",
+    "question_type": "extract",
+    "question": "请提取“2015-16 Expenses from own-source income”对应的值。",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "number"
+  },
+  {
+    "id": "198",
+    "doc": "020.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：2011-12 Average staffing level、2012-13 Average staffing level、列单位、年度列数。",
+    "table_hint": "Program 1.1 financial table",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "199",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "200",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "201",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Material composition limits",
+    "answer_format": "number"
+  },
+  {
+    "id": "202",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "203",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "204",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "请提取“ASTM A216-16 WCB C%”对应的值。",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "205",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "请提取“ASTM A216-16 WCB Si%”对应的值。",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "206",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "请提取“ASTM A182-16 F316 C%”对应的值。",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "207",
+    "doc": "021.jpg",
+    "question_type": "extract",
+    "question": "请提取“ASTM A193-16 B7M C%”对应的值。",
+    "table_hint": "Material composition limits",
+    "answer_format": "string"
+  },
+  {
+    "id": "208",
+    "doc": "021.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。",
+    "table_hint": "Material composition limits",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "209",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "该文件中第一个表的标题是什么？",
+    "table_hint": "Statement of financial position",
+    "answer_format": "string"
+  },
+  {
+    "id": "210",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Statement of financial position",
+    "answer_format": "string"
+  },
+  {
+    "id": "211",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Statement of financial position",
+    "answer_format": "number"
+  },
+  {
+    "id": "212",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Statement of financial position",
+    "answer_format": "string"
+  },
+  {
+    "id": "213",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Statement of financial position",
+    "answer_format": "string"
+  },
+  {
+    "id": "214",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "请提取“2011-12 Total assets”对应的值。",
+    "table_hint": "Statement of financial position",
+    "answer_format": "number"
+  },
+  {
+    "id": "215",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "请提取“2012-13 Total assets”对应的值。",
+    "table_hint": "Statement of financial position",
+    "answer_format": "number"
+  },
+  {
+    "id": "216",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "请提取“2013-14 Total liabilities”对应的值。",
+    "table_hint": "Statement of financial position",
+    "answer_format": "number"
+  },
+  {
+    "id": "217",
+    "doc": "022.png",
+    "question_type": "extract",
+    "question": "请提取“2015-16 Total equity”对应的值。",
+    "table_hint": "Statement of financial position",
+    "answer_format": "number"
+  },
+  {
+    "id": "218",
+    "doc": "022.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：2011-12 Cash and cash equivalents、2012-13 Receivables、2014-15 Employee provisions、估算年度列数。",
+    "table_hint": "Statement of financial position",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "219",
+    "doc": "023.png",
+    "question_type": "thinking",
+    "question": "就诊次数最多的城市，患病率是多少？",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "number"
+  },
+  {
+    "id": "220",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "string"
+  },
+  {
+    "id": "221",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "number"
+  },
+  {
+    "id": "222",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "string"
+  },
+  {
+    "id": "223",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "string"
+  },
+  {
+    "id": "224",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "请提取“Total Children”对应的值。",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "number"
+  },
+  {
+    "id": "225",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "请提取“Total Visits”对应的值。",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "number"
+  },
+  {
+    "id": "226",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "请提取“Total Malaria visit ITN user”对应的值。",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "number"
+  },
+  {
+    "id": "227",
+    "doc": "023.png",
+    "question_type": "extract",
+    "question": "请提取“Total Non-malaria visit ITN user”对应的值。",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "number"
+  },
+  {
+    "id": "228",
+    "doc": "023.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Total Malaria visit non-user、Total Non-malaria visit non-user、Total Malaria prevalence、Area 数量。",
+    "table_hint": "Malaria indicators by area",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "229",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "string"
+  },
+  {
+    "id": "230",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "string"
+  },
+  {
+    "id": "231",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "number"
+  },
+  {
+    "id": "232",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "string"
+  },
+  {
+    "id": "233",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "string"
+  },
+  {
+    "id": "234",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "请提取“Sample Size residential inland”对应的值。",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "number"
+  },
+  {
+    "id": "235",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "请提取“Sample Size small commercial mild”对应的值。",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "number"
+  },
+  {
+    "id": "236",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "请提取“Routine tune up residential total”对应的值。",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "string"
+  },
+  {
+    "id": "237",
+    "doc": "024.png",
+    "question_type": "extract",
+    "question": "请提取 \"Routine tune up small commercial mild”对应的值。",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "number"
+  },
+  {
+    "id": "238",
+    "doc": "024.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Never serviced residential inland、Don’t know/refused residential total、Frequency once every two years residential inland、表格主分区数量。",
+    "table_hint": "Services performed and frequency",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "239",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "住宅客户与小型商业客户的总样本量分别是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "240",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "住宅客户中，Inland 地区选择“Never”的比例是多少？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "241",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "“Three or more times a year”这一行中，住宅客户 Mild 列的值是什么？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "242",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "提取“Twice times a year”一行的全部数据，并按照“住宅 Inland、住宅 Mild、住宅 Total、商业 Inland、商业 Mild、商业 Total”的顺序返回。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "243",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "在住宅客户的 Total 列中，哪些频率对应的比例不低于 15%？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "244",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "不考虑 Sample Size，住宅客户 Total 列中比例最高的选项是什么？比例是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "245",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "在住宅客户 Total 列中，哪些频率选项的比例相同且均为10%？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "246",
+    "doc": "025.png",
+    "question_type": "extract",
+    "question": "对于“Don’t know/Refused”，住宅客户和小型商业客户的 Total，哪类客户更高？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "247",
+    "doc": "025.png",
+    "question_type": "thinking",
+    "question": "所有样本量，总计是多少？",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "248",
+    "doc": "025.png",
+    "question_type": "thinking",
+    "question": "在小型商业客户 Total 列中，找出比例低于10%的所有频率选项。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "249",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "2027年各季度，剂量错误的数量是多少？",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "250",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "251",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "252",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "253",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "",
+    "answer_format": "string"
+  },
+  {
+    "id": "254",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "请提取“Total Baseline 4Q2016”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "255",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "请提取“Total 1Q2017”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "256",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "请提取“Total 2Q2017”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "257",
+    "doc": "026.png",
+    "question_type": "extract",
+    "question": "请提取“Total 3Q2017”对应的值。",
+    "table_hint": "",
+    "answer_format": "number"
+  },
+  {
+    "id": "258",
+    "doc": "026.png",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Total 4Q2017、Total YTD、Wrong Patient YTD、Procedure Not Followed YTD。",
+    "table_hint": "",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "259",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "string"
+  },
+  {
+    "id": "260",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "string"
+  },
+  {
+    "id": "261",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "number"
+  },
+  {
+    "id": "262",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "string"
+  },
+  {
+    "id": "263",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "string"
+  },
+  {
+    "id": "264",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "请提取“GLM-OCR OmniDocBench v1.5”对应的值。",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "number"
+  },
+  {
+    "id": "265",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "请提取“GLM-OCR OCRBench (Text)”对应的值。",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "number"
+  },
+  {
+    "id": "266",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "请提取“GLM-OCR UniMERNet”对应的值。",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "number"
+  },
+  {
+    "id": "267",
+    "doc": "027.webp",
+    "question_type": "extract",
+    "question": "请提取“GLM-OCR PubTabNet”对应的值。",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "number"
+  },
+  {
+    "id": "268",
+    "doc": "027.webp",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：GLM-OCR TEDs_TEST、GLM-OCR Nanonts-KIE、GLM-OCR Handwritten-Forms、突出显示模型。",
+    "table_hint": "OCR benchmark table",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "269",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "270",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "271",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "学期课程表",
+    "answer_format": "number"
+  },
+  {
+    "id": "272",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "273",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "274",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "请提取“院系”对应的值。",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "275",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "请提取“专业”对应的值。",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "276",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "请提取“班级”对应的值。",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "277",
+    "doc": "028.jpg",
+    "question_type": "extract",
+    "question": "请提取“星期一第一二节”对应的值。",
+    "table_hint": "学期课程表",
+    "answer_format": "string"
+  },
+  {
+    "id": "278",
+    "doc": "028.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：星期三第一二节、星期五第九十节、午休行文本、每周列数。",
+    "table_hint": "学期课程表",
+    "answer_format": "json_array"
+  }
+]

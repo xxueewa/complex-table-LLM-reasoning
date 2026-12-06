@@ -1,0 +1,52 @@
+id	doc	question_type	answer_format	diff_kind	indep_confidence	question	current_answer	independent_answer	detail	indep_basis
+9	002.pdf	thinking	json_array	数组JSON格式差异	high	本期和上期的资产合计分别是多少？	[2794275324.10,2918275906.82]	[2794275324.1,2918275906.82]		002表1 资产总计 期末/上期期末
+17	003.pdf	extract	json_array	数组JSON格式差异	high	本期和上期，信用减值损失分别是多少？	[-5323072.70,-9220946.25]	[-5323072.7,-9220946.25]		003表1 row16 信用减值损失 本期/上期
+18	003.pdf	extract	json_array	数组JSON格式差异	high	本期和上期，管理费用各是多少？	[40864603.30,41567841.56]	[40864603.3,41567841.56]		003表1 row5 管理费用 本期/上期
+36	006.pdf	extract	json_array	数组JSON格式差异	high	坏账表中，期初余额中单项计提坏账准备的金额和计提比例是分别是多少？	[4881245.42,100.00]	[4881245.42,100]		006表4 row3 期初单项 坏账准备/计提比例100.00
+106	011.jpg	extract	string	大小写/空格格式差异	medium	请提取“课程名称/Course Name”对应的值。	生物信息学算法原理/Algorithms in computational biology	生物信息学算法原理 / Algorithms in computational biology		011课程名称单元格中文行+英文行
+156	016.jpg	extract	string	列表分隔/JSON表示差异	high	请提取“Leads Set 组成”对应的值。	["Banana plugs.","Flexible leads.","Double (PVC) covered."]	Banana plugs; Flexible leads; Double (PVC) covered		016 Leads Set区三行
+157	016.jpg	extract	string	标点/句末格式差异	high	请提取“Leads Set 材质”对应的值。	Copper.	Copper		016 Material行=Copper.
+208	021.jpg	thinking	json_array	数组元素数值/空格格式差异	medium	请按表中顺序列出以下字段的答案：BTM Si%、2HM C%、红色限制单元数量、绿色数值单元数量。	[0.22,0.45,8,16]	["0.220","0.450",8,16]		021 B7M Si% =0.220; 2HM C% =0.450; 4 red limit rows x2 =8 red; 8 value rows x2 =16 green
+240	025.png	extract	string	数值格式/单位差异	medium	住宅客户中，Inland 地区选择“Never”的比例是多少？	36	36%	数值均为 36	025 Never row, Residential Inland cell shows 36 (percentage table)
+242	025.png	extract	json_array	数组元素数值/空格格式差异	high	提取“Twice times a year”一行的全部数据，并按照“住宅 Inland、住宅 Mild、住宅 Total、商业 Inland、商业 Mild、商业 Total”的顺序返回。	[9,7,8,14,17,16]	[9,"7%",8,14,17,16]		025 Two times a year row, left to right
+328	033.jpg	thinking	json_array	数组元素数值/空格格式差异	medium	请按表中顺序列出以下字段的答案：共有宗地面积、房屋建筑面积、使用期限、表格方向。	["46768.6㎡","116.03㎡","2077年08月31日止","纵向"]	[46768.6,116.03,"2077年08月31日止","纵向"]		033 面积 row splits into 46768.6 / 116.03; 使用期限; table is vertical 2-column
+338	034.png	thinking	json_array	数组元素数值/空格格式差异	high	请按表中顺序列出以下字段的答案：手机、电子邮件、入职公司、职级。	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司","5"]	["13902167523","wangsong@wuyuan.com","重庆因瀚信息技术有限公司",5]		034 联系方式 table 手机/电子邮件; 任职信息 入职公司/职级
+345	035.png	extract	string	列表分隔/JSON表示差异	high	请提取“Full document control 不支持工具”对应的值。	["AsciiDoc","MDX"]	AsciiDoc、MDX		035 Full document control row: ❌ at AsciiDoc and MDX
+368	037.jpg	thinking	json_array	数组元素数值/空格格式差异	high	请按表中顺序列出以下字段的答案：周三第三节、周四第六节、上午节数、下午节数。	["数学","音乐","5","2"]	["数学","音乐",5,2]		037 周三第三节=数学; 周四第六节=音乐; 上午 5 节 (第一至第五); 下午 2 节 (第六、第七)
+374	038.png	extract	string	列表分隔/JSON表示差异	medium	请提取“Temperature levels”对应的值。	["25", "30", "35"]	25, 30, 35		038 Temperature row: -1/0/1 = 25/30/35
+375	038.png	extract	string	列表分隔/JSON表示差异	medium	请提取“pH levels”对应的值。	["4", "6", "8"]	4, 6, 8		038 pH row: -1/0/1 = 4/6/8
+376	038.png	extract	string	列表分隔/JSON表示差异	medium	请提取“Initial dye concentration levels”对应的值。	["4", "6", "8"]	4, 6, 8		038 Initial dye conc row: -1/0/1 = 4/6/8
+377	038.png	extract	string	列表分隔/JSON表示差异	medium	请提取“Mesh size levels”对应的值。	["50", "100", "150"]	50, 100, 150		038 Mesh size row: -1/0/1 = 50/100/150
+388	039.png	thinking	json_array	数组JSON格式差异	medium	请按表中顺序列出以下字段的答案：Multiple R-squared、Adjusted R-squared。	[0.1028, 0.0877]	[0.1028,0.0877]		039 Multiple R2 0.1028 / Adjusted 0.0877 of EQ-5D model
+398	040.png	thinking	json_array	数组JSON格式差异	high	请按表中顺序列出以下字段的答案：Current smoker control percent、Current smoker case percent、Age mean control、Age mean case。	[14.1, 18, 54.5, 55.1]	[14.1,18,54.5,55.1]		040 smoker % 14.1/18.0; Age mean 54.5/55.1
+408	041.png	thinking	json_array	数组JSON格式差异	high	请按表中顺序列出以下字段的答案：Elderly total peak pressure C、分组数量、面罩类别数量、指标区块数量。	["213.564±45.475", 2, 3, 4]	["213.564±45.475",2,3,4]		041 Elderly Total Peak pressure C; 2 groups; 3 mask types; 4 metric blocks
+409	043.jpg	extract	json_array	数组JSON格式差异	high	应用能力包括哪几种？	["应用广度", "应用深度"]	["应用广度","应用深度"]		043 应用能力 rows: 应用广度, 应用深度
+415	043.jpg	extract	string	列表分隔/JSON表示差异	medium	请提取“产品能力下一级”对应的值。	["模型能力", "工具平台能力", "开放性"]	模型能力、工具平台能力、开放性		043 一级 cells under 产品能力
+418	043.jpg	thinking	json_array	数组JSON格式差异	high	请按表中顺序列出以下字段的答案：工具平台能力二级之一、开发性二级说明之二、应用广度二级说明。	["功能丰富度", "对用户数据隐私保护、数据安全措施", "已覆盖的行业数"]	["功能丰富度","对用户数据隐私保护、数据安全措施","已覆盖的行业数"]		043 工具平台能力 first 二级; 开放性 second 二级; 应用广度 二级
+438	045.jpg	thinking	json_array	数组JSON格式差异	high	请按表中顺序列出以下字段的答案：PubTabNet VAST TEDS、PubTabNet TSRFormer S-TEDS、训练数据集类型之一、表中分组数量。	[96.31,97.50,"PTN",2]	[96.31,97.5,"PTN",2]		045 PubTabNet VAST TEDS 96.31; TSRFormer S-TEDS 97.50; dataset PTN; 2 groups
+468	048.jpg	thinking	json_array	数组JSON格式差异	high	请按表中顺序列出以下字段的答案：流动资产合计期末余额、流动资产合计年初余额、固定资产期末余额、在建工程期末余额。	[7059703916.00,4428852485.11,11211345599.37,344034065.45]	[7059703916,4428852485.11,11211345599.37,344034065.45]		048 rows21 col1, 21 col2, 29 col1, 30 col1
+478	049.jpg	thinking	json_array	数组元素数值/空格格式差异	high	请按表中顺序列出以下字段的答案：洗涤建议、尺码 XL 衣长、尺码 M 胸围、XL 适合身高。	["冷水机洗","77","95","175-185"]	["冷水机洗",77,95,"175-185"]		049 T1 row3 col1 冷水机洗; T2 衣长 XL col5=77; T2 胸围 M col3=95; T2 身高 XL=175-185
+485	051.jpg	extract	string	是否表示差异	high	请提取“是否含明细行”对应的值。	Yes	是		051 Table2 detail rows 项号1-5
+486	051.jpg	extract	string	是否表示差异	high	请提取“是否含合计区”对应的值。	No	否		051 no total row in detail table
+487	051.jpg	extract	string	是否表示差异	high	请提取“是否横向拍摄”对应的值。	Yes	是		051 landscape scan
+494	052.jpg	extract	string	是否表示差异	high	请提取“是否含审核/签字栏”对应的值。	Yes	是		052 bottom 报关人员/证号/电话/海关批注及盖章
+495	052.jpg	extract	string	是否表示差异	high	请提取“是否含物料编码”对应的值。	No	否		052 only HS code 8477101090, no internal material code
+496	052.jpg	extract	string	是否表示差异	high	请提取“是否含规格型号”对应的值。	Yes	是		052 col 商品名称及规格型号
+497	052.jpg	extract	string	是否表示差异	high	请提取“是否含数量列”对应的值。	Yes	是		052 数量及单位 col = 1 台
+529	056.png	extract	string	数值格式/单位差异	low	包含蓝色标签的模块一共有多少个？	6个	6	数值均为 6	056 blue tags in 6 body modules (BP模块 x5 + Story|Pitch Deck); day-theme tags excluded
+632	066.pdf	extract	json_array	数组元素数值/空格格式差异	medium	请从 66.pdf 的“图7 盈利预测假设拆分表”中提取：调整后毛利率 2024-2026 年。	["44.4%","44.6%","44.6%"]	[44.4,44.6,44.6]		066 text/图7 毛利率 2024-2026 调整后
+681	071.pdf	extract	json_array	数组JSON格式差异	high	请从 71.pdf 的“表1 工业纯钛、α型和近α型钛合金牌号和化学成分”中提取：TA0 的杂质 Fe、C、N、H、O。	[0.15,0.10,0.03,0.015,0.15]	[0.15,0.1,0.03,0.015,0.15]		071 TA0 row4 cols18-22 Fe,C,N,H,O=0.15,0.10,0.03,0.015,0.15
+687	071.pdf	thinking	string	是否表示差异	medium	请判断 TA14 的主要成分中是否包含 Cu。	No	否		TA14=Ti-2.3Al-11Sn-5Zr-1Mo-0.2Si, no Cu
+696	072.pdf	thinking	string	是否表示差异	high	请判断 72.pdf 中是否同时出现表1续表和表2。	Yes	是		072 page1 has 表1(续) and 表2
+703	073.pdf	extract	string	数值格式/单位差异	low	请从 73.pdf 的“表2（续）”中锆元素含量大于 1.5 的有多少个？	1个	1	数值均为 1	Zr>1.5: only TB9 3.5~4.5 (TB17 0.5~2.5 below)
+704	073.pdf	extract	string	列表分隔/顺序差异	low	请从 73.pdf 的“表2（续）”中提取：表格中的 Al 列单元格内容。	2.5~3.5、2.6~3.4、—、2.5~3.5、3.0~4.0、2.5~3.5、—、—、3.0~4.5、—、3.5~4.5、2.5~3.5、3.5~5.5	2.5~3.5, 2.6~3.4, —, 2.5~3.5, 3.0~4.0, 2.5~3.5, —, —, 3.0~4.5, —, 3.5~4.5, 2.5~3.5, 3.5~5.5		Al column rows TB5-TB17: 2.5~3.5,2.6~3.4,—,2.5~3.5,3.0~4.0,2.5~3.5,—,—,3.0~4.5,—,3.5~4.5,2.5~3.5,3.5~5.5
+705	073.pdf	extract	string	数值格式/单位差异	high	请从 73.pdf 的““表2（续）”中Mo元素含量大于 0.5 的有多少个?	8个	8	数值均为 8	Mo>0.5: TB7,TB8,TB9,TB10,TB11,TB15,TB16,TB17 = 8
+706	073.pdf	thinking	string	是否表示差异	high	请判断 73.pdf 是否跨页展示同一标准中的多个表格。	Yes	是		073 page1 表2(续)+表3, page2 表3(续) same GB/T 3620.1
+714	074.jpg	extract	json_array	数组JSON格式差异	high	请从 74.jpg 的“A complex table invoice”中提取：Paperclips 的 Qty、单价、Cost。	[1000,0.01,10.00]	[1000,0.01,10]		074 Paperclips row3: Qty1000 @0.01 Cost10.00
+715	074.jpg	extract	string	数值格式/单位差异	medium	请从 74.jpg 的“A complex table invoice”中提取：Grand Total。	$ 118.80	118.80	数值均为 118.8	074 Grand Total row7 col3 = $ 118.80
+790	082.png	extract	string	大小写/空格格式差异	medium	请从 82.png 的“表1-2 分部分项工程量清单及计价表（号清单）”中提取：表格标题。	表1-2 分部分项工程量清单及计价表（ 号清单）	表1-2 分部分项工程量清单及计价表（号清单）		Table title above header row
+859	089.png	thinking	json	JSON包装/类型差异	medium	请恢复 89.png 中红色的方块一共有多少个？	{"count":10}	10		089 red fill blocks: numbered 1,8,15 + 7 blank red blocks = 10
+868	089.png	thinking	json_array	数组JSON格式差异	high	请按从上到下列出最左列可见编号。	[1, 4, 5, 6, 7, 11, 12, 13, 17, 18]	[1,4,5,6,7,11,12,13,17,18]		089 column 0 top-to-bottom: 1,4,5,6,7,11,12,13,17,18
+877	090.png	thinking	string	是否表示差异	high	请判断是否存在同时跨行和跨列的合并单元格。	Yes	是		090 C3:D5 and E3:F7 carry both RowSpan and ColumnSpan annotations
+898	092.jpg	thinking	string	是否表示差异	high	请判断 Rework 行是否达到正向 surplus。	Yes	是		Rework SHORTFALL/SURPLUS = 2041667 > 0 positive surplus
+908	093.jpg	thinking	string	是否表示差异	high	请判断该表是否使用 ASCII 线框而非普通表格线。	Yes	是		093 table drawn with +,-,| ASCII chars and == rule

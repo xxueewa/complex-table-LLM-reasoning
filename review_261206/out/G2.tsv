@@ -1,0 +1,60 @@
+id	verdict	proposed	confidence	reason
+60	OK		high	Table2 关联租赁 r2c0=新疆东方环宇投资（集团）有限公司、r3c0=昌吉环宅世纪城房地产开发有限公司、r4c0=昌吉市德声房地产经纪有限公司，逐字一致，不含合计行
+61	OK		low	Table2 c1 三行（r2/r3/r4）均为房屋，逐行枚举与答案一致；若参考答案按去重口径则为单元素房屋，存在口径分歧
+62	OK		high	Table2 合计行 r5c6（承担的租赁负债利息支出-本期发生额）=92197.53，与答案一致
+63	OK		high	Table3 r1c1=5130725.03（本期）、r1c2=6087088.05（上期），顺序与答案一致
+64	OK		high	Table3 上期6087088.05−本期5130725.03=956363.02，与答案一致
+65	OK		high	Table2 数据行 r2–r4 共3家出租方，合计行不计，答案3正确
+66	OK		high	Table2 支付租金-本期 c4：864930.64（德声）大于312997.35大于190991.00，最大者为昌吉市德声房地产经纪有限公司
+67	OK		high	Table4 r3c2 期末余额-账面余额=140330.21，与答案一致
+68	OK		high	Table4 r3c3 期末余额-坏账准备=28066.04，与答案一致
+69	OK		high	Table4 c0 非空项目名仅 r2应收账款、r5其他应收款，共2类，答案2正确
+70	OK		high	Table4 其他应收款 r6c2=100000.00 加 r7c2=5000.00 等于105000，答案正确
+71	OK		mid	Table1 末行 r9（22:00）整行合并为晚间休息，为日程表最后一项，答案一致
+72	OK		high	Table1 主题徽标行 r1c1=机会发现（Day 1），答案一致
+73	OK		high	Table1 r2c4（Day4 上午）原样为产品开发推进；完成可运行版本；成果：产品原型v2.0，与答案逐字一致
+74	OK		mid	表内21:30条带无结束时刻，按下一时间标签22:00推断为21:30到22:00共30分钟，答案合理
+75	OK		mid	Day6 r4c6、r5c6 两张卡片标题即答案；若按整格文字则含说明与标签，属粒度口径分歧
+76	OK		high	Table1 r7c3（Day3 19:00|21:00）末段产出为产品原型v1.0，答案一致
+77	OK		high	项目路演仅见于 r2c6（Day 6 上午卡片），答案Day 6正确
+78	OK		high	r3 时间标签12:00|14:00，自由调整+午餐共2小时=120分钟，答案正确
+79	OK		mid	21:30至22:00为0.5小时（表内无结束时刻，按下一时段推断），答案正确
+80	OK		high	Table1 r9 22:00 整行合并为晚间休息，答案一致
+81	OK		high	Day2 有效卡片 r2（上午）、r4、r5（下午两卡）、r7（晚上）共4张；r3/r6/r8/r9 为午餐/晚餐/复盘/休息整行条带
+82	OK		high	r7（19:00|21:00）行含评审记录者：c2=Day2、c4=Day4、c5=Day5，顺序一致
+83	OK		high	绿色成果标签见于 Day1（成果启动、AI商业认知）、Day3、Day4、Day5、Day6，Day2无，答案5天正确
+84	OK		high	列头为 Day 1–Day 6，共6天，答案正确
+85	OK		high	Table1 r1c5=迭代与表达（Day 5 主题），答案一致
+86	OK		high	Table1 r1c6=路演与成果（Day 6 主题），答案一致
+87	OK		high	Table1 r2c2 原样：AI应用商业探索；PBI+实地走访获取真实用户反馈；BP模块：Problem，逐字一致
+88	OK		mid	Table1 r2c5 末段蓝标签为 BP模块：Business，答案含标签前缀，语义一致
+89	OK		mid	Day4 上下两卡 r4c4=用户验证实验、r5c4=基于数据分析，答案取卡片标题；若按整格则含说明与成果标签
+90	OK		mid	Day6 r4c6、r5c6 两卡标题，与Q75同；整格全文口径见Q75
+91	OK		high	r3 12:00至14:00共2小时=120分钟，答案正确
+92	OK		high	r6 17:30至19:00共1.5小时=90分钟，答案正确
+93	OK		high	19:00|21:00 行仅 Day2（导师评审）、Day4（产品评审）、Day5（路演演练）含评审记录，答案一致
+94	OK		mid	14:00|17:30 绿标签：Day1成果启动、Day3产品逻辑图、Day4测试数据与原型v3.0、Day5原型v4.0、Day6结营证书，共5天
+95	OK		high	Table1 r5c3（Day3 下午下卡）末段紫标签为开发方案+技术路径，答案一致
+96	OK		high	Table1 r2c4 末段绿标签为成果：产品原型v2.0，答案一致
+97	OK		high	同Q81：Day2 上午1张加下午2张加晚上1张共4张任务卡，答案正确
+98	OK		high	r2（9:30|12:00）行 BP标签：c2=Day2 Problem、c3=Day3 Product、c5=Day5 Business，顺序一致
+99	OK		mid	extract其他文字：表格上方居中页面主标题 Course Outline（与hint对应），答案一致；表内跨列总标题为课程基本信息
+100	OK		high	全表字段名与值均为中文（English）双语对照，答案中英文双语语义一致
+101	OK		high	extract说明主表可见6列：字段名列加载 trial、学时48、学分3，答案6正确
+102	OK		high	Table1 r1c0=课程代码（Course Code），为最左字段名，答案一致
+103	OK		high	第1行最右字段名为 r1c4=学分（Credits）（r1c5 是其值3），答案一致
+104	OK		high	Table1 r1c1= trial，即课程代码的值，一致
+105	OK		high	学分（Credits）对应值 r1c5=3，答案一致
+106	OK		high	r2c1=中文：生物信息学算法原理，r3c1=英文：Algorithms in computational biology，答案中英并列与extract一致
+107	OK		high	r4c1（课程性质即 Course Type）=培养计划课程，答案一致
+108	OK		high	Table1 r6c1/r7c1/r8c1/r9c1 依次为授课语言、开课院系、先修课程、授课教师四值，中英全称与答案逐字一致
+109	OK		mid	extract其他文字：Table1 上方小节标题为 (B) Co- Scholastic Achievement :，答案仅省略末尾冒号，语义一致
+110	OK		high	全表英文（NCC/NSS/SGFI/TGT/B.Sc/B.A 等缩写），无中文，答案英文正确
+111	OK		mid	hint所指 Table1 为3列：序号、项目、证书要求，答案3正确；TGT 表11列非主表
+112	OK		low	Table1 无表头行，最左列仅序号1–9，答案序号系按列语义补名；若指 Table2/3/4 则为 Course of Study
+113	OK		low	Table1 最右列9行值均为 Attach copy of certificate，答案证书要求系语义补名；若指 TGT 表则为 Remarks
+114	OK		high	Table1 r0c1（序号1）=Representing National/SGFI in Sports and Games，答案一致
+115	OK		high	Table1 c2 九行值均为 Attach copy of certificate，答案一致
+116	OK		high	Table1 r3c1（序号4）=NCC 'C' / 'B' / 'A' Certificate，答案逐字一致
+117	OK		mid	Table1 r6c1、r7c1 提及的文化活动为 Art/Music/Literature，答案一致
+118	OK		mid	Table2 三学年 Ist/Ilnd/IIrd Year 即3阶段；Table3 科目 Chemistry、Biology、Zoology；Table4 History、Geography；两级表头 Yes

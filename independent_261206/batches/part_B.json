@@ -1,0 +1,722 @@
+[
+  {
+    "id": "99",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "100",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "101",
+    "doc": "011.jpg",
+    "question_type": "thinking",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Course Outline",
+    "answer_format": "number"
+  },
+  {
+    "id": "102",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "103",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "104",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "请提取“课程代码/Course Code”对应的值。",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "105",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "请提取“学分/Credits”对应的值。",
+    "table_hint": "Course Outline",
+    "answer_format": "number"
+  },
+  {
+    "id": "106",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "请提取“课程名称/Course Name”对应的值。",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "107",
+    "doc": "011.jpg",
+    "question_type": "extract",
+    "question": "请提取“课程类型/Course Type”对应的值。",
+    "table_hint": "Course Outline",
+    "answer_format": "string"
+  },
+  {
+    "id": "108",
+    "doc": "011.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：授课语言/Language of Instruction、开课院系/School、先修课程/Prerequisite、授课教师/Teacher。",
+    "table_hint": "Course Outline",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "109",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "110",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "111",
+    "doc": "012.jpg",
+    "question_type": "thinking",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "number"
+  },
+  {
+    "id": "112",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的最左侧的表头或字段名是什么？",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "113",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的最右侧的表头或字段名是什么？",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "114",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "请提取“第一个体育项目”对应的值。",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "115",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "请提取“证书要求”对应的值。",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "116",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "请提取“NCC 项目”对应的值。",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "117",
+    "doc": "012.jpg",
+    "question_type": "extract",
+    "question": "请提取“包含的文化活动”对应的值。",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "string"
+  },
+  {
+    "id": "118",
+    "doc": "012.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：数学表的阶段数、科学表包含科目、社会科学表包含科目、是否多级表头。",
+    "table_hint": "Co-Scholastic Achievement",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "119",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "120",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "121",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "number"
+  },
+  {
+    "id": "122",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "123",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "124",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "请提取“设备名称”对应的值。",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "125",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "请提取“数量单位”对应的值。",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "126",
+    "doc": "013.jpg",
+    "question_type": "thinking",
+    "question": "室外机在17度可以制冷么？",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "127",
+    "doc": "013.jpg",
+    "question_type": "extract",
+    "question": "请提取“压缩机类型”对应的值。",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "string"
+  },
+  {
+    "id": "128",
+    "doc": "013.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：电源、过滤网、室内机颜色、保修。",
+    "table_hint": "Air conditioner specification",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "129",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "string"
+  },
+  {
+    "id": "130",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "string"
+  },
+  {
+    "id": "131",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "number"
+  },
+  {
+    "id": "132",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "string"
+  },
+  {
+    "id": "133",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "string"
+  },
+  {
+    "id": "134",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "请提取“直缝纫机数量”对应的值。",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "number"
+  },
+  {
+    "id": "135",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "请提取“之字形缝纫机数量”对应的值。",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "number"
+  },
+  {
+    "id": "136",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "请提取“蒸汽烫发机数量”对应的值。",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "number"
+  },
+  {
+    "id": "137",
+    "doc": "014.jpg",
+    "question_type": "extract",
+    "question": "请提取“手动蒸汽压力熨烫机数量”对应的值。",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "number"
+  },
+  {
+    "id": "138",
+    "doc": "014.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：直缝纫机送料机构、直缝纫机针距、直缝纫机保修、之字形缝纫机最大速度。",
+    "table_hint": "Lot No.1 sewing and ironing machines",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "139",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "140",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "141",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "number"
+  },
+  {
+    "id": "142",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "该表可见主表最左侧的表头或字段名是什么？",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "143",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "该表可见主表最右侧的表头或字段名是什么？",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "144",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "请提取“第一个物品名称”对应的值。",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "145",
+    "doc": "015.jpg",
+    "question_type": "extract",
+    "question": "请提取“第二个物品名称”对应的值。",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "146",
+    "doc": "015.jpg",
+    "question_type": "thinking",
+    "question": "Circular Coil 最高承受的最高电压是多少？",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "number"
+  },
+  {
+    "id": "147",
+    "doc": "015.jpg",
+    "question_type": "thinking",
+    "question": "Circular Coil 含有铝，这个表述对么？",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "string"
+  },
+  {
+    "id": "148",
+    "doc": "015.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：电风扇颜色、表格所在页码、圆形线圈表包含规格区、电风扇表包含 Specifications 区。",
+    "table_hint": "Circular Coil and Electric Fan",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "149",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "150",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "151",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "number"
+  },
+  {
+    "id": "152",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "153",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "154",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "请提取“可见物品之一”对应的值。",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "155",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "请提取“可见物品之二”对应的值。",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "156",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "请提取“Leads Set 组成”对应的值。",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "157",
+    "doc": "016.jpg",
+    "question_type": "extract",
+    "question": "请提取“Leads Set 材质”对应的值。",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "string"
+  },
+  {
+    "id": "158",
+    "doc": "016.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：Leads Set 数量单位、第一页脚注格式、Photoelectric 是否带红字标题、Leads Set 是否含图片/示意表。",
+    "table_hint": "Photoelectric and Leads Set",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "159",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "160",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "161",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "number"
+  },
+  {
+    "id": "162",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "163",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "164",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "请提取“District 1 第一名学校”对应的值。",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "165",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "请提取“District 1 第二名学校”对应的值。",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "166",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "请提取“District 1 第三名学校”对应的值。",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "167",
+    "doc": "017.jpg",
+    "question_type": "extract",
+    "question": "请提取“District 2 第一名学校”对应的值。",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "string"
+  },
+  {
+    "id": "168",
+    "doc": "017.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：District 2 第二名学校、District 1 第一名分数、District 2 第一名分数、页脚。",
+    "table_hint": "Overall Rankings by District",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "169",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "string"
+  },
+  {
+    "id": "170",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "string"
+  },
+  {
+    "id": "171",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "number"
+  },
+  {
+    "id": "172",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "string"
+  },
+  {
+    "id": "173",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "string"
+  },
+  {
+    "id": "174",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "请提取“Teatro principal 消耗”对应的值。",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "number"
+  },
+  {
+    "id": "175",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "请提取“Casa Consistorial 消耗”对应的值。",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "number"
+  },
+  {
+    "id": "176",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "请提取“Nuevas oficinas 消耗”对应的值。",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "number"
+  },
+  {
+    "id": "177",
+    "doc": "018.jpg",
+    "question_type": "extract",
+    "question": "请提取“Servicios generales 合计项数量”对应的值。",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "number"
+  },
+  {
+    "id": "178",
+    "doc": "018.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：标黄服务、标蓝分组、表格页码、文件主题。",
+    "table_hint": "Datos de consumo estimado",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "179",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "该文件中主表或主区域的标题是什么？",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "string"
+  },
+  {
+    "id": "180",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "该表主要使用哪种语言或语言组合？",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "string"
+  },
+  {
+    "id": "181",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "请给出该表可见主表的列数；如果图片基本为空则填写 0。",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "number"
+  },
+  {
+    "id": "182",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "该表最左侧的表头或字段名是什么？",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "string"
+  },
+  {
+    "id": "183",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "该表最右侧的表头或字段名是什么？",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "string"
+  },
+  {
+    "id": "184",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "请提取“1.1 表第一个 gaminių pogrupis”对应的值。",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "string"
+  },
+  {
+    "id": "185",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "请提取“1.1 表第一个水流值”对应的值。",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "number"
+  },
+  {
+    "id": "186",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "请提取“1.2 表第一个 gaminių pogrupis”对应的值。",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "string"
+  },
+  {
+    "id": "187",
+    "doc": "019.jpg",
+    "question_type": "extract",
+    "question": "请提取“1.2 表第一个水流值”对应的值。",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "number"
+  },
+  {
+    "id": "188",
+    "doc": "019.jpg",
+    "question_type": "thinking",
+    "question": "请按表中顺序列出以下字段的答案：1.3 表第一个 gaminių pogrupis、1.3 表第一个水流值、主要单位、表格数量。",
+    "table_hint": "Santykinis ir maksimalusis vandens srautas",
+    "answer_format": "json_array"
+  }
+]

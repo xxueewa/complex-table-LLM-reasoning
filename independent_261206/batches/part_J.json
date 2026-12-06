@@ -1,0 +1,402 @@
+[
+  {
+    "id": "839",
+    "doc": "087.png",
+    "question_type": "structure",
+    "question": "请恢复 87.png 中“Classification Results Heatmap”的表头行结构。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "json"
+  },
+  {
+    "id": "840",
+    "doc": "087.png",
+    "question_type": "extract",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data1-Recall 的值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "841",
+    "doc": "087.png",
+    "question_type": "extract",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Banana 在 Data2-Orig-Precision 的值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "842",
+    "doc": "087.png",
+    "question_type": "extract",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Grapes 在 Data2-Exp3-Recall 的值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "843",
+    "doc": "087.png",
+    "question_type": "extract",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Mango 在 Data2-Orig-Precision 的值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "844",
+    "doc": "087.png",
+    "question_type": "extract",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Orange 在 Data1-F1 的值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "845",
+    "doc": "087.png",
+    "question_type": "extract",
+    "question": "请从 87.png 的“Classification Results Heatmap”中提取：Apple 在 Data2-Exp4-F1 的值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "846",
+    "doc": "087.png",
+    "question_type": "thinking",
+    "question": "请计算 Apple 的 Data1-Precision 与 Data1-Recall 的平均值。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "847",
+    "doc": "087.png",
+    "question_type": "thinking",
+    "question": "请找出 Data1-F1 最低的水果。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "string"
+  },
+  {
+    "id": "848",
+    "doc": "087.png",
+    "question_type": "thinking",
+    "question": "请计算 Banana 在前三个 Data2-Orig 指标的平均值，保留两位小数。",
+    "table_hint": "Classification Results Heatmap",
+    "answer_format": "number"
+  },
+  {
+    "id": "849",
+    "doc": "088.png",
+    "question_type": "structure",
+    "question": "请恢复 88.png 中“Games by Continent”的表头行结构。",
+    "table_hint": "Games by Continent",
+    "answer_format": "json"
+  },
+  {
+    "id": "850",
+    "doc": "088.png",
+    "question_type": "extract",
+    "question": "请从 88.png 的“Games by Continent”中提取：展开的大洲。",
+    "table_hint": "Games by Continent",
+    "answer_format": "string"
+  },
+  {
+    "id": "851",
+    "doc": "088.png",
+    "question_type": "extract",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 City。",
+    "table_hint": "Games by Continent",
+    "answer_format": "string"
+  },
+  {
+    "id": "852",
+    "doc": "088.png",
+    "question_type": "extract",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 Country。",
+    "table_hint": "Games by Continent",
+    "answer_format": "string"
+  },
+  {
+    "id": "853",
+    "doc": "088.png",
+    "question_type": "extract",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 16 的 From 日期。",
+    "table_hint": "Games by Continent",
+    "answer_format": "string"
+  },
+  {
+    "id": "854",
+    "doc": "088.png",
+    "question_type": "extract",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 27 的 City。",
+    "table_hint": "Games by Continent",
+    "answer_format": "string"
+  },
+  {
+    "id": "855",
+    "doc": "088.png",
+    "question_type": "extract",
+    "question": "请从 88.png 的“Games by Continent”中提取：Summer 27 的 To 日期。",
+    "table_hint": "Games by Continent",
+    "answer_format": "string"
+  },
+  {
+    "id": "856",
+    "doc": "088.png",
+    "question_type": "thinking",
+    "question": "请计算可见的 Oceania 奥运记录数量。",
+    "table_hint": "Games by Continent",
+    "answer_format": "number"
+  },
+  {
+    "id": "857",
+    "doc": "088.png",
+    "question_type": "thinking",
+    "question": "请计算 Sydney 年份减 Melbourne 年份。",
+    "table_hint": "Games by Continent",
+    "answer_format": "number"
+  },
+  {
+    "id": "858",
+    "doc": "088.png",
+    "question_type": "thinking",
+    "question": "请找出 Year 较晚的一行的 Season Number。",
+    "table_hint": "Games by Continent",
+    "answer_format": "number"
+  },
+  {
+    "id": "859",
+    "doc": "089.png",
+    "question_type": "thinking",
+    "question": "请恢复 89.png 中红色的方块一共有多少个？",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "json"
+  },
+  {
+    "id": "860",
+    "doc": "089.png",
+    "question_type": "extract",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：最上方左侧红色合并块编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "861",
+    "doc": "089.png",
+    "question_type": "extract",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：黄色小块中位于上方的编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "862",
+    "doc": "089.png",
+    "question_type": "extract",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：紫色大块内黄色小块编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "863",
+    "doc": "089.png",
+    "question_type": "extract",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：底部绿色横条编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "864",
+    "doc": "089.png",
+    "question_type": "extract",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：中部红色大块编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "865",
+    "doc": "089.png",
+    "question_type": "extract",
+    "question": "请从 89.png 的“colored merged-cell layout”中提取：蓝色大块编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "866",
+    "doc": "089.png",
+    "question_type": "thinking",
+    "question": "请计算紫色区域内黄色编号 9 和 10 的和。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "867",
+    "doc": "089.png",
+    "question_type": "thinking",
+    "question": "请计算所有绿色块编号 4、11、18 的和。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "number"
+  },
+  {
+    "id": "868",
+    "doc": "089.png",
+    "question_type": "thinking",
+    "question": "请按从上到下列出最左列可见编号。",
+    "table_hint": "colored merged-cell layout",
+    "answer_format": "json_array"
+  },
+  {
+    "id": "869",
+    "doc": "090.png",
+    "question_type": "structure",
+    "question": "请恢复 90.png 中的整个表格。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "json"
+  },
+  {
+    "id": "870",
+    "doc": "090.png",
+    "question_type": "extract",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 1 中绿色区域显示的文本。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "string"
+  },
+  {
+    "id": "871",
+    "doc": "090.png",
+    "question_type": "extract",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 3-5 中黄色纵向合并区域显示的文本。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "string"
+  },
+  {
+    "id": "872",
+    "doc": "090.png",
+    "question_type": "extract",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 6-8 左侧黄色纵向合并区域显示的文本。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "string"
+  },
+  {
+    "id": "873",
+    "doc": "090.png",
+    "question_type": "extract",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 7 蓝色区域显示的文本。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "string"
+  },
+  {
+    "id": "874",
+    "doc": "090.png",
+    "question_type": "extract",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：Row 8 灰色区域显示的文本。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "string"
+  },
+  {
+    "id": "875",
+    "doc": "090.png",
+    "question_type": "extract",
+    "question": "请从 90.png 的“merged-cell spreadsheet example”中提取：可见总行数。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "number"
+  },
+  {
+    "id": "876",
+    "doc": "090.png",
+    "question_type": "thinking",
+    "question": "请计算包含 RowSpan=\"3\" 的两个合并区域覆盖的行数合计。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "number"
+  },
+  {
+    "id": "877",
+    "doc": "090.png",
+    "question_type": "thinking",
+    "question": "请判断是否存在同时跨行和跨列的合并单元格。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "string"
+  },
+  {
+    "id": "878",
+    "doc": "090.png",
+    "question_type": "thinking",
+    "question": "请计算 Row 1、Row 7、Row 8 中标注 ColumnSpan=\"2\" 的区域数量。",
+    "table_hint": "merged-cell spreadsheet example",
+    "answer_format": "number"
+  },
+  {
+    "id": "879",
+    "doc": "091.png",
+    "question_type": "structure",
+    "question": "请恢复 91.png 中“Actual vs Predicted confusion/percent table”的表头行结构。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "json"
+  },
+  {
+    "id": "880",
+    "doc": "091.png",
+    "question_type": "extract",
+    "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Fail 的 Count。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "881",
+    "doc": "091.png",
+    "question_type": "extract",
+    "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 且 Predicted Pass 的 Count。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "882",
+    "doc": "091.png",
+    "question_type": "extract",
+    "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Fail 的 Count。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "883",
+    "doc": "091.png",
+    "question_type": "extract",
+    "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 且 Predicted Pass 的 Count。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "884",
+    "doc": "091.png",
+    "question_type": "extract",
+    "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Pass 行的 Row Pass。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "885",
+    "doc": "091.png",
+    "question_type": "extract",
+    "question": "请从 91.png 的“Actual vs Predicted confusion/percent table”中提取：Actual Fail 行的 Column Fail。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "886",
+    "doc": "091.png",
+    "question_type": "thinking",
+    "question": "请计算 Count 四个单元格总和。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "887",
+    "doc": "091.png",
+    "question_type": "thinking",
+    "question": "请计算预测正确的 Count 合计。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "number"
+  },
+  {
+    "id": "888",
+    "doc": "091.png",
+    "question_type": "thinking",
+    "question": "请计算 Actual Fail 行 Count 的 Pass 占该行总数的百分比，保留一位小数。",
+    "table_hint": "Actual vs Predicted confusion/percent table",
+    "answer_format": "string"
+  }
+]

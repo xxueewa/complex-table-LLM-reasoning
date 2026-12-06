@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+659	{"row_count":14,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":2,"colspan":1},{"text":"Before Perturb","row":0,"col":1,"rowspan":1,"colspan":3},{"text":"After Perturb","row":0,"col":4,"rowspan":1,"colspan":2},{"text":"ALL","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"SEQ","row":1,"col":2,"rowspan":1,"colspan":1},{"text":"ALLd","row":1,"col":3,"rowspan":1,"colspan":1},{"text":"ALL","row":1,"col":4,"rowspan":1,"colspan":1},{"text":"VP","row":1,"col":5,"rowspan":1,"colspan":1}]}	medium	069 Table1 header rows0-1 (Before/After Perturb, ALL/SEQ/ALLd/ALL/VP), 14x6
+660	61.1	high	069 T1 TAPASBASE row6 col1=61.1
+661	66.7	high	069 T1 TABLEFORMERBASE row7 col4 After ALL=66.7
+662	"15.1%"	high	069 T1 TAPASLARGE row8 col5 VP=15.1%
+663	75.9	high	069 T1 TABLEFORMERLARGE inter row13 col3 ALLd=75.9
+664	61	high	069 T1 TAPASBASE inter row10 col4 After ALL=61.0
+665	"0.1%"	high	069 T1 TABLEFORMERBASE inter row11 col5 VP=0.1%
+666	6.3	high	66.8-60.5=6.3
+667	"TAPASLARGE"	high	VP max 15.1% (TAPASLARGE row8)
+668	0.1	high	72.4-72.3=0.1
+669	{"row_count":9,"col_count":5,"cells":[{"text":"Method","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"GPU","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"MDE/s¹","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"FPS²","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Error³","row":0,"col":4,"rowspan":1,"colspan":1}]}	medium	070 TableII header row0 Method/GPU/MDE/s/FPS/Error, 9x5
+670	"GeForce GTX 680"	high	070 row1 col1 GPU=GeForce GTX 680
+671	5.55	high	070 CostFilter row2 col4 Error=5.55
+672	46	high	070 RealtimeBFV row4 col3 FPS=46
+673	194.8	high	070 ESAW row6 col2 MDE/s=194.8
+674	"Quadro FX 5800"	high	070 DCBGrid row8 col1 GPU=Quadro FX 5800
+675	9.82	high	070 RealTimeGPU row7 col4 Error=9.82
+676	157.8	high	215.7-57.9=157.8
+677	"Our Method"	high	FPS max 90 (Our Method)
+678	5.35	high	10.90-5.55=5.35
+679	{"row_count":39,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	medium	071 Table1 header rows0-3 (化学成分/主要成分/杂质不大于/元素符号/其他元素), 39x25
+680	"GB/T 3620.1—2016"	high	071 top-right standard GB/T 3620.1—2016
+681	[0.15,0.1,0.03,0.015,0.15]	high	071 TA0 row4 cols18-22 Fe,C,N,H,O=0.15,0.10,0.03,0.015,0.15
+682	"4.0~5.5"	high	071 TA6 row18 col3 Al=4.0~5.5
+683	"Ti-8Al-1Mo-1V"	high	071 TA11 row26 col1 nominal=Ti-8Al-1Mo-1V
+684	"4.0~6.0"	high	071 TA14 row30 col10 Zr=4.0~6.0
+685	"表1 工业纯钛、α型和近α型钛合金牌号和化学成分"	high	071 left vertical title 表1 工业纯钛、α型和近α型钛合金牌号和化学成分
+686	0.3	high	TA0 Fe 0.15 + O 0.15 = 0.3
+687	"否"	medium	TA14=Ti-2.3Al-11Sn-5Zr-1Mo-0.2Si, no Cu
+688	"杂质，不大于"	high	071 header row1 杂质，不大于 spans Fe,C,N,H,O + 其他元素
+689	{"row_count":24,"col_count":25,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":23},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":16},{"text":"杂质，不大于","row":1,"col":18,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Mn","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Ni","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Cu","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Ru","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"Ta","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"Nd","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":18,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":19,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":20,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":21,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":22,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":23,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":23,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":24,"rowspan":1,"colspan":1}]}	low	072 Table1 表1(续) header rows0-3, 24x25 (doc also has 表2 7x20)
+690	2	high	072 extract: PDF共2页
+691	"GB/T 3620.1—2016"	high	072 page1 top-right standard号
+692	"表1（续）"	high	072 page1 left vertical title 表1（续）
+693	"表2 β型和近β型钛合金牌号及化学成分"	high	072 page1 right vertical title 表2 β型和近β型钛合金牌号及化学成分
+694	"Ti-5Mo-5V-8Cr-3Al"	high	072 Table2 TB2 row4 col1=Ti-5Mo-5V-8Cr-3Al
+695	"3.0~4.5"	high	072 Table2 TB4 row6 col3 Al=3.0~4.5
+696	"是"	high	072 page1 has 表1(续) and 表2
+697	4	high	TB2 Ti-5Mo-5V-8Cr-3Al: Mo,V,Cr,Al=4 elements
+698	"TB4"	high	072 Table2 V col: TB4 row6 col5=9.0~10.5
+699	{"row_count":17,"col_count":20,"cells":[{"text":"合金牌号","row":0,"col":0,"rowspan":4,"colspan":1},{"text":"名义化学成分","row":0,"col":1,"rowspan":4,"colspan":1},{"text":"化学成分（质量分数）/%","row":0,"col":2,"rowspan":1,"colspan":18},{"text":"主要成分","row":1,"col":2,"rowspan":1,"colspan":11},{"text":"杂质，不大于","row":1,"col":13,"rowspan":1,"colspan":7},{"text":"Ti","row":2,"col":2,"rowspan":2,"colspan":1},{"text":"Al","row":2,"col":3,"rowspan":2,"colspan":1},{"text":"Si","row":2,"col":4,"rowspan":2,"colspan":1},{"text":"V","row":2,"col":5,"rowspan":2,"colspan":1},{"text":"Cr","row":2,"col":6,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":7,"rowspan":2,"colspan":1},{"text":"Zr","row":2,"col":8,"rowspan":2,"colspan":1},{"text":"Nb","row":2,"col":9,"rowspan":2,"colspan":1},{"text":"Mo","row":2,"col":10,"rowspan":2,"colspan":1},{"text":"Pd","row":2,"col":11,"rowspan":2,"colspan":1},{"text":"Sn","row":2,"col":12,"rowspan":2,"colspan":1},{"text":"Fe","row":2,"col":13,"rowspan":2,"colspan":1},{"text":"C","row":2,"col":14,"rowspan":2,"colspan":1},{"text":"N","row":2,"col":15,"rowspan":2,"colspan":1},{"text":"H","row":2,"col":16,"rowspan":2,"colspan":1},{"text":"O","row":2,"col":17,"rowspan":2,"colspan":1},{"text":"其他元素","row":2,"col":18,"rowspan":1,"colspan":2},{"text":"单一","row":3,"col":18,"rowspan":1,"colspan":1},{"text":"总和","row":3,"col":19,"rowspan":1,"colspan":1}]}	medium	073 Table1 表2(续) header rows0-3, 17x20
+700	13	high	073 data rows TB5-TB17 = 13 materials
+701	"1.6~2.2"	high	073 TB6 row5 col7 Fe=1.6~2.2
+702	"TB8"	low	Impurity sum Fe+C+N+H+O max TB8=0.685; largest single Fe 0.40
+703	1	low	Zr>1.5: only TB9 3.5~4.5 (TB17 0.5~2.5 below)
+704	"2.5~3.5, 2.6~3.4, —, 2.5~3.5, 3.0~4.0, 2.5~3.5, —, —, 3.0~4.5, —, 3.5~4.5, 2.5~3.5, 3.5~5.5"	low	Al column rows TB5-TB17: 2.5~3.5,2.6~3.4,—,2.5~3.5,3.0~4.0,2.5~3.5,—,—,3.0~4.5,—,3.5~4.5,2.5~3.5,3.5~5.5
+705	8	high	Mo>0.5: TB7,TB8,TB9,TB10,TB11,TB15,TB16,TB17 = 8
+706	"是"	high	073 page1 表2(续)+表3, page2 表3(续) same GB/T 3620.1
+707	4	medium	2 pages x 2 main tables on page1 = 4
+708	"Nb"	medium	TB14 Ti-45Nb: Nb 42.0~47.0 largest specified element
+709	{"row_count":8,"col_count":4,"cells":[{"text":"Invoice #123456789","row":0,"col":0,"rowspan":1,"colspan":3},{"text":"14 January 2025","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Pay to: Acme Billing Co. 123 Main St. Cityville, NA 12345","row":1,"col":0,"rowspan":1,"colspan":2},{"text":"Customer: John Smith 321 Willow Way Southeast Northwesternshire, MA 54321","row":1,"col":2,"rowspan":1,"colspan":2},{"text":"Name / Description","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"Qty.","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"@","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Cost","row":2,"col":3,"rowspan":1,"colspan":1}]}	medium	074 header rows0-2 (Invoice#/date, Pay to/Customer, Name/Qty/@/Cost), 8x4
+710	"123456789"	medium	074 invoice cell Invoice #123456789
+711	"14 January 2025"	high	074 date cell 14 January 2025
+712	"Acme Billing Co."	high	074 Pay to Acme Billing Co.
+713	"John Smith"	high	074 Customer John Smith
+714	[1000,0.01,10]	high	074 Paperclips row3: Qty1000 @0.01 Cost10.00
+715	"118.80"	medium	074 Grand Total row7 col3 = $ 118.80
+716	110	high	10.00+100.00=110
+717	110	high	8.80/0.08=110
+718	118.8	high	110.00+8.80=118.80
+719	{"row_count":18,"col_count":13,"cells":[{"text":"Common","row":0,"col":0,"rowspan":3,"colspan":1},{"text":"Common Stock","row":0,"col":1,"rowspan":1,"colspan":4},{"text":"Investor Rounds","row":0,"col":5,"rowspan":1,"colspan":6},{"text":"Exit","row":0,"col":11,"rowspan":1,"colspan":2},{"text":"Founders' Shares","row":1,"col":1,"rowspan":1,"colspan":2},{"text":"Stock Options","row":1,"col":3,"rowspan":1,"colspan":2},{"text":"Round 1","row":1,"col":5,"rowspan":1,"colspan":3},{"text":"Round 2","row":1,"col":8,"rowspan":1,"colspan":3},{"text":"$20000000","row":1,"col":11,"rowspan":1,"colspan":1},{"text":"Multiple","row":1,"col":12,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"$","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"Shares","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"%","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"","row":2,"col":12,"rowspan":1,"colspan":1}]}	medium	075 Table1 header rows0-2 (Common/Common Stock/Investor Rounds/Exit + subheaders), 18x13
+720	100000	high	075 Variables: Stk Options=100000
+721	"$750000"	medium	075 Variables: Round 1 Premoney Valuation=$750000
+722	"$250000"	medium	075 Variables: Round 1 Raise=$250000
+723	"$3000000"	medium	075 Variables: Round 2 Premoney value=$3000000
+724	"$1000000"	medium	075 Variables: Round 2 Raise=$1000000
+725	888889	high	075 Total row15 col9 Round2 Shares=888889
+726	1000000	high	Premoney 750000 + Raise 250000 = 1000000 (table row17)
+727	9000000	high	075 Total Founders row6 col11 Exit=$9000000
+728	20000000	high	Total Common 11250000 + Total Investor Rounds 8750000 = 20000000
+729	{"row_count":27,"col_count":2,"cells":[{"text":"Income Statement:","row":0,"col":0,"rowspan":1,"colspan":2},{"text":"Revenue:","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Year 1","row":1,"col":1,"rowspan":1,"colspan":1}]}	medium	076 header rows0-1 (Income Statement: colspan2; Revenue:/Year 1), 27x2
+730	900	high	076 row2 Online Courses=900
+731	100	high	076 row3 Resume/CV=100
+732	1000	high	076 row4 Total Revenue=1000
+733	100	medium	076 row8 Total COGS shown (100) -> 100
+734	200	high	076 row19 Operating Income=200
+735	"15.0%"	medium	076 row26 Net Income Margin=15.0%
+736	900	high	1000-100=900 (matches Total Gross Profit)
+737	700	high	300+250+150=700
+738	"15.0%"	medium	150/1000=15.0%
+739	{"row_count":37,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]}	low	077 Balance Sheets header row0 (blank/Dec 31 2021/Dec 31 2020), 37x3
+740	7804784	high	077 BS Total Assets 2021=7804784
+741	749988	high	077 BS Total current liabilities 2020=749988
+742	5541352	high	077 IS NET SALES 2021=5541352
+743	2.03	high	077 IS Diluted 2019=2.03
+744	1155741	high	077 CF Net cash provided by operating 2021=1155741
+745	797957	high	077 CF Cash end of year 2019=797957
+746	1602068	high	7804784-6202716=1602068
+747	3108513	high	5541352-2432839=3108513
+748	3894904	high	1377475+1409594+1107835=3894904

@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+719	OK		high	075 Table1 表头 r0-r2 共22格与extract逐格一致（Common rowspan3、Exit下$20000000/Multiple各colspan1、r2c11-12为空）
+720	OK		high	Table2 r2 'Stk Options' 右邻 r2c1=100000，与Table1 r7c3同值
+721	OK		high	Table2 r1 'Round 1 Premoney Valuation' 右邻 r1c3='$750000'
+722	OK		high	Table2 r2c3='$250000'（Round 1 Raise 右邻）
+723	OK		high	Table2 r1c5='$3000000'（Round 2 Premoney value 右邻）
+724	OK		high	Table2 r2c5='$1000000'（Round 2 Raise 右邻）
+725	OK		high	Table1 r15 Total c9=888889（Round 2 Shares 列），666667+222222勾稽
+726	OK		high	Table1 r17 Post-money Valuation c5='$1000000'，750000+250000=1000000
+727	OK		high	Table1 r6 Total Founders c11='$9000000'（Exit 金额列）
+728	OK		high	r8 Total Common c11=11250000 加 r14 Total Investor Rounds c11=8750000 得 20000000，等于r15c11
+729	OK		high	076 表头2行：r0 'Income Statement:' colspan2，r1 'Revenue:'+'Year 1'，与extract表头行数=2逐格一致
+730	OK		high	r2 '(+) Online Courses:' c1=900
+731	OK		high	r3 '(+) Resume/CV Editing and Coaching:' c1=100
+732	OK		high	r4 Total Revenue: c1=1000，900+100勾稽
+733	OK		high	r8 Total COGS c1='(100)'，按extract括号为负得-100
+734	OK		high	r19 Operating Income: c1=200，900-700勾稽
+735	OK		high	r26 Net Income Margin c1='15.0%'，逐字一致
+736	OK		high	1000-100=900，等于r12 Total Gross Profit c1=900
+737	OK		high	r15-17为(300)/(250)/(150)，按extract负值口径合计-700，等于r18 '(700)'
+738	OK		high	150/1000=0.15即15.0%，与r26印值15.0%一致
+739	UNSURE	{"row_count":1,"col_count":3,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"December 31, 2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"December 31, 2020","row":0,"col":2,"rowspan":1,"colspan":1}]} | {"row_count":1,"col_count":4,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"2021","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"2020","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"2019","row":0,"col":3,"rowspan":1,"colspan":1}]}	mid	题面/hint为文档级名，77含三表：Balance Sheets表头1×3（当前，与Table1 r0全一致），Income Statement/Cash Flows为1×4（空加2021/2020/2019），所指表未定
+740	OK		high	Table1 r16 Total Assets c1(2021)=7804784
+741	OK		high	Table1 r25 Total current liabilities c2(2020)=749988，六项和勾稽
+742	OK		high	Table2 r1 NET SALES c1(2021)=5541352
+743	OK		high	Table2 r12 Diluted（每股）c3(2019)=2.03，非r15加权股数546608
+744	OK		high	Table3 r22 Net cash provided by operating activities c1(2021)=1155741
+745	OK		high	Table3 r39 end of year c3(2019)=797957（r38c2同为2020期初值）
+746	OK		high	Table1 r16c1-c2：7804784-6202716=1602068
+747	OK		high	Table2 r1-r2 c1：5541352-2432839=3108513，等于r3 GROSS PROFIT
+748	OK		high	Table2 r9：1377475+1409594+1107835=3894904
+749	OK		high	078 表头2行与extract一致：r0c0空rowspan2、'Year Ended December 31,' colspan3、r1 2015/2016/2017
+750	OK		high	r2 Net product sales c3(2017)=118573
+751	OK		high	r3 Net service sales c2(2016)=41322
+752	OK		high	r4 Total net sales c1(2015)=107006
+753	OK		high	r6 Cost of sales c3(2017)=111934
+754	OK		high	r21 Net income c2(2016)=2371
+755	OK		high	r23 Diluted earnings per share c3(2017)=6.15
+756	OK		high	r4c3-r12c3：177866-173760=4106
+757	OK		high	r21c1-c3：596+2371+3033=6000
+758	OK		high	r2c3-r3c3：118573-59293=59280
+759	OK		high	079 表头2行与extract一致：r0c0空rowspan2、'Year Ended December 31,' colspan3、r1年度列
+760	OK		high	r2 BEGINNING OF PERIOD c1(2015)=14557
+761	OK		high	r17 经营净额 c3(2017)=18434
+762	OK		high	r23 Purchases of marketable securities c2(2016)='(7756)'转-7756
+763	OK		high	r24 投资净额 c3(2017)='(27819)'转-27819
+764	OK		high	r30 筹资净额 c3(2017)=9860
+765	OK		high	r33 END OF PERIOD c3(2017)=20522
+766	OK		high	r33c3-r2c3：20522-19334=1188，等于r32c3
+767	OK		high	r37c1-c3：273+412+957=1642
+768	UNSURE	23765 | -3789	mid	r22c3=9988，r23c3='(13777)'；括号取负则9988-(-13777)=23765（当前），按绝对值口径9988-13777=-3789，符号口径未决
+769	OK		mid	Balance Cash(r16)与Closing Cash Balance(r45)六年度值一致；extract行号0基为45（1基46）
+770	OK		high	r45 Closing Cash Balance c2(2013)=181210
+771	OK		high	r2 Revenue c6(2017)=158311
+772	OK		high	r13 Net Earnings c1(2012)=2474（r32同值）
+773	OK		high	r20 Total Assets c5(2016)=295951
+774	OK		high	r35 Cash from Operations c3(2014)=37505
+775	OK		high	r28 Shareholder's Equity c6(2017)=293627；r25同名分区行六列均为空
+776	OK		high	158311-58575=99736，等于r4 Gross Profit c6
+777	OK		high	r45c2-c1：181210-167971=13239，等于r43c2
+778	OK		high	r13 2012-2017依次2474/11791/21075/26713/28227/33346，最高2017

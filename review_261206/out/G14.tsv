@@ -1,0 +1,61 @@
+id	verdict	proposed	confidence	reason
+779	OK		high	Table1 表头 row0-1 共 5 列：SCHOOL/BOARD rowspan=2，CLASSES colspan=3 下辖 CLASS/STRENGTH/SPORTS，逐格与 extract 一致
+780	OK		high	Table1 r2c1 ABC Public School 的 BOARD=CBSE（rowspan=2 覆盖 XI/XII 两行），一致
+781	OK		high	Table1 r2c3 ABC/XI/STRENGTH=65，一致
+782	OK		high	Table1 r3c4 ABC/XII/SPORTS=Sports facility is not available for this class，逐字一致
+783	OK		high	Table1 r4c3 XYZ/X/STRENGTH=45，一致
+784	OK		high	Table1 r6c3 XYZ/XII/STRENGTH=82；r4c3 的 45 属 X 班，未跨行误取，一致
+785	OK		high	Table1 r5c4 XYZ/XI/SPORTS=Sports facility is available for this class，一致
+786	OK		high	65(r2c3)+40(r3c3)=105，ABC 仅 XI/XII 两班，算术正确
+787	OK		high	45(r4c3)+38(r5c3)+82(r6c3)=165，XYZ 为 X/XI/XII 三班，算术正确
+788	OK		high	全表 STRENGTH 最大 82 位于 r6 XYZ Public School/XII，次高 65(ABC XI)，判定正确
+789	OK		high	Table1 表头 row0-1 共 12 列，「其中」colspan=3 下辖人工费/机械费/管理费，其余列 rowspan=2，逐格一致
+790	OK		high	其他文字：标题「表1-2 分部分项工程量清单及计价表（ 号清单）」，含括号内空格，逐字一致
+791	OK		high	其他文字：表头上方右侧页码「第 7 页 共 10 页」（第 8 页为底部续页表头），一致
+792	OK		high	Table1 r2 序号24 项目名称=现浇构件钢筋（特征 HRB400），一致
+793	OK		high	Table1 r2c5 序号24 工程量=2.238（单位 t），一致
+794	OK		high	Table1 r7 序号28 项目名称=塑料管，一致
+795	OK		high	Table1 r6「污水」小计行 c7 合价=82809，一致
+796	OK		high	合价 10260(r2)+619(r3)+1329(r4)+578(r5)=12786，未误含小计 82809，正确
+797	OK		high	污水小计 r6：人工费 12403(c8)+机械费 3793(c9)=16196，正确
+798	OK		high	Table1 r6 仅名称列有值「污水」，其余序号/编码/工程量等列空，分组小计行判定正确
+799	OK		high	Table1 表头 row0-1 共 7 列，Error rate colspan=2 下辖 X/Y 与 %age，其余 rowspan=2，逐格一致
+800	OK		high	Table1 r3 Breast pathology c3 Total fields=35184（48×733），一致
+801	OK		high	Table1 r4 Clinical follow-up c4 Fields with errors=2，一致
+802	OK		high	Table1 r5 Patient consent c6 %age=0.26；c5 X/Y=0.0026 未混列，一致
+803	OK		high	Table1 r7 Demographics c1 A=20，一致
+804	OK		high	Table1 r8 Specimen accession c4 Fields with errors=63，一致
+805	OK		high	Table1 r9 Total 行 c3 Total fields=81714，一致
+806	OK		high	188(r3)+2(r4)+11(r5)=201，均为 High Risk Errors 三个子项的 c4 值，正确
+807	OK		high	6960(r7)+18676(r8)=25636，均为 Low Risk Errors 两个子项的 c3 值，正确
+808	OK		high	c6 %age 各表单 0.53/0.01/0.26/0.13/0.34，最大 0.53=Breast pathology（Total 0.33 非表单），正确
+809	OK		high	Table1 表头 1 行 12 列，单位并入列名（Density g/m³、Viscosity m²/s 等），与 extract 逐格一致
+810	OK		high	Table1 r5 Ferric Nitrate c2 Vendor=Formosa，一致
+811	OK		high	Table1 r6 n-Pentane c4 Density g/m³=4535.26，一致
+812	OK		high	Table1 r7 Glycol Ether PM c8 Pack size=250.00，当前 250 仅尾零格式差异（单位 kg 在 c9），不判错
+813	OK		high	Table1 r9 Zinc Oxide USP c2 Vendor=LG Chem.，一致
+814	OK		high	Table1 r10 Ortho-Dichlorobenzene c5 Viscosity=95.91，一致
+815	OK		high	Table1 r14 Phosphoric Acid 85% c11 Last update=April 25, 2017，一致
+816	OK		high	364.04(r5c4)+4535.26(r6c4)=4899.30，当前 4899.3 为尾零格式差异，数值正确
+817	UNSURE	Stearalkonium Chloride, Guar Gum | Stearalkonium Chloride	mid	c3 最大值 0.9658 并列两行：r8 Stearalkonium Chloride 与 r13 Guar Gum；gold 取单名或全部无法由 extract 确定
+818	OK		high	105.00(r10c8)+100.00(r11c8)=205.00，当前 205 为尾零格式差异，数值正确
+819	OK		high	Table1 表头 1 行 9 列，单位 MT/M$ 并入列名，与 extract 逐格一致
+820	OK		high	Table1 r1 DowDuPont 汇总行 c1 Status=Warning，一致
+821	OK		high	Table1 r1 DowDuPont 汇总行 c2 Planned MT=244.97，一致
+822	OK		high	Table1 r2 Ammonium Persulfate c3 Produced MT=61.67（c2 Planned 38.48 未混列），一致
+823	OK		high	Table1 r3 Caustic Potash c1 Status=Warning，一致
+824	OK		high	Table1 r6 Formosa 汇总行 c8 Sold Total M$=11026.43，一致
+825	OK		high	Table1 r10 LG Chem. 汇总行 c1 Status=Risk，一致
+826	OK		high	r1 DowDuPont：Produced 281.46 − Planned 244.97 = 36.49，方向与数值正确
+827	OK		high	r6 Formosa：Sold Europe 15712.75 + Sold Asia 18048.81 = 33761.56，正确
+828	OK		high	三个生产商汇总行 Planned：DowDuPont 244.97 > LG Chem. 212.62 > Formosa 191.89，EDTA Plant 76.51 更低，正确
+829	OK		high	Table1 表头 1 行 5 列 id/entry_id/field_id/slug/value，无合并无单位行，逐格一致
+830	OK		high	Table1 r1（id=45）slug=first_name，value=Sandeep，一致
+831	OK		high	Table1 r2（id=46）slug=last_name，value=Singh，一致
+832	OK		high	Table1 r3（id=47）entry_id=5 且 slug=email_id，value=kamboj@yahoo.com，一致
+833	OK		high	Table1 r6（id=50）entry_id=5 且 slug=country，value=India，一致
+834	OK		high	Table1 r12（id=56）entry_id=6 且 slug=first_name，value=Nitin，一致
+835	OK		high	Table1 r15（id=59）entry_id=6 且 slug=phone_number，value=343242423432，一致
+836	OK		high	entry_id=5：first_name r1c4=Sandeep 与 last_name r2c4=Singh 拼接，顺序正确
+837	OK		high	entry_id=5 为 r1-r11（id 45-55）共 11 行；entry_id=6 为 r12-r16 共 5 行，计数正确
+838	OK		high	Table1 r14（id=58）entry_id=6 且 slug=email_id，value=example@gmail.com，一致

@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+189	"Program 1.1: Food regulatory activity and services to the Minister and Parliament"	high	020 Table1 in-image bold title row
+190	"English"	high	020 image all English (financial statement)
+191	6	high	020 Table1: 1 item col + 5 year cols = 6
+192	"（无表头文字，该列为项目名称列）"	low	020 Table1 row0 col0 header cell is blank in image
+193	"2015-16 Forward year 3"	high	020 Table1 rightmost header cell (col5)
+194	22429	high	020 Table1 Total for Program 1.1, 2011-12 col
+195	21572	high	020 Table1 Total expenses for Outcome 1, 2012-13 col
+196	0	medium	020 2013-14 Operating deficit cell shows '-' (nil) so 0
+197	2169	low	020 no 'own-source income' row; closest Revenues from independent sources 2015-16 = 2169
+198	[129, 129, "$'000", 5]	high	020 Table2 avg staffing 129/129; unit row $'000; 5 year cols
+199	"Material composition limits"	medium	021 no in-image title; hint/table name used as title
+200	"English"	high	021 English header Material/C%/Si%
+201	3	high	021 Material, C%, Si% = 3 cols
+202	"Material"	high	021 header col0
+203	"Si%"	high	021 header col2
+204	"≤0.3"	high	021 ASTM A216-16 WCB row, C% cell
+205	"≤0.6"	high	021 ASTM A216-16 WCB row, Si% cell
+206	"≤0.08"	high	021 ASTM A182-16 F316 row, C% cell
+207	"0.38-0.48"	high	021 ASTM A193-16 B7M row, C% cell
+208	["0.220", "0.450", 8, 16]	medium	021 B7M Si% =0.220; 2HM C% =0.450; 4 red limit rows x2 =8 red; 8 value rows x2 =16 green
+209	"Statement of financial position"	medium	022 no in-image title; hint/table name used as title
+210	"English"	high	022 image all English
+211	6	high	022 Table1: 1 item col + 5 year cols = 6
+212	"（无表头文字，该列为项目名称列）"	low	022 Table1 row0 col0 header cell is blank in image
+213	"Forward estimate 2015-16"	high	022 Table1 rightmost header cell (col5)
+214	12884	high	022 Total assets, 2011-12 col
+215	13178	high	022 Total assets, 2012-13 col
+216	7615	high	022 Total liabilities, 2013-14 col
+217	5563	high	022 Total equity, 2015-16 col
+218	[2806, 6485, 5735, 5]	high	022 Cash 2011-12=2806; Receivables 2012-13=6485; Employee provisions 2014-15=5735; 5 year cols
+219	36.6	high	023 max Visits = 6652 (Area 10); its Malaria prevalence = 36.6
+220	"English"	high	023 image all English
+221	9	high	023 Areas..aOR = 9 cols
+222	"Areas"	high	023 header col0
+223	"aOR (95% CI)‡"	high	023 rightmost header cell (col8)
+224	4992	high	023 Total row, Children col
+225	20827	high	023 Total row, Visits col
+226	5045	high	023 Total row '5045 (33.1)' -> n = 5045
+227	10189	high	023 Total row '10189 (66.9)' -> n = 10189
+228	[2175, 3418, 34.7, 21]	medium	023 Total non-user 2175/3418; Total prevalence 34.7; 21 Areas
+229	"Services performed and frequency"	medium	024 in-image top-left header 'Services Performed'; figure title from hint
+230	"English"	high	024 image all English
+231	7	high	024 finest level: 1 row-name col + 3 + 3 = 7
+232	"Services Performed"	high	024 header cell row0 col0 (rowspan 2)
+233	"Total"	high	024 rightmost header (Small Commercial Total)
+234	236	high	024 Sample Size row, Residential Inland
+235	65	high	024 Sample Size row, Small Commercial Mild
+236	"51%"	high	024 Routine tune up row, Residential Total
+237	61	high	024 Routine tune up row, Small Commercial Mild = 61%
+238	[20, 2, 10, 2]	medium	024 Have never had equipment serviced Residential Inland=20; Don't recall Residential Total=2; 025 Once every two years Inland=10; 2 customer sections
+239	[297, 300]	high	025 Sample Size row: Residential Total 297, Small Commercial Total 300
+240	"36%"	medium	025 Never row, Residential Inland cell shows 36 (percentage table)
+241	0	low	025 Three or more times a year, Residential Mild cell is '--' (no data)
+242	[9, "7%", 8, 14, 17, 16]	high	025 Two times a year row, left to right
+243	["Once a year or annually", "Never"]	high	025 Residential Total: 15 and 33 are >=15; others <15
+244	["Never", 33]	high	025 Residential Total max (excl Sample Size 297) = Never 33
+245	["Once every two years", "Once every three years"]	high	025 Residential Total both 10
+246	"小型商业客户（Small Commercial Customers）"	high	025 Don't know/Refused Total: 4 (commercial) > 2 (residential)
+247	1194	high	025 Sample Size 236+61+297+235+65+300 = 1194
+248	["Once every two years", "Once every three years", "Once every four years or less frequently", "Don’t know/Refused"]	high	025 Small Commercial Total: 6,2,5,4 are <10
+249	[3, 1, 0, 0]	medium	026 Wrong Dose: 1Q=3, 2Q=1, 3Q/4Q blank (0)
+250	"English"	high	026 image all English
+251	8	high	026 blank col + Units + 6 period cols = 8
+252	"（无表头文字，该列为差错类型列）"	low	026 header row col0 cell is blank in image
+253	"YTD"	high	026 rightmost header (col7)
+254	11	high	026 Total row, Baseline 4Q2016
+255	30	high	026 Total row, 1Q2017
+256	12	high	026 Total row, 2Q2017
+257	8	high	026 Total row, 3Q2017
+258	[1, 51, 4, 14]	high	026 Total 4Q2017=1, Total YTD=51, Wrong Patient YTD=4, Procedure Not Followed YTD=14
+259	"OCR benchmark table"	medium	027 no in-image title; hint/table name used as title
+260	"中英混合（中文 + English）"	high	027 model/benchmark names English + category labels Chinese
+261	8	high	027 blank col + 7 model cols = 8
+262	"（无表头文字，该列为基准名称列）"	low	027 header row col0 cell is blank in image
+263	"GPT-5.2-2025-12-11"	high	027 rightmost header (col7)
+264	94.6	high	027 GLM-OCR, OmniDocBench v1.5
+265	94.0	high	027 GLM-OCR, OCRBench (Text)
+266	96.5	high	027 GLM-OCR, UniMERNet
+267	85.2	high	027 GLM-OCR, PubTabNet
+268	[86.0, 93.7, 86.1, "GLM-OCR"]	high	027 GLM-OCR TEDs_TEST=86.0, Nanonets-KIE=93.7, Handwritten-Forms=86.1; highlighted model GLM-OCR
+269	"学期课程表"	medium	028 title above table '20_-20_学期第_学期课程表'
+270	"中文"	high	028 Chinese table; course names contain few English words
+271	6	high	028 时间 + 星期一..星期五 = 6 cols
+272	"时间"	high	028 header col0
+273	"星期五"	high	028 header col5
+274	"计算机网络工程"	high	028 院系 line above table
+275	"计算机网络技术"	high	028 专业 line above table
+276	"XX网络1班"	high	028 班级 line above table
+277	"windows网络服务搭建配置与管理(1-15周)"	high	028 Monday periods 1-2 cell
+278	["大学生心理健康教育(1-4周)", "网络设备及应用(1-16周)", "", 5]	medium	028 Wed p1-2; Fri p9-10; no lunch row in table (empty); 5 weekday cols

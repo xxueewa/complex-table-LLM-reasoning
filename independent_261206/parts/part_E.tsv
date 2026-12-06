@@ -1,0 +1,91 @@
+id	answer_json	confidence	basis
+369	"Initial dye concentration"	high	038 Table1 row x3 = Initial dye concentration (mg L-1)
+370	"英文"	high	038 all tables in English
+371	6	high	038 main Factor/Levels table: 6 finest columns
+372	"Factor"	high	038 header row0 col0
+373	"Levels"	high	038 header row0 last cell 'Levels'
+374	"25, 30, 35"	medium	038 Temperature row: -1/0/1 = 25/30/35
+375	"4, 6, 8"	medium	038 pH row: -1/0/1 = 4/6/8
+376	"4, 6, 8"	medium	038 Initial dye conc row: -1/0/1 = 4/6/8
+377	"50, 100, 150"	medium	038 Mesh size row: -1/0/1 = 50/100/150
+378	[8.635, 84.172, "x1–x4", 4]	medium	038 Table3 HCMM pore vol 8.635, size 84.172; coded names x1-x4; 4 factors
+379	"不正确"	high	039 income coeffs 0.1019,0.0841,0.0999,0.1065 not monotonic decreasing
+380	"英文"	high	039 table all English
+381	6	high	039 header finest layer 6 columns
+382	"Variable"	high	039 row0 col0
+383	"Bootstrap SE*"	medium	039 rightmost column header (last col of finest header row)
+384	"-0.0014"	medium	039 Age row EQ-5D utility coefficient -0.0014
+385	0.017	high	039 Gender Female cell 0.0170
+386	0.0999	high	039 Income $60-80K EQ-5D coefficient 0.0999
+387	"$80 K and +"	high	039 max positive income coeff 0.1065 at Income: $80 K and +
+388	[0.1028, 0.0877]	medium	039 Multiple R2 0.1028 / Adjusted 0.0877 of EQ-5D model
+389	132	high	040 Current smoker Control N = 132
+390	"英文"	high	040 both tables English
+391	6	high	040 tables have 6 columns
+392	"Gender"	low	040 leftmost header cell blank; first leftmost field label = Gender
+393	"P"	high	040 rightmost header P
+394	938	high	040 header Control N = 938
+395	962	high	040 header Case N = 962
+396	343	high	040 Women control count 343
+397	363	high	040 Women case count 363
+398	[14.1, 18.0, 54.5, 55.1]	high	040 smoker % 14.1/18.0; Age mean 54.5/55.1
+399	"A"	high	041 Young Total contact area A=142.877 > C=142.342 > B=131.852
+400	"英文"	high	041 tables English
+401	8	high	041 main table 8 columns (Subjects,Mask,A,B,C,A,B,C)
+402	"Subjects"	high	041 row0 col0
+403	"Maximum mean pressure (kPa)"	medium	041 rightmost metric block header in image
+404	"142.877±6.584"	high	041 Young/Total/Contact area/A cell
+405	"131.852±10.934"	high	041 Young/Total/Contact area/B cell
+406	"592.178±95.362"	high	041 Elderly/Total/Maximum force/A cell
+407	"270.869±70.830"	high	041 Young/Total/Peak pressure/A cell
+408	["213.564±45.475", 2, 3, 4]	high	041 Elderly Total Peak pressure C; 2 groups; 3 mask types; 4 metric blocks
+409	["应用广度", "应用深度"]	high	043 应用能力 rows: 应用广度, 应用深度
+410	"中文"	high	043 table all Chinese
+411	3	high	043 header 分类/一级/二级 = 3 columns
+412	"分类"	high	043 header col0
+413	"二级"	high	043 header col2
+414	3	medium	043 top-level 分类 column has 3 entries (产品/应用/生态能力)
+415	"模型能力、工具平台能力、开放性"	medium	043 一级 cells under 产品能力
+416	"应用广度"	high	043 first 一级 under 应用能力
+417	"应用生态"	high	043 一级 under 生态能力
+418	["功能丰富度", "对用户数据隐私保护、数据安全措施", "已覆盖的行业数"]	high	043 工具平台能力 first 二级; 开放性 second 二级; 应用广度 二级
+419	"中标项目表"	low	044 image has no caption; used table name '中标项目表'
+420	"中文"	high	044 table in Chinese
+421	7	high	044 header 7 cells
+422	"标段（包）编号"	high	044 header col0
+423	"合同签订时间"	high	044 header last cell
+424	"A3304810620000488001001"	high	044 标段（包）编号 cell (wrapped 2 lines)
+425	"新昌县水利水电局2023-2024年度小额（水利）工程"	high	044 标段（包）名称 cell
+426	"浙江前卫建设有限公司"	high	044 first 中标单位 row
+427	"新昌县佳泰市政园林建设有限公司"	high	044 second 中标单位 row
+428	["10.41%", "合同签订之日起至2024年12月31日，具体项目及工期按每个项目施工合同中确定", "王永平", "2023年4月12日"]	high	044 中标价/工期/项目经理/签订时间 cells (merged over 3 rows)
+429	"FinTabNet and PubTabNet results"	low	045 image has no caption; used table name
+430	"英文"	high	045 table English
+431	4	high	045 Methods/Training Dataset/S-TEDS/TEDS = 4 columns
+432	"Methods"	high	045 header col0
+433	"TEDS"	high	045 header last col
+434	98.63	high	045 FinTabNet VAST S-TEDS 98.63
+435	98.21	high	045 FinTabNet VAST TEDS 98.21
+436	90.1	high	045 PubTabNet TabStructNet TEDS 90.10
+437	95.1	high	045 PubTabNet FLAG-Net TEDS 95.10
+438	[96.31, 97.5, "PTN", 2]	high	045 PubTabNet VAST TEDS 96.31; TSRFormer S-TEDS 97.50; dataset PTN; 2 groups
+439	"上海工业园区88号"	high	046 Pick-Up Locations 接送地点 cell
+440	"中英双语"	high	046 form mixes English labels and Chinese values
+441	6	high	046 row0 has 6 cells (3 field labels + 3 values)
+442	"Vehicle department 用车部门"	medium	046 leftmost field label row0 col0
+443	"Number of passengers 乘车人数"	medium	046 rightmost field label in row0
+444	"合合信息"	high	046 Vehicle department value cell
+445	"2020年5月20日"	high	046 Transport time value cell
+446	"14人"	high	046 Number of passengers value cell
+447	"上海静安区市北 · 云立方A座"	high	046 Destination value cell
+448	["021-88888888", "公务出行", "沪M888888", "合小安"]	medium	046 driver block: contact 021-88888888, reason 公务出行, plate 沪M888888, name 合小安
+449	4	high	047 联系电话 1534914xxxx -> last 4 chars masked
+450	"中文"	high	047 resume mainly Chinese with some English
+451	9	medium	047 basic-info table 9 grid columns incl blank photo cell
+452	"姓名"	high	047 leftmost field label
+453	"出生日期"	medium	047 rightmost field label in first row (photo cell blank)
+454	"雅资"	high	047 姓名 value
+455	"男"	high	047 性别 value
+456	"1992.5"	high	047 出生日期 value
+457	"湖北"	high	047 籍贯 value
+458	["专科", "三峡大学", "1534914xxxx", "园林设计师"]	high	047 学历/毕业院校/联系电话/求职意向 values

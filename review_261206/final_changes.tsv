@@ -1,0 +1,11 @@
+id	doc	kind/type	question	current	proposed	confidence	evidence
+8	002	extract/json_array	列出所有非流动资产的上期末金额	["","",17663778.06,"","",24132677.69,908086512.30,26653628.18,"","",3907669.91,105814633.66,"",135604327.01,3531360.81,25088416.69,161613200.00]	["","","",17663778.06,"","",24132677.69,908086512.30,26653628.18,"","",3907669.91,105814633.66,"",135604327.01,3531360.81,25088416.69,161613200.00]	mid-high	002：r16为非流动资产分区行，r17-r34共18个资产行；当前17项自r18起算（债权投资行缺失），与18行逐一不对齐
+20	003	thinking/number	不计算投资收入，本期净利润是多少？	236222873.52	223689870.83	mid	003题干「不计算投资收入」＝剔除投资收益：236222873.52(r24c2)−12533002.69(r11c2)=223689870.83；当前为未剔除值，且与human_verification自述计算不符
+152	016	extract/string	该表最左侧的表头或字段名是什么？	Component & Specification	Socket	mid-high	016：Table1首行左格r0c0=Socket；extract题目对照明载Q152=Socket；human_verification理由同写Socket，但答案误填Component & Specification
+158	016	thinking/json_array	请按表中顺序列出以下字段的答案：Leads Set 数量单位、第一页脚注格式、Photoelectric 是否带红字标题、Leads Set 是否含图片/示意表。	["pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	["set of (9) pieces","11EU/2016 R1 Page 45 of 81","Yes","No"]	mid	016：Table3 r6c0原格为set of (9) pieces consist of，数量单位应取set of (9) pieces；当前pieces为截断值，其余3项与extract一致
+229	024	extract/string	该文件中主表或主区域的标题是什么？	Services performed	Services performed and frequency	mid	024：extract明载表标题（hint对应）=Services performed and frequency；图内首格Services Performed仅为单元格文字，当前缺and frequency
+252	026	extract/string	该表最左侧的表头或字段名是什么？		Units	low-mid	026：r0c0空白，r0c1=Units为最左有字表头；原TSV值即Units（human_verification理由亦写Units但答案留空）；反例口径：Q212取r1c0、Q392取r0c1，空白角无统一先例
+259	027	extract/string	该文件中主表或主区域的标题是什么？		OCR benchmark table	mid	027：图内无标题，extract按tests.md hint给出主区域标题=OCR benchmark table；当前为空串，human_verification理由亦指向该值
+459	048	extract/string	该文件中主表或主区域的标题是什么？		项目	low-mid	048：图内无caption；extract明载若按主表标题理解可见最左字段名为项目（Q459）。备选：合并资产负债表；同类无题注表Q289取首列表头
+471	049	extract/number	请给出该表可见主表的列数；如果图片基本为空则填写 0。	6	4	mid	049：商品信息区Table1可见主表4列，且Q469/Q472/Q473均映射Table1；当前6=Table2尺码表，与同组模板口径不一致
+484	051	extract/string	请提取“是否含二维码/图标”对应的值。		Yes	mid-high	051：页面左上角有海关徽标图标、无二维码；同组Q485-Q488均Yes/No，human_verification理由写含图标=Yes，答案误留空

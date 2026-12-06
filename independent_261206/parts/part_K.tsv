@@ -1,0 +1,41 @@
+id	answer_json	confidence	basis
+549	{"row_count":1,"col_count":6,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"# Shots","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"DeepSeek-V3.2 Base","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Flash Base","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"DeepSeek-V4-Pro Base","row":0,"col":5,"rowspan":1,"colspan":1}]}	high	058extract row0: blank group col + Benchmark (Metric), # Shots, 3 model headers
+550	["MoE","MoE","MoE"]	high	058 row Architecture cols3-5 = MoE/MoE/MoE
+551	"1.6T"	high	058 # Total Params col5 (V4-Pro Base) = 1.6T
+552	[80.1,82.6,83.1]	high	058 AGIEval row cols3-5
+553	73.5	high	058 MMLU-Pro row col5 (V4-Pro Base)=73.5
+554	[62.8,69.5,76.8]	high	058 HumanEval row cols3-5
+555	44.7	high	058 LongBench-V2 row col4 (V4-Flash Base)=44.7
+556	8	high	73.5-65.5=8.0 MMLU-Pro V4-Pro vs V3.2
+557	"DeepSeek-V4-Pro Base"	high	058 AGIEval 80.1/82.6/83.1 max=83.1 col5
+558	183.9	high	C-Eval 93.1 + CMMLU 90.8 = 183.9
+559	{"row_count":1,"col_count":8,"cells":[{"text":"","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Benchmark (Metric)","row":0,"col":1,"rowspan":1,"colspan":1},{"text":"Opus-4.6 Max","row":0,"col":2,"rowspan":1,"colspan":1},{"text":"GPT-5.4 xHigh","row":0,"col":3,"rowspan":1,"colspan":1},{"text":"Gemini-3.1-Pro High","row":0,"col":4,"rowspan":1,"colspan":1},{"text":"K2.6 Thinking","row":0,"col":5,"rowspan":1,"colspan":1},{"text":"GLM-5.1 Thinking","row":0,"col":6,"rowspan":1,"colspan":1},{"text":"DS-V4-Pro Max","row":0,"col":7,"rowspan":1,"colspan":1}]}	high	059extract row0: blank group col + Benchmark (Metric) + 6 models
+560	[46.2,45.3,75.6,36.9,38.1,57.9]	high	059 SimpleQA-Verified row cols2-7
+561	3206	high	059 Codeforces row col7 DS-V4-Pro Max=3206
+562	90.2	high	059 Apex Shortlist row col7=90.2
+563	75.1	high	059 Terminal Bench 2.0 row col3 GPT-5.4 xHigh=75.1
+564	1619	high	059 GDPval-AA row col2 Opus-4.6 Max=1619
+565	40.7	high	059 Toolathlon row col6 GLM-5.1 Thinking=40.7
+566	4.2	high	94.3-90.1=4.2 GPQA Diamond
+567	60.9	high	059 Apex row values max=60.9 (Gemini-3.1-Pro High)
+568	82.8	high	(85.9+83.2+79.3)/3=248.4/3=82.8 BrowseComp
+889	{"row_count":6,"col_count":13,"cells":[{"text":"FUNNEL MANAGEMENT PLAN BASED ON INDIVIDUAL CONVERSION RATES","row":0,"col":0,"rowspan":1,"colspan":13},{"text":"Account Manager","row":1,"col":0,"rowspan":1,"colspan":3},{"text":"Debaljit Mukherjee","row":1,"col":3,"rowspan":1,"colspan":10},{"text":"","row":2,"col":0,"rowspan":1,"colspan":1},{"text":"1","row":2,"col":1,"rowspan":1,"colspan":1},{"text":"2","row":2,"col":2,"rowspan":1,"colspan":1},{"text":"3","row":2,"col":3,"rowspan":1,"colspan":1},{"text":"4","row":2,"col":4,"rowspan":1,"colspan":1},{"text":"5","row":2,"col":5,"rowspan":1,"colspan":1},{"text":"6","row":2,"col":6,"rowspan":1,"colspan":1},{"text":"7","row":2,"col":7,"rowspan":1,"colspan":1},{"text":"8","row":2,"col":8,"rowspan":1,"colspan":1},{"text":"9","row":2,"col":9,"rowspan":1,"colspan":1},{"text":"10","row":2,"col":10,"rowspan":1,"colspan":1},{"text":"11","row":2,"col":11,"rowspan":1,"colspan":1},{"text":"12","row":2,"col":12,"rowspan":1,"colspan":1},{"text":"","row":3,"col":0,"rowspan":1,"colspan":1},{"text":"ANNUAL TARGET","row":3,"col":1,"rowspan":1,"colspan":1},{"text":"AVG CONTRACT VALUE(CURRENT AVG VALUE)","row":3,"col":2,"rowspan":1,"colspan":1},{"text":"NO. OF CONTRACTS REQUIRED","row":3,"col":3,"rowspan":1,"colspan":1},{"text":"TOTAL MEETINGS TO BE DONE PER MONTH","row":3,"col":4,"rowspan":1,"colspan":1},{"text":"DISCUSSION TO PROPOSAL CONVERSION RATIO(CURRENT RATIO)","row":3,"col":5,"rowspan":1,"colspan":1},{"text":"# PROPOSALS TO BE GENERATED PER MONTH","row":3,"col":6,"rowspan":1,"colspan":1},{"text":"PIPELINE VALUE PER MONTH","row":3,"col":7,"rowspan":1,"colspan":1},{"text":"PROPOSAL TO ORDERBOOK(CURRENT RATIO)","row":3,"col":8,"rowspan":1,"colspan":1},{"text":"# CONTRACTS GENERATED PER MONTH","row":3,"col":9,"rowspan":1,"colspan":1},{"text":"ORDER BOOK VALUE GENERATED PER MONTH","row":3,"col":10,"rowspan":1,"colspan":1},{"text":"AVG TARGET PER MONTH","row":3,"col":11,"rowspan":1,"colspan":1},{"text":"SHORTFALL / SURPLUS","row":3,"col":12,"rowspan":1,"colspan":1},{"text":"ANNUAL","row":4,"col":0,"rowspan":1,"colspan":13},{"text":"DATA FROM","row":5,"col":0,"rowspan":1,"colspan":1},{"text":"TARGET SHEET","row":5,"col":1,"rowspan":1,"colspan":1},{"text":"APRIL TO JAN CONTRACT AVG","row":5,"col":2,"rowspan":1,"colspan":1},{"text":"STEP 1 / STEP 2","row":5,"col":3,"rowspan":1,"colspan":1},{"text":"ACCOUNT MANAGEMENT PLAN","row":5,"col":4,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / DISCUSSION %)","row":5,"col":5,"rowspan":1,"colspan":1},{"text":"STEP 4 * STEP 5","row":5,"col":6,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 2","row":5,"col":7,"rowspan":1,"colspan":1},{"text":"YTD DAILY ACTIVITY REPORT (PROPOSAL / BUSINESS GENERATED %)","row":5,"col":8,"rowspan":1,"colspan":1},{"text":"STEP 6 * STEP 8","row":5,"col":9,"rowspan":1,"colspan":1},{"text":"STEP 9 * STEP 2","row":5,"col":10,"rowspan":1,"colspan":1},{"text":"STEP 1 / 12","row":5,"col":11,"rowspan":1,"colspan":1},{"text":"STEP 10- STEP 11","row":5,"col":12,"rowspan":1,"colspan":1}]}	medium	092extract 6 header rows x13 cols: title band, Account Manager, 1-12, metric labels, ANNUAL band, DATA FROM
+890	"Debaljit Mukherjee"	high	092 row1 cols3-12 Account Manager value
+891	16000000	high	092 2016-17 row ANNUAL TARGET col1
+892	500000	high	092 Rework row AVG CONTRACT VALUE col2
+893	32	high	092 Rework row NO. OF CONTRACTS REQUIRED col3
+894	-1108907	high	092 2016-17 row SHORTFALL/SURPLUS col12 = -1108907
+895	"84%"	high	092 Individual Best Average PROPOSAL TO ORDERBOOK col8 = 84%
+896	8999997.75	high	Rework 6.75 (# contracts/month) * 1333333 (avg target/month) = 8999997.75
+897	3150574	high	Rework 2041667 - 2016-17 (-1108907) = 3150574
+898	"是"	high	Rework SHORTFALL/SURPLUS = 2041667 > 0 positive surplus
+899	{"row_count":2,"col_count":3,"cells":[{"text":"XXX","row":0,"col":0,"rowspan":1,"colspan":1},{"text":"Summary","row":0,"col":1,"rowspan":1,"colspan":2},{"text":"","row":1,"col":0,"rowspan":1,"colspan":1},{"text":"Description","row":1,"col":1,"rowspan":1,"colspan":1},{"text":"Variable Names(units)","row":1,"col":2,"rowspan":1,"colspan":1}]}	high	093extract header rows 0-1: XXX | Summary(cols1-2); blank | Description | Variable Names(units)
+900	"XXX"	high	093 top-left title cell row0 col0
+901	"Summary"	high	093 top-right title cell row0 cols1-2
+902	"Note: The following records relate to first pass"	high	093 note row spanning all 3 cols
+903	"NNN,NNN1,NNN2,NNNNNN2,XYZDDD,SOURCE,TARGET"	medium	093 basic structure variable cell (wrapped in 2 lines)
+904	"REDS,XXX,NNN,LLL,LLLL"	high	093 local structure perturbations variable cell
+905	["basic structure","local structure perturbations"]	high	093 middle column Description cells
+906	7	high	basic structure list: NNN,NNN1,NNN2,NNNNNN2,XYZDDD,SOURCE,TARGET = 7
+907	5	high	local list: REDS,XXX,NNN,LLL,LLLL = 5
+908	"是"	high	093 table drawn with +,-,| ASCII chars and == rule
